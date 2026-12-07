@@ -323,7 +323,7 @@ ${JSON.stringify(graph, null, 2)}
           </ul>
           <ul class="repos">${mergedRows}
           </ul>
-          <p class="more">${external(search(`is:pr author:atishay-kasliwal is:open -user:atishay-kasliwal`), "Open pull requests on GitHub")}<span class="sep" aria-hidden="true">/</span>${external(search(`is:pr author:atishay-kasliwal is:closed is:unmerged -user:atishay-kasliwal`), "Closed without merging")}<span class="sep" aria-hidden="true">/</span>${external(search(`is:pr reviewed-by:atishay-kasliwal -author:atishay-kasliwal`), "Reviews given")}</p>
+          <p class="more"><a href="/open-source/">Every contribution, mapped <b aria-hidden="true">→</b></a><span class="sep" aria-hidden="true">/</span>${external(search(`is:pr author:atishay-kasliwal is:open -user:atishay-kasliwal`), "Open pull requests on GitHub")}<span class="sep" aria-hidden="true">/</span>${external(search(`is:pr author:atishay-kasliwal is:closed is:unmerged -user:atishay-kasliwal`), "Closed without merging")}<span class="sep" aria-hidden="true">/</span>${external(search(`is:pr reviewed-by:atishay-kasliwal -author:atishay-kasliwal`), "Reviews given")}</p>
         </section>
 
         <section class="block" id="achievements" aria-labelledby="achievements-title">
@@ -374,7 +374,7 @@ function llmsOpenSource(profile) {
     LLMS_START,
     `## Open source contributions`,
     ``,
-    `Pull requests to projects run by other teams, as GitHub reported them on ${day}: ${oss.pullRequests.merged} merged across ${oss.mergedRepositories.length} repositories, ${oss.pullRequests.open} open and awaiting review, ${oss.pullRequests.closedUnmerged} closed without merging, and ${oss.reviewsGiven} reviews of other contributors' pull requests. The full list, with links, is in https://atishaykasliwal.com/api/profile.json and at https://atishaykasliwal.com/profile/#open-source.`,
+    `Pull requests to projects run by other teams, as GitHub reported them on ${day}: ${oss.pullRequests.merged} merged across ${oss.mergedRepositories.length} repositories, ${oss.pullRequests.open} open and awaiting review, ${oss.pullRequests.closedUnmerged} closed without merging, and ${oss.reviewsGiven} reviews of other contributors' pull requests. Every project and pull request, with links and the story behind the work, is at https://atishaykasliwal.com/open-source/ (as JSON, ranked by merged work: https://atishaykasliwal.com/api/open-source.json). The same list is in https://atishaykasliwal.com/api/profile.json.`,
     ``,
     ...lines,
     LLMS_END,

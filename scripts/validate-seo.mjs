@@ -150,7 +150,7 @@ const records = await Promise.all(htmlFiles.map(async file => {
 const indexable = records.filter(record => !record.isNotFound && !/noindex/i.test(record.robots));
 const titles = indexable.map(record => record.title.toLocaleLowerCase());
 assert.equal(new Set(titles).size, titles.length, "Page titles must be unique.");
-assert.equal(indexable.length, projects.length + experiencePages.length + 3, "Expected the homepage, Photography, /profile/, one page per project and one page per experience entry.");
+assert.equal(indexable.length, projects.length + experiencePages.length + 4, "Expected the homepage, Photography, /profile/, /open-source/, one page per project and one page per experience entry.");
 assert.equal(caseStudies.length + additionalProjectPages.length, projects.length, "Every listed project needs a page record.");
 const projectPagesByName = new Map([...caseStudies, ...additionalProjectPages].map(page => [page.name, page]));
 assert.equal(projectPagesByName.size, projects.length, "Project page names must map one-to-one to carousel projects.");
@@ -262,7 +262,7 @@ const homepageLinks = new Set(
     .filter(target => target.origin === site.origin)
     .map(target => target.pathname),
 );
-for (const record of indexable.filter(record => /[\\/](projects|experience|profile)[\\/]/.test(record.file))) {
+for (const record of indexable.filter(record => /[\\/](projects|experience|profile|open-source)[\\/]/.test(record.file))) {
   assert.ok(homepageLinks.has(record.url.pathname), `Homepage has no HTML link to ${record.url.pathname}`);
 }
 const generatedProjectIds = new Set(projectRecords.map(record => record.graph.find(node => node["@id"]?.endsWith("#project"))?.["@id"]));
@@ -294,7 +294,7 @@ assert.equal(new Set(sitemapUrls).size, sitemapUrls.length, "Sitemap contains du
 const expectedSitemap = new Set([...indexable.map(record => record.url.href), new URL(resumePath, site).href]);
 assert.deepEqual(new Set(sitemapUrls), expectedSitemap, "Sitemap URLs must match canonical pages plus the résumé PDF.");
 const expectedLastModified = new Map(indexable.map(record => {
-  const pageEntity = record.graph.find(node => ["WebPage", "ProfilePage", "ImageGallery"].includes(node["@type"]));
+  const pageEntity = record.graph.find(node => ["WebPage", "ProfilePage", "ImageGallery", "CollectionPage"].includes(node["@type"]));
   return [record.url.href, pageEntity?.dateModified];
 }));
 expectedLastModified.set(new URL(resumePath, site).href, staticPageLastModified.resume);
