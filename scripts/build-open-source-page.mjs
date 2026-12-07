@@ -178,7 +178,6 @@ ${JSON.stringify(graph, null, 2)}
       <div id="atlas-root">
         <section class="atlas" aria-label="Open source map">
           <header class="at-head">
-            <p class="eyebrow">Open source</p>
             <h1>${escape(HEADLINE)}</h1>
             <p class="at-sub">${escape(INTRO)}</p>
             <div class="legend label"><span>${glyph("merged")} Merged</span><span>${glyph("open")} Open</span><span>${glyph("closed")} Closed</span></div>
