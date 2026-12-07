@@ -284,6 +284,60 @@ h3 {
   font: 12px var(--mono);
   color: var(--accent);
 }
+/* Stack and open source as monochrome logos, all in white. Each mark's height
+   (--h, in em of the row's text) is balanced by eye: tall marks a little taller, wordmarks shorter. */
+.fact-logos,
+.fact-logos > a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 22px;
+}
+.fact-logo {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  color: #fff;
+}
+.fact-logo svg {
+  display: block;
+  width: auto;
+  height: var(--h, 1.29em);
+  fill: currentColor;
+}
+/* The name, in the spec labels' mono, above the hovered mark. */
+.fact-logo::after {
+  content: attr(data-label);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  translate: -50% 2px;
+  padding: 3px 7px;
+  border: 1px solid #2a2a27;
+  border-radius: 4px;
+  background: #111;
+  font: 11px var(--mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--ink);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease, translate 0.15s ease;
+}
+.fact-logo:hover::after {
+  opacity: 1;
+  translate: -50% 0;
+}
+.fact-logos .arrow {
+  margin-left: -6px;
+}
+/* Narrow windows: the first five stack marks only, so open source stays on screen. */
+@media (max-width: 900px) {
+  .fact-logo.hero-fact-more {
+    display: none;
+  }
+}
 /* Keep the headline centered while the facts row sits near the work. */
 @media (min-width: 701px) and (min-height: 741px) {
   .portfolio > .intro {
