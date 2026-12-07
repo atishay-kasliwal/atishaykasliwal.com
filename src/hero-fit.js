@@ -2,11 +2,11 @@
 // each one's widest line ends where the facts row below ends: the right edge of the open source
 // logos and their ↗. Wide screens only; phones keep the stylesheet's sizes. Short windows cap the
 // headline by height so it never runs into the masthead or the facts row, and the small line stays
-// between 13px and 22px. Without JavaScript the stylesheet's sizes stand.
+// between 13px and 26px. Without JavaScript the stylesheet's sizes stand.
 const WIDE = "(min-width: 701px)";
 const LINES = [
   { selector: ".hero-lead", max: () => innerHeight * 0.095, min: 0 },
-  { selector: ".hero-copy .soft", max: () => 22, min: 13 },
+  { selector: ".hero-copy .soft", max: () => 26, min: 13 },
 ];
 
 // The widest line box of an element, from its text's client rects grouped by line.

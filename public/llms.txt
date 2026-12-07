@@ -1,6 +1,6 @@
 # Atishay Kasliwal
 
-> Software and AI engineer in New York with 5+ years in production: distributed systems, LLM products, and the web interfaces on top of them. Merged open source work in projects from NVIDIA, Red Hat, Intuit and Mezmo. M.S. in Data Science, Stony Brook University (2026). Building Atriveo. Open to software engineering and AI/ML engineering roles.
+> Software and AI engineer in New York with 5+ years in production: distributed systems, LLM products, and the web interfaces on top of them. Merged open source work in projects from NVIDIA, Red Hat, Intuit and Mezmo. M.S. in Data Science, Stony Brook University (2026). Building Atriveo. Open to software engineering and AI/ML engineering roles, and to relocation.
 
 Atishay spent three years at Accolite as a senior software developer, shipping microservices for fintech, telecom and commerce clients that handled $1M+ in transactions for 100,000+ monthly users. Then came AI work. A research engineering role at Stony Brook built LLM services and the infrastructure behind them, and an AI/ML engineering role at Wake Forest's Center for Artificial Intelligence Research built an AI radiology platform over 10K+ MRI studies. Most new work ships under Atriveo, a set of small live products for job seekers, health data and personal memory. Strongest in Python, Java and TypeScript. Open source pull requests have been merged into projects from NVIDIA (NVKR, workload-map), Red Hat and Red Hat-backed projects (mapt, Keycloak, Kiali, Cockpit), Intuit (Numaflow) and Mezmo (Aura), mostly in Go and Rust.
 

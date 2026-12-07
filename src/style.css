@@ -358,6 +358,18 @@ h3 {
 .fact-logos .arrow {
   margin-left: -6px;
 }
+/* Beside the city, in the labels' grey; under it on narrower windows, where the row is full. */
+.fact-note {
+  margin-left: 6px;
+  color: var(--muted);
+}
+@media (max-width: 1000px) {
+  .fact-note {
+    display: block;
+    margin-left: 0;
+    font-size: 12px;
+  }
+}
 /* Narrow windows: the first five stack marks only, so open source stays on screen. */
 @media (max-width: 900px) {
   .fact-logo.hero-fact-more {
