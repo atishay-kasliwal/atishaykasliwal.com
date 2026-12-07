@@ -13,6 +13,7 @@ import { createProjectCarousel } from "./project-carousel.js";
 import { setupSectionAccordion } from "./section-accordion.js";
 import { setupClockTimes, setupGithubFeed, setupRelativeTimes } from "./github-feed.js";
 import { setupHeroQuotes } from "./hero-quotes.js";
+import { setupHeroFit } from "./hero-fit.js";
 
 // Reuse the same live GitHub disclosure in the phone introduction and desktop masthead.
 const pocketGithub = document.querySelector(".pocket-github");
@@ -88,6 +89,7 @@ setupScrollStory({
 
 setupInfoSheet();
 startIntro();
+setupHeroFit();
 
 // The hero's right side (wide screens): rotating maintainer quotes, and the 3D QR tree. The tree
 // pulls in three.js, so it loads only where it is shown, after the page has loaded, and never with
