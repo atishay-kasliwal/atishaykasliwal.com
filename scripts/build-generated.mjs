@@ -1,6 +1,6 @@
 // Regenerates every page and file built from src/ data: case studies, photography, experience
-// pages, /profile/ with /api/profile.json, the open-source block of public/llms.txt, and
-// public/sitemap.xml. vite.config.js calls buildGenerated() once at startup and build.
+// pages, /profile/ with /api/profile.json, the open-source block of public/llms.txt,
+// /open-source/ with /api/open-source.json, and public/sitemap.xml. vite.config.js calls buildGenerated() once at startup and build.
 //
 // The dev server's file watcher runs this file as its own Node process instead
 // (`node scripts/build-generated.mjs`). The builders re-import their entry modules with a
@@ -14,6 +14,7 @@ import { buildCaseStudies } from "./build-case-studies.mjs";
 import { buildPhotography } from "./build-photography.mjs";
 import { buildExperiencePages } from "./build-experience-pages.mjs";
 import { buildProfilePage } from "./build-profile-page.mjs";
+import { buildOpenSourcePage } from "./build-open-source-page.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -31,8 +32,9 @@ export async function buildGenerated() {
   const photography = await buildPhotography();
   const experience = await buildExperiencePages();
   const profile = await buildProfilePage();
-  mergeSitemapEntries(`${experience.sitemap}\n${profile.sitemap}`);
-  return { pages, photography, experience, profile };
+  const openSource = await buildOpenSourcePage();
+  mergeSitemapEntries(`${experience.sitemap}\n${profile.sitemap}\n${openSource.sitemap}`);
+  return { pages, photography, experience, profile, openSource };
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) await buildGenerated();

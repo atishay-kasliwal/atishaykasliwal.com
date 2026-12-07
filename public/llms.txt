@@ -68,7 +68,7 @@ Contact: katishay@gmail.com
 <!-- profile:open-source:start -->
 ## Open source contributions
 
-Pull requests to projects run by other teams, as GitHub reported them on Dec 7, 2026: 101 merged across 34 repositories, 52 open and awaiting review, 13 closed without merging, and 362 reviews of other contributors' pull requests. The full list, with links, is in https://atishaykasliwal.com/api/profile.json and at https://atishaykasliwal.com/profile/#open-source.
+Pull requests to projects run by other teams, as GitHub reported them on Dec 7, 2026: 101 merged across 34 repositories, 52 open and awaiting review, 13 closed without merging, and 362 reviews of other contributors' pull requests. Every project and pull request, with links and the story behind the work, is at https://atishaykasliwal.com/open-source/ (as JSON, ranked by merged work: https://atishaykasliwal.com/api/open-source.json). The same list is in https://atishaykasliwal.com/api/profile.json.
 
 - [Aura](https://github.com/mezmo/aura/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (mezmo/aura): 15 merged, including "fix(events): read an unknown tool outcome as unknown", "fix(builder): apply client_tool_filter when preparing a single agent".
 - [mapt](https://github.com/redhat-developer/mapt/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (redhat-developer/mapt): 9 merged, including "fix(spot): give InitNoState a non-nil context", "fix(ibmcloud): stop password aging locking users out of SSH".
