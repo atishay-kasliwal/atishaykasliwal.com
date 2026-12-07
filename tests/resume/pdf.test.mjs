@@ -140,13 +140,15 @@ test("consistency checks never modify the canonical profile", async () => {
 });
 
 test("the published-résumé overlay changes only the résumé reference and stays schema-valid", () => {
-  const active = { sha256: "a".repeat(64), published_at: "2026-12-01T10:00:00.000Z" };
+  // Later than any real lastUpdated, so the overlay always moves the date forward. A fixed
+  // recent date broke once the profile itself was updated after it.
+  const active = { sha256: "a".repeat(64), published_at: "2999-12-01T10:00:00.000Z" };
   const overlaid = withActiveResume(profile, active);
   assert.deepEqual(validateSchema(profileSchema(), overlaid), []);
   assert.deepEqual(overlaid.profile.resume.version, { id: "a".repeat(16), sha256: "a".repeat(64), publishedAt: active.published_at, source: "published" });
   assert.equal(overlaid.profile.resume.url, profile.profile.resume.url);
-  assert.equal(overlaid.lastUpdated, "2026-12-01");
-  assert.equal(overlaid.evidence.find(item => item.id === "document:resume").date, "2026-12-01");
+  assert.equal(overlaid.lastUpdated, "2999-12-01");
+  assert.equal(overlaid.evidence.find(item => item.id === "document:resume").date, "2999-12-01");
   const strip = value => {
     const copy = structuredClone(value);
     delete copy.profile.resume;
