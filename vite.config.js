@@ -2,11 +2,10 @@ import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { defineConfig } from "vite";
 import fs from "node:fs";
-import { buildCaseStudies } from "./scripts/build-case-studies.mjs";
-import { buildPhotography } from "./scripts/build-photography.mjs";
+import { execFile } from "node:child_process";
+import { promisify } from "node:util";
 import { renderPhotographySeo } from "./scripts/photography-seo.mjs";
-import { buildExperiencePages } from "./scripts/build-experience-pages.mjs";
-import { buildProfilePage } from "./scripts/build-profile-page.mjs";
+import { buildGenerated } from "./scripts/build-generated.mjs";
 
 // Google Analytics 4. Runs only on the production host and never for the owner (pi_owner cookie),
 // so local development, Lighthouse CI, Pages previews and the owner's own visits are not counted, and loads gtag.js once the page is idle so it stays
@@ -32,22 +31,9 @@ const analyticsSnippet = `(function (w, d) {
   }, { once: true });
 })(window, document);`;
 
-// Appends the experience/education and profile pages' <url> entries to the sitemap that
-// buildCaseStudies() already wrote, rather than each script owning its own file.
-function mergeSitemapEntries(entries) {
-  const file = path.resolve("public/sitemap.xml");
-  const xml = fs.readFileSync(file, "utf8");
-  if (!xml.includes("</urlset>")) return;
-  fs.writeFileSync(file, `${xml.replace("</urlset>", `${entries}\n</urlset>`).trimEnd()}\n`);
-}
-
 // Each indexable document has its own emitted HTML file.
 export default defineConfig(async () => {
-  const pages = await buildCaseStudies();
-  const photography = await buildPhotography();
-  const experience = await buildExperiencePages();
-  const profile = await buildProfilePage();
-  mergeSitemapEntries(`${experience.sitemap}\n${profile.sitemap}`);
+  const { pages, photography, experience, profile } = await buildGenerated();
   return {
     build: {
       rollupOptions: {
@@ -222,11 +208,13 @@ export default defineConfig(async () => {
           server.watcher.add(data);
           server.watcher.on("change", async file => {
             if (!data.includes(file)) return;
-            await buildCaseStudies();
-            await buildPhotography();
-            const experience = await buildExperiencePages();
-            const profile = await buildProfilePage();
-            mergeSitemapEntries(`${experience.sitemap}\n${profile.sitemap}`);
+            // A fresh process, so every data file is read as it is now (see scripts/build-generated.mjs).
+            try {
+              await promisify(execFile)(process.execPath, [path.resolve("scripts/build-generated.mjs")]);
+            } catch (error) {
+              server.config.logger.error(`Regenerating pages failed: ${error.stderr || error.message}`);
+              return;
+            }
             server.ws.send({ type: "full-reload" });
           });
         },
