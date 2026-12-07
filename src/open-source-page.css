@@ -62,12 +62,17 @@
 .at-domain path.hit { stroke: transparent; stroke-width: 22; vector-effect: none; }
 .at-domain text { fill: var(--muted); font-family: var(--mono); letter-spacing: 0.08em; transition: fill 0.3s; }
 .at-domain.on text, .at-domain:hover text { fill: var(--ink); }
-.at-threads line { stroke: #1d1d1b; vector-effect: non-scaling-stroke; transition: stroke 0.35s var(--ease), opacity 0.5s; }
-.atlas.dense .at-threads line:not(.on) { stroke: #121211; }
-.at-threads line.on { stroke: var(--muted); }
+/* threads: soft curves that fan out from me and from each organisation, with a dot where they land */
+.at-thread { transition: opacity 0.5s; }
+.at-thread path { fill: none; stroke: #262624; vector-effect: non-scaling-stroke; transition: stroke 0.35s var(--ease); }
+.at-thread circle { fill: #3a3a37; transition: fill 0.35s var(--ease); }
+.atlas.dense .at-thread:not(.on) path { stroke: #161615; }
+.at-thread.on path { stroke: var(--muted); }
+.at-thread.on circle { fill: var(--soft); }
 .at-link { fill: none; stroke: var(--dim); stroke-dasharray: 2 4; vector-effect: non-scaling-stroke; transition: stroke 0.3s; }
 .at-link.on { stroke: var(--soft); }
-.at-threads .at-lang-thread { stroke: var(--muted); stroke-dasharray: 1 3; }
+.at-lang-thread path { fill: none; stroke: var(--c, var(--muted)); stroke-opacity: 0.7; stroke-dasharray: 1 3; vector-effect: non-scaling-stroke; }
+.at-lang-thread circle { fill: var(--c, var(--muted)); }
 .at-hubs g { transition: opacity 0.35s; }
 .at-hubs rect { fill: var(--bg); stroke: var(--muted); vector-effect: non-scaling-stroke; }
 .at-hubs text { fill: var(--muted); font-family: var(--mono); letter-spacing: 0.02em; paint-order: stroke; stroke: var(--bg); stroke-width: 3px; vector-effect: non-scaling-stroke; }
@@ -88,7 +93,6 @@
 .at-lang text { fill: var(--muted); font-family: var(--mono); letter-spacing: 0.08em; transition: fill 0.3s; }
 .at-lang text tspan { fill: var(--dim); }
 .at-lang-icon { fill: var(--muted); transition: fill 0.3s; overflow: visible; }
-.at-lang.on .at-lang-icon, .at-lang:hover .at-lang-icon, .at-lang:focus-visible .at-lang-icon { fill: var(--ink); }
 .at-lang circle:first-child { fill: var(--dim); }
 .at-lang.on text, .at-lang:hover text, .at-lang:focus-visible text { fill: var(--ink); }
 .at-lang.dim { opacity: 0.35; }

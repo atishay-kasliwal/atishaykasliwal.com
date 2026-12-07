@@ -9,7 +9,28 @@ import "d3-transition";
 import { zoom as d3zoom, zoomIdentity } from "d3-zoom";
 import { R, layoutAtlas } from "./atlas-layout.js";
 import { DOMAINS } from "./catalog.js";
-import { langIcon } from "./icons.js";
+import { langColor, langIcon } from "./icons.js";
+
+// A thread from a to b that leaves a heading away from the centre and settles into b, so the
+// threads from one point fan out in soft curves rather than straight spokes. From the centre
+// itself there is no "away", so those threads bow to one side instead. The thread stops `gap`
+// short of b, where a small dot marks its end.
+function flow(ax, ay, bx, by, gap) {
+  const d = Math.hypot(bx - ax, by - ay) || 1;
+  const ra = Math.hypot(ax, ay);
+  const rb = Math.hypot(bx, by) || 1;
+  const [c1x, c1y] = ra > 1
+    ? [ax + (ax / ra) * d * 0.5, ay + (ay / ra) * d * 0.5]
+    : [bx * 0.45 - by * 0.12, by * 0.45 + bx * 0.12];
+  const [c2x, c2y] = [bx - (bx / rb) * d * 0.3, by - (by / rb) * d * 0.3];
+  // Pull the end back along the curve's arriving direction.
+  const ex = bx - c2x;
+  const ey = by - c2y;
+  const el = Math.hypot(ex, ey) || 1;
+  const x = bx - (ex / el) * gap;
+  const y = by - (ey / el) * gap;
+  return { d: `M${ax},${ay}C${c1x},${c1y} ${c2x},${c2y} ${x},${y}`, x, y };
+}
 import { HEADLINE, fmtDate, fmtMonth, fmtRange, headlineSub, plural } from "./model.js";
 import { Annotation, Legend, Logo, PrCaption, PrMark, RepoCaption, StoryBody, SvgLogo, prefersReducedMotion, useEscape, useSize } from "./ui.jsx";
 
@@ -206,7 +227,9 @@ export default function Atlas({ model }) {
   const obstacles = [];
   if (head && !stacked) obstacles.push({ x0: head.offsetLeft - 12 - t.x, x1: head.offsetLeft + head.offsetWidth + 16 - t.x, y0: head.offsetTop - t.y, y1: head.offsetTop + head.offsetHeight + 12 - t.y });
   const bounds = { x0: 8 - t.x, x1: width - 8 - t.x, y0: (stacked ? headBottom + 8 : 8) - t.y, y1: height - SCRUB + 20 - t.y };
-  const labels = placeLabels(nodes, hubs, t.k, rel, lit, mobile, bounds, obstacles);
+  // Project logos match the pull request icons on screen, and never shrink below 13px.
+  const logoS = Math.max(13, icon * t.k * 1.1);
+  const labels = placeLabels(nodes, hubs, t.k, rel, lit, mobile, bounds, obstacles, logoS);
   const activeLang = hover?.kind === "lang" ? hover.id : lang;
   const hoveredRepo = hover && (hover.kind === "repo" || hover.kind === "pr") ? model.repoById[hover.repo ?? hover.id] : null;
 
@@ -262,14 +285,25 @@ export default function Atlas({ model }) {
 
           {/* threads: me → organisation → repository */}
           <g className="at-threads">
-            {hubs.map(({ h, x, y }) => (
-              <line key={h.id} x1={0} y1={0} x2={x} y2={y} className={lit && h.members.some(m => lit.has(m.id)) ? "on" : ""}
-                style={{ opacity: h.members.some(m => at.get(m.id).shown) ? undefined : 0 }} />
-            ))}
+            {hubs.map(({ h, x, y }) => {
+              const on = lit && h.members.some(m => lit.has(m.id));
+              const f = flow(0, 0, x, y, 0);
+              return (
+                <g key={h.id} className={`at-thread ${on ? "on" : ""}`} style={{ opacity: h.members.some(m => at.get(m.id).shown) ? undefined : 0 }}>
+                  <path d={f.d} />
+                </g>
+              );
+            })}
             {nodes.map(({ n, x, y, shown }) => {
               const hub = layout.hubOf.get(n.id);
               const [hx, hy] = hub ? rot(hub.x, hub.y) : [0, 0];
-              return <line key={n.id} x1={hx} y1={hy} x2={x} y2={y} className={lit?.has(n.id) ? "on" : ""} style={{ opacity: shown ? undefined : 0 }} />;
+              const f = flow(hx, hy, x, y, n.discR + px(3));
+              return (
+                <g key={n.id} className={`at-thread ${lit?.has(n.id) ? "on" : ""}`} style={{ opacity: shown ? undefined : 0 }}>
+                  <path d={f.d} />
+                  <circle cx={f.x} cy={f.y} r={px(1.7)} />
+                </g>
+              );
             })}
             {model.links.map(l => {
               const a = at.get(l.source);
@@ -280,7 +314,15 @@ export default function Atlas({ model }) {
             {activeLang ? (() => {
               const l = layout.languages.find(x => x.id === activeLang);
               const [lx, ly] = rot(l.x, l.y);
-              return l.members.map(m => <line key={m.id} className="at-lang-thread" x1={lx} y1={ly} x2={at.get(m.id).x} y2={at.get(m.id).y} />);
+              return l.members.map(m => {
+                const f = flow(lx, ly, at.get(m.id).x, at.get(m.id).y, m.discR + px(3));
+                return (
+                  <g key={m.id} className="at-lang-thread" style={{ "--c": langColor(l.id) ?? undefined }}>
+                    <path d={f.d} />
+                    <circle cx={f.x} cy={f.y} r={px(1.7)} />
+                  </g>
+                );
+              });
             })() : null}
           </g>
 
@@ -327,8 +369,8 @@ export default function Atlas({ model }) {
                   </g>
                   {side ? (
                     <g className="at-label" transform={`translate(${side * (n.discR + px(6))},0)`}>
-                      <SvgLogo repo={n.repo} x={side * px(7)} y={0} size={px(13)} />
-                      <text x={side * px(17)} y={px(3.8)} textAnchor={side > 0 ? "start" : "end"} style={{ fontSize: px(11) }}>{n.repo.name}</text>
+                      <SvgLogo repo={n.repo} x={side * px(logoS / 2)} y={0} size={px(logoS)} />
+                      <text x={side * px(logoS + 5)} y={px(3.8)} textAnchor={side > 0 ? "start" : "end"} style={{ fontSize: px(11) }}>{n.repo.name}</text>
                     </g>
                   ) : null}
                 </g>
@@ -366,7 +408,7 @@ export default function Atlas({ model }) {
                     return (
                       <>
                         {icon ? (
-                          <svg className="at-lang-icon" x={gx} y={y - s / 2} width={s} height={s} viewBox="0 0 24 24" aria-hidden>
+                          <svg className="at-lang-icon" x={gx} y={y - s / 2} width={s} height={s} viewBox="0 0 24 24" aria-hidden style={{ fill: langColor(l.id) ?? undefined }}>
                             <path d={icon} />
                           </svg>
                         ) : null}
@@ -451,14 +493,14 @@ const DomainCaption = ({ domain }) => domain ? (
 
 // Greedy label placement in screen pixels: busiest first, outward side then inward, skipped on
 // collision. Clusters are obstacles too. Hovered or lit labels always win.
-function placeLabels(nodes, hubs, k, rel, lit, mobile, bounds, obstacles = []) {
+function placeLabels(nodes, hubs, k, rel, lit, mobile, bounds, obstacles = [], logoS = 13) {
   const placed = [{ x0: -60, x1: 60, y0: -16, y1: 34, own: "me" }, ...obstacles];
   for (const { n, x, y } of nodes) {
     const r = n.discR * k;
     placed.push({ x0: x * k - r, x1: x * k + r, y0: y * k - r, y1: y * k + r, own: n.id });
   }
   const items = [
-    ...nodes.filter(d => d.shown).map(({ n, x, y }) => ({ id: n.id, x: x * k, y: y * k, gap: n.discR * k + 6, w: n.repo.name.length * 6.3 + 20, pri: (lit?.has(n.id) ? 1e4 : 0) + n.repo.prs.length * 3 + n.repo.merged, side: x >= 0 ? 1 : -1, own: n.id })),
+    ...nodes.filter(d => d.shown).map(({ n, x, y }) => ({ id: n.id, x: x * k, y: y * k, gap: n.discR * k + 6, w: n.repo.name.length * 6.3 + logoS + 7, h: Math.max(8, logoS / 2 + 1), pri: (lit?.has(n.id) ? 1e4 : 0) + n.repo.prs.length * 3 + n.repo.merged, side: x >= 0 ? 1 : -1, own: n.id })),
     ...hubs.map(({ h, x, y }) => ({ id: `hub:${h.id}`, x: x * k, y: y * k, gap: 8, w: h.id.length * 5.9, pri: (lit && h.members.some(m => lit.has(m.id)) ? 1e4 : 0) + h.members.length * 4 - 2, side: x >= 0 ? 1 : -1 })),
   ].sort((a, b) => b.pri - a.pri);
   const budget = rel > 1.6 ? Infinity : mobile ? 16 : nodes.length > 100 ? 40 : 70;
@@ -469,7 +511,7 @@ function placeLabels(nodes, hubs, k, rel, lit, mobile, bounds, obstacles = []) {
     if (count >= budget && it.pri < 1e4) break;
     for (const side of [it.side, -it.side]) {
       const x0 = side > 0 ? it.x + it.gap : it.x - it.gap - it.w;
-      const box = { x0: x0 - 2, x1: x0 + it.w + 2, y0: it.y - 8, y1: it.y + 8 };
+      const box = { x0: x0 - 2, x1: x0 + it.w + 2, y0: it.y - (it.h ?? 8), y1: it.y + (it.h ?? 8) };
       const blocked = placed.some(b => b.own !== it.own && box.x0 < b.x1 && box.x1 > b.x0 && box.y0 < b.y1 && box.y1 > b.y0);
       if ((!blocked && inside(box)) || it.pri >= 1e4) {
         placed.push(box);
