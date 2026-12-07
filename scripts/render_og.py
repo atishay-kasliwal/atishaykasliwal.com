@@ -22,7 +22,8 @@ with sync_playwright() as p:
     page = browser.new_page(viewport={"width": 1200, "height": 630})
     if not projects_only:
         page.goto((ROOT / "scripts" / "og.html").as_uri())
-        page.wait_for_function("document.fonts.ready.then(() => [...document.images].every(i => i.complete))")
+        # og.html fits its headline to the logo row once fonts load, then sets data-fitted.
+        page.wait_for_function("'fitted' in document.body.dataset && [...document.images].every(i => i.complete)")
         page.screenshot(path=str(PUBLIC / "og.jpg"), type="jpeg", quality=88)
 
     # One share card per case study, from the sources scripts/build-case-studies.mjs writes.
