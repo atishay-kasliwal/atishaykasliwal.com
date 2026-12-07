@@ -91,6 +91,43 @@ h3 {
   gap: 28px;
   padding: 0 var(--gutter);
 }
+/* The way into /open-source/, centred between the name and GitHub blocks on the label row. */
+.masthead {
+  position: relative;
+}
+.masthead-oss {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--ink);
+  transition: color 0.2s;
+}
+.masthead-oss b {
+  color: var(--accent);
+  font-weight: inherit;
+  transition: transform 0.2s;
+}
+.masthead-oss:hover b {
+  transform: translateX(3px);
+}
+.pocket-oss {
+  display: none;
+}
+@media (max-width: 960px) {
+  .masthead-oss {
+    display: none;
+  }
+}
 .eyebrow {
   display: flex;
   align-items: center;
@@ -3091,6 +3128,18 @@ html.scroll-story .portfolio {
     line-height: 0.98;
   }
   .pocket-headline > span { color: var(--accent); }
+  .pocket-oss {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 12px;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink);
+  }
+  .pocket-oss b { color: var(--accent); font-weight: inherit; }
   .pocket-bio {
     max-width: 38ch;
     margin-top: 10px;
