@@ -3140,9 +3140,11 @@ html.scroll-story .portfolio {
     font-size: 12px;
   }
   .pocket-location > span { color: var(--accent); font-size: 17px; }
+  /* One line, at the size it had over two. */
   .pocket-headline {
     margin-top: 8px;
-    font-size: clamp(32px, 8.7vw, 38px);
+    white-space: nowrap;
+    font-size: clamp(28px, 8.7vw, 38px);
     font-weight: 550;
     letter-spacing: -0.065em;
     line-height: 0.98;
