@@ -52,8 +52,7 @@
   background: linear-gradient(90deg, var(--bg) 0, var(--bg) 70%, transparent);
 }
 .at-scrub::before { content: ""; position: absolute; z-index: -1; inset: -56px calc(-1 * var(--gutter)) -40px; background: linear-gradient(transparent, var(--bg) 46%); pointer-events: none; }
-.at-head .eyebrow { font-size: 12px; letter-spacing: 0.08em; }
-.at-head h1 { display: block; margin-top: 14px; font-size: 22px; line-height: 1.2; letter-spacing: -0.02em; font-weight: 450; text-wrap: balance; }
+.at-head h1 { display: block; margin-top: 0; font-size: 22px; line-height: 1.2; letter-spacing: -0.02em; font-weight: 450; text-wrap: balance; }
 .at-sub { margin: 10px 0 16px; font-size: 14px; line-height: 1.5; color: var(--soft); text-wrap: pretty; }
 
 .at-rings circle { fill: none; stroke: var(--line); stroke-dasharray: 1 4; vector-effect: non-scaling-stroke; }

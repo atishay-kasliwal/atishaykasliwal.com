@@ -197,7 +197,7 @@ export default function Atlas({ model }) {
   if (!fit) {
     return (
       <section className={`atlas ${stacked ? "stacked" : ""}`} ref={wrap} style={{ height: stackedH }}>
-        <header className="at-head" ref={headRef}><p className="eyebrow">Open source</p><h1>{HEADLINE}</h1></header>
+        <header className="at-head" ref={headRef}><h1>{HEADLINE}</h1></header>
       </section>
     );
   }
@@ -226,7 +226,6 @@ export default function Atlas({ model }) {
     <section className={`atlas ${focus ? "has-focus" : ""} ${dense ? "dense" : ""} ${stacked ? "stacked" : ""}`} ref={wrap}
       style={{ height: stackedH }} aria-label="Open source map">
       <header className="at-head" ref={headRef}>
-        <p className="eyebrow">Open source</p>
         <h1>{HEADLINE}</h1>
         <p className="at-sub">{INTRO}</p>
         <Legend />
