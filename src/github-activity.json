@@ -1,580 +1,623 @@
 {
   "login": "atishay-kasliwal",
   "profileUrl": "https://github.com/atishay-kasliwal",
-  "fetchedAt": "2026-11-19T19:10:18.748Z",
+  "fetchedAt": "2026-12-07T16:00:05.588Z",
   "lastPush": {
-    "repo": "scipy/scipy",
-    "url": "https://github.com/scipy/scipy",
-    "at": "2026-11-19T19:10:01Z"
+    "repo": "atishay-kasliwal/atishaykasliwal.com",
+    "url": "https://github.com/atishay-kasliwal/atishaykasliwal.com",
+    "at": "2026-12-07T15:53:26Z"
   },
   "recent": [
     {
       "kind": "pushed",
-      "repo": "scipy/scipy",
-      "url": "https://github.com/scipy/scipy",
-      "at": "2026-11-19T19:10:01Z"
-    },
-    {
-      "kind": "reviewed",
-      "repo": "huggingface/datasets",
-      "number": 9052,
-      "url": "https://github.com/huggingface/datasets/pull/9052",
-      "at": "2026-11-19T19:09:12Z"
-    },
-    {
-      "kind": "reviewed",
-      "repo": "NVIDIA/NeMo-Agent-Toolkit",
-      "number": 2626,
-      "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2626",
-      "at": "2026-11-19T19:09:10Z"
-    },
-    {
-      "kind": "reviewed",
-      "repo": "huggingface/datasets",
-      "number": 9088,
-      "url": "https://github.com/huggingface/datasets/pull/9088",
-      "at": "2026-11-19T18:58:42Z"
-    },
-    {
-      "kind": "reviewed",
-      "repo": "narwhals-dev/narwhals",
-      "number": 4173,
-      "url": "https://github.com/narwhals-dev/narwhals/pull/4173",
-      "at": "2026-11-19T18:58:41Z"
-    },
-    {
-      "kind": "reviewed",
-      "repo": "Lightning-AI/torchmetrics",
-      "number": 3644,
-      "url": "https://github.com/Lightning-AI/torchmetrics/pull/3644",
-      "at": "2026-11-19T18:55:08Z"
-    },
-    {
-      "kind": "reviewed",
-      "repo": "sktime/sktime",
-      "number": 11871,
-      "url": "https://github.com/sktime/sktime/pull/11871",
-      "at": "2026-11-19T17:30:05Z"
-    },
-    {
-      "kind": "reviewed",
-      "repo": "optuna/optuna",
-      "number": 6973,
-      "url": "https://github.com/optuna/optuna/pull/6973",
-      "at": "2026-11-19T17:29:58Z"
-    },
-    {
-      "kind": "reviewed",
-      "repo": "fairlearn/fairlearn",
-      "number": 1818,
-      "url": "https://github.com/fairlearn/fairlearn/pull/1818",
-      "at": "2026-11-19T17:29:57Z"
-    },
-    {
-      "kind": "reviewed",
-      "repo": "unit8co/darts",
-      "number": 3397,
-      "url": "https://github.com/unit8co/darts/pull/3397",
-      "at": "2026-11-19T17:15:32Z"
-    },
-    {
-      "kind": "reviewed",
-      "repo": "google-research/timesfm",
-      "number": 579,
-      "url": "https://github.com/google-research/timesfm/pull/579",
-      "at": "2026-11-19T17:03:16Z"
-    },
-    {
-      "kind": "replied",
-      "repo": "google-research/timesfm",
-      "number": 579,
-      "url": "https://github.com/google-research/timesfm/pull/579#discussion_r4632227251",
-      "at": "2026-11-19T17:03:12Z"
-    },
-    {
-      "kind": "replied",
-      "repo": "podman-desktop/podman-desktop",
-      "number": 20152,
-      "title": "chore(lint): flag dialogs configured with more than three buttons",
-      "url": "https://github.com/podman-desktop/podman-desktop/pull/20152#issuecomment-7015236081",
-      "at": "2026-11-19T16:28:45Z"
-    },
-    {
-      "kind": "opened",
-      "repo": "kiali/kiali",
-      "number": 10570,
-      "title": "Explain link-only and empty chatbot answers",
-      "url": "https://github.com/kiali/kiali/pull/10570",
-      "at": "2026-11-19T15:10:39Z"
-    },
-    {
-      "kind": "pushed",
-      "repo": "kiali/kiali",
-      "url": "https://github.com/kiali/kiali",
-      "at": "2026-11-19T15:10:37Z"
-    },
-    {
-      "kind": "replied",
-      "repo": "redhat-developer/mapt",
-      "number": 966,
-      "title": "feat(gitlab): pass an egress proxy to the runner's jobs",
-      "url": "https://github.com/redhat-developer/mapt/pull/966#issuecomment-7012576013",
-      "at": "2026-11-19T14:49:37Z"
-    },
-    {
-      "kind": "pushed",
-      "repo": "redhat-developer/mapt",
-      "url": "https://github.com/redhat-developer/mapt",
-      "at": "2026-11-19T14:49:20Z"
+      "repo": "atishay-kasliwal/atishaykasliwal.com",
+      "url": "https://github.com/atishay-kasliwal/atishaykasliwal.com",
+      "at": "2026-12-07T15:53:26Z"
     },
     {
       "kind": "merged",
-      "repo": "redhat-developer/mapt",
-      "number": 962,
-      "title": "feat(azure): allow Lsv3, Lasv3 and M sizes for nested virt",
-      "url": "https://github.com/redhat-developer/mapt/pull/962",
-      "at": "2026-11-19T08:54:27Z"
+      "repo": "kubescape/kubescape",
+      "number": 6229,
+      "title": "fix(color): read NO_COLOR, FORCE_COLOR and TERM the same way in every command",
+      "url": "https://github.com/kubescape/kubescape/pull/6229",
+      "at": "2026-12-07T15:44:28Z"
+    },
+    {
+      "kind": "opened",
+      "repo": "ggml-org/llama.cpp",
+      "number": 34008,
+      "title": "qwen2vl : load the RMS norm epsilon",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/34008",
+      "at": "2026-12-07T15:18:06Z"
+    },
+    {
+      "kind": "pushed",
+      "repo": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "at": "2026-12-07T15:17:54Z"
+    },
+    {
+      "kind": "pushed",
+      "repo": "kubescape/kubescape",
+      "url": "https://github.com/kubescape/kubescape",
+      "at": "2026-12-07T15:17:54Z"
     },
     {
       "kind": "merged",
-      "repo": "statsmodels/statsmodels",
-      "number": 10795,
-      "title": "TST: Check array layouts at the Cython entry points",
-      "url": "https://github.com/statsmodels/statsmodels/pull/10795",
-      "at": "2026-11-19T07:52:20Z"
+      "repo": "emilk/egui",
+      "number": 9034,
+      "title": "Fix slow wgpu screenshots when the read-back buffer isn't CPU-cached",
+      "url": "https://github.com/emilk/egui/pull/9034",
+      "at": "2026-12-07T12:37:18Z"
+    },
+    {
+      "kind": "pushed",
+      "repo": "dsx-ai-factory/workload-map",
+      "url": "https://github.com/dsx-ai-factory/workload-map",
+      "at": "2026-12-07T11:37:50Z"
+    },
+    {
+      "kind": "merged",
+      "repo": "we-promise/sure",
+      "number": 6230,
+      "title": "Stop permitting a name param on signup",
+      "url": "https://github.com/we-promise/sure/pull/6230",
+      "at": "2026-12-07T06:11:14Z"
     },
     {
       "kind": "replied",
-      "repo": "GoogleChrome/modern-web-guidance-src",
-      "number": 3642,
-      "title": "[Bug]: legacy-scan autofill-payment-form skips card fields with type=\"tel\"",
-      "url": "https://github.com/GoogleChrome/modern-web-guidance-src/issues/3642#issuecomment-6999837005",
-      "at": "2026-11-19T04:36:53Z"
-    },
-    {
-      "kind": "reviewed",
-      "repo": "pydata/xarray",
-      "number": 11916,
-      "url": "https://github.com/pydata/xarray/pull/11916",
-      "at": "2026-11-19T04:22:40Z"
+      "repo": "kubescape/kubescape",
+      "number": 6229,
+      "url": "https://github.com/kubescape/kubescape/pull/6229#discussion_r4820947542",
+      "at": "2026-12-07T04:37:27Z"
     },
     {
       "kind": "replied",
-      "repo": "pydata/xarray",
-      "number": 11916,
-      "url": "https://github.com/pydata/xarray/pull/11916#discussion_r4624291572",
-      "at": "2026-11-19T04:22:38Z"
+      "repo": "dsx-ai-factory/infra-controller",
+      "number": 9248,
+      "url": "https://github.com/dsx-ai-factory/infra-controller/pull/9248#discussion_r4820947428",
+      "at": "2026-12-07T04:37:26Z"
+    },
+    {
+      "kind": "pushed",
+      "repo": "dsx-ai-factory/infra-controller",
+      "url": "https://github.com/dsx-ai-factory/infra-controller",
+      "at": "2026-12-07T04:37:11Z"
+    },
+    {
+      "kind": "replied",
+      "repo": "quarkusio/quarkus",
+      "number": 59086,
+      "title": "http/3 + extension io.quarkus:quarkus-rest-servlet results in: ClassCastException io.vertx.core.http.impl.http3.Http3ServerConnection",
+      "url": "https://github.com/quarkusio/quarkus/issues/59086#issuecomment-7471917183",
+      "at": "2026-12-07T04:36:36Z"
     },
     {
       "kind": "opened",
-      "repo": "Nixtla/neuralforecast",
-      "number": 1777,
-      "title": "perf: sample PMM, GMM and NBMM by drawing the component index first",
-      "url": "https://github.com/Nixtla/neuralforecast/pull/1777",
-      "at": "2026-11-19T04:20:43Z"
+      "repo": "eclipse-vertx/vertx-grpc",
+      "number": 400,
+      "title": "Apply CallCredentials in the grpc-io client channel",
+      "url": "https://github.com/eclipse-vertx/vertx-grpc/pull/400",
+      "at": "2026-12-07T04:26:57Z"
     },
     {
       "kind": "pushed",
-      "repo": "Nixtla/neuralforecast",
-      "url": "https://github.com/Nixtla/neuralforecast",
-      "at": "2026-11-19T04:20:41Z"
-    },
-    {
-      "kind": "replied",
-      "repo": "redhat-developer/gitops-operator",
-      "number": 1566,
-      "title": "Manager does not detect Route CRD that appears after startup",
-      "url": "https://github.com/redhat-developer/gitops-operator/issues/1566#issuecomment-6999578891",
-      "at": "2026-11-19T04:20:26Z"
-    },
-    {
-      "kind": "opened",
-      "repo": "NVIDIA/nodewright",
-      "number": 1067,
-      "title": "fix(operator): replace stale or unreadable drain blockers",
-      "url": "https://github.com/NVIDIA/nodewright/pull/1067",
-      "at": "2026-11-19T04:20:24Z"
+      "repo": "eclipse-vertx/vertx-grpc",
+      "url": "https://github.com/eclipse-vertx/vertx-grpc",
+      "at": "2026-12-07T04:26:55Z"
     },
     {
       "kind": "pushed",
-      "repo": "NVIDIA/nodewright",
-      "url": "https://github.com/NVIDIA/nodewright",
-      "at": "2026-11-19T04:20:22Z"
-    },
-    {
-      "kind": "replied",
-      "repo": "NVIDIA/nodewright",
-      "number": 1061,
-      "title": "DrainNode keeps a drainBlocked_ record it should replace (follow-up to #756)",
-      "url": "https://github.com/NVIDIA/nodewright/issues/1061#issuecomment-6999446681",
-      "at": "2026-11-19T04:11:57Z"
-    },
-    {
-      "kind": "reviewed",
-      "repo": "alibaba/open-code-review",
-      "number": 1999,
-      "url": "https://github.com/alibaba/open-code-review/pull/1999",
-      "at": "2026-11-19T04:01:17Z"
-    },
-    {
-      "kind": "replied",
-      "repo": "alibaba/open-code-review",
-      "number": 1999,
-      "url": "https://github.com/alibaba/open-code-review/pull/1999#discussion_r4624162171",
-      "at": "2026-11-19T04:01:15Z"
-    },
-    {
-      "kind": "replied",
-      "repo": "dsx-ai-factory/nvke",
-      "number": 2288,
-      "title": "fix(controller): skip the node write when its conditions do not change",
-      "url": "https://github.com/dsx-ai-factory/nvke/pull/2288#issuecomment-6998973361",
-      "at": "2026-11-19T03:40:51Z"
+      "repo": "we-promise/sure",
+      "url": "https://github.com/we-promise/sure",
+      "at": "2026-12-07T04:24:56Z"
     },
     {
       "kind": "pushed",
-      "repo": "ansible/vscode-ansible",
-      "url": "https://github.com/ansible/vscode-ansible",
-      "at": "2026-11-19T03:38:19Z"
-    },
-    {
-      "kind": "pushed",
-      "repo": "dsx-ai-factory/nvke",
-      "url": "https://github.com/dsx-ai-factory/nvke",
-      "at": "2026-11-19T03:38:16Z"
-    },
-    {
-      "kind": "pushed",
-      "repo": "statsmodels/statsmodels",
-      "url": "https://github.com/statsmodels/statsmodels",
-      "at": "2026-11-19T03:38:12Z"
-    },
-    {
-      "kind": "opened",
-      "repo": "open-macaron/macaron",
-      "number": 183,
-      "title": "refactor(controller): provide PriceList once from BudgetModule",
-      "url": "https://github.com/open-macaron/macaron/pull/183",
-      "at": "2026-11-19T03:28:11Z"
-    },
-    {
-      "kind": "pushed",
-      "repo": "open-macaron/macaron",
-      "url": "https://github.com/open-macaron/macaron",
-      "at": "2026-11-19T03:27:52Z"
-    },
-    {
-      "kind": "reviewed",
-      "repo": "narwhals-dev/narwhals",
-      "number": 4167,
-      "url": "https://github.com/narwhals-dev/narwhals/pull/4167",
-      "at": "2026-11-19T00:00:10Z"
-    },
-    {
-      "kind": "reviewed",
-      "repo": "unit8co/darts",
-      "number": 3375,
-      "url": "https://github.com/unit8co/darts/pull/3375",
-      "at": "2026-11-18T23:58:30Z"
-    },
-    {
-      "kind": "reviewed",
-      "repo": "sktime/sktime",
-      "number": 11872,
-      "url": "https://github.com/sktime/sktime/pull/11872",
-      "at": "2026-11-18T23:55:04Z"
-    },
-    {
-      "kind": "replied",
-      "repo": "sktime/sktime",
-      "number": 11872,
-      "url": "https://github.com/sktime/sktime/pull/11872#discussion_r4622503641",
-      "at": "2026-11-18T23:55:02Z"
-    },
-    {
-      "kind": "reviewed",
-      "repo": "google-research/timesfm",
-      "number": 572,
-      "url": "https://github.com/google-research/timesfm/pull/572",
-      "at": "2026-11-18T23:51:33Z"
-    },
-    {
-      "kind": "opened",
-      "repo": "yalongwastaken/git-koi",
-      "number": 74,
-      "title": "render: split the module by purpose",
-      "url": "https://github.com/yalongwastaken/git-koi/pull/74",
-      "at": "2026-11-18T23:28:38Z"
-    },
-    {
-      "kind": "pushed",
-      "repo": "yalongwastaken/git-koi",
-      "url": "https://github.com/yalongwastaken/git-koi",
-      "at": "2026-11-18T23:28:32Z"
-    },
-    {
-      "kind": "opened",
-      "repo": "yalongwastaken/git-koi",
-      "number": 73,
-      "title": "render: name the literals that carry rules",
-      "url": "https://github.com/yalongwastaken/git-koi/pull/73",
-      "at": "2026-11-18T23:24:26Z"
-    },
-    {
-      "kind": "opened",
-      "repo": "yalongwastaken/git-koi",
-      "number": 72,
-      "title": "coat: carry organic markings to the tip of the nose",
-      "url": "https://github.com/yalongwastaken/git-koi/pull/72",
-      "at": "2026-11-18T23:10:08Z"
-    },
-    {
-      "kind": "issue",
-      "repo": "redhat-developer/mapt",
-      "number": 974,
-      "title": "[enhancement] glrunner: send the runner setup and Podman pulls through the proxy",
-      "url": "https://github.com/redhat-developer/mapt/issues/974",
-      "at": "2026-11-18T22:52:40Z"
-    },
-    {
-      "kind": "reviewed",
-      "repo": "dsx-ai-factory/nvke",
-      "number": 2381,
-      "url": "https://github.com/dsx-ai-factory/nvke/pull/2381",
-      "at": "2026-11-18T22:48:51Z"
-    },
-    {
-      "kind": "replied",
-      "repo": "dsx-ai-factory/nvke",
-      "number": 2381,
-      "url": "https://github.com/dsx-ai-factory/nvke/pull/2381#discussion_r4621929355",
-      "at": "2026-11-18T22:48:49Z"
-    },
-    {
-      "kind": "opened",
-      "repo": "google-research/timesfm",
-      "number": 578,
-      "title": "feat(timesfm_2p5): add fit_xreg_per_input to forecast_with_covariates",
-      "url": "https://github.com/google-research/timesfm/pull/578",
-      "at": "2026-11-18T22:43:49Z"
-    },
-    {
-      "kind": "pushed",
-      "repo": "google-research/timesfm",
-      "url": "https://github.com/google-research/timesfm",
-      "at": "2026-11-18T22:43:47Z"
-    },
-    {
-      "kind": "replied",
-      "repo": "redhat-developer/mapt",
-      "number": 962,
-      "title": "feat(azure): allow Lsv3, Lasv3 and M sizes for nested virt",
-      "url": "https://github.com/redhat-developer/mapt/pull/962#issuecomment-6993800975",
-      "at": "2026-11-18T22:42:46Z"
-    },
-    {
-      "kind": "replied",
-      "repo": "dsx-ai-factory/nvke",
-      "number": 2336,
-      "title": "feat(controller): log node agent readiness transitions with a typed probe cause",
-      "url": "https://github.com/dsx-ai-factory/nvke/pull/2336#issuecomment-6993644312",
-      "at": "2026-11-18T22:35:06Z"
-    },
-    {
-      "kind": "replied",
-      "repo": "lmcinnes/umap",
-      "number": 1353,
-      "title": "Fix parametric UMAP cross entropy for log probabilities",
-      "url": "https://github.com/lmcinnes/umap/pull/1353#issuecomment-6993634006",
-      "at": "2026-11-18T22:34:36Z"
-    },
-    {
-      "kind": "replied",
-      "repo": "dsx-ai-factory/nvke",
-      "number": 2337,
-      "title": "fix(efi): propagate required storage cleanup failures",
-      "url": "https://github.com/dsx-ai-factory/nvke/pull/2337#issuecomment-6993437824",
-      "at": "2026-11-18T22:25:55Z"
+      "repo": "emilk/egui",
+      "url": "https://github.com/emilk/egui",
+      "at": "2026-12-07T04:24:47Z"
     },
     {
       "kind": "pushed",
       "repo": "atishay-kasliwal/atriveo-app",
       "url": "https://github.com/atishay-kasliwal/atriveo-app",
-      "at": "2026-11-18T19:30:59Z"
+      "at": "2026-12-06T19:28:19Z"
+    },
+    {
+      "kind": "replied",
+      "repo": "NVIDIA-NeMo/Guardrails",
+      "number": 2648,
+      "title": "bug: streamed single-call bot message is returned and checked with its last chunk repeated",
+      "url": "https://github.com/NVIDIA-NeMo/Guardrails/issues/2648#issuecomment-7460809480",
+      "at": "2026-12-06T16:32:02Z"
     },
     {
       "kind": "opened",
-      "repo": "kiali/kiali",
-      "number": 10567,
-      "title": "Add since and to parameters to the get_metrics tool",
-      "url": "https://github.com/kiali/kiali/pull/10567",
-      "at": "2026-11-18T13:03:48Z"
-    },
-    {
-      "kind": "merged",
-      "repo": "atishay-kasliwal/atriveo-app",
-      "number": 169,
-      "title": "Today: minimal, compact cards; more applications per screen",
-      "url": "https://github.com/atishay-kasliwal/atriveo-app/pull/169",
-      "at": "2026-11-18T12:57:37Z"
+      "repo": "optiland/optiland",
+      "number": 1277,
+      "title": "feat(optimization): add an iterated local search optimizer",
+      "url": "https://github.com/optiland/optiland/pull/1277",
+      "at": "2026-12-06T16:30:20Z"
     },
     {
       "kind": "pushed",
-      "repo": "ansible/ansible-lint",
-      "url": "https://github.com/ansible/ansible-lint",
-      "at": "2026-11-18T09:13:08Z"
+      "repo": "optiland/optiland",
+      "url": "https://github.com/optiland/optiland",
+      "at": "2026-12-06T16:30:03Z"
     },
     {
-      "kind": "merged",
-      "repo": "atishay-kasliwal/atriveo-app",
-      "number": 168,
-      "title": "ship: a website-only release no longer stops silently",
-      "url": "https://github.com/atishay-kasliwal/atriveo-app/pull/168",
-      "at": "2026-11-18T03:32:16Z"
+      "kind": "opened",
+      "repo": "eclipse-vertx/vert.x",
+      "number": 6619,
+      "title": "Do not send content in an HTTP/2 HEAD, 204 or 304 response",
+      "url": "https://github.com/eclipse-vertx/vert.x/pull/6619",
+      "at": "2026-12-06T04:49:55Z"
     },
     {
-      "kind": "merged",
-      "repo": "atishay-kasliwal/atriveo-app",
-      "number": 167,
-      "title": "Job Matching: minimal, compact, one screen",
-      "url": "https://github.com/atishay-kasliwal/atriveo-app/pull/167",
-      "at": "2026-11-18T03:26:39Z"
+      "kind": "opened",
+      "repo": "eclipse-vertx/vert.x",
+      "number": 6618,
+      "title": "Do not compress an HTTP/2 response the application already encoded",
+      "url": "https://github.com/eclipse-vertx/vert.x/pull/6618",
+      "at": "2026-12-06T04:49:53Z"
+    },
+    {
+      "kind": "replied",
+      "repo": "ansible/molecule",
+      "number": 4734,
+      "title": "fix: run a custom verify playbook named in a sequence",
+      "url": "https://github.com/ansible/molecule/pull/4734#issuecomment-7448239004",
+      "at": "2026-12-06T00:17:11Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "python-poetry/poetry",
+      "number": 11307,
+      "url": "https://github.com/python-poetry/poetry/pull/11307",
+      "at": "2026-12-05T05:14:21Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "evidentlyai/evidently",
+      "number": 2010,
+      "url": "https://github.com/evidentlyai/evidently/pull/2010",
+      "at": "2026-12-05T03:35:00Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "mem0ai/mem0",
+      "number": 8207,
+      "url": "https://github.com/mem0ai/mem0/pull/8207",
+      "at": "2026-12-05T03:33:52Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "crewAIInc/crewAI",
+      "number": 10233,
+      "url": "https://github.com/crewAIInc/crewAI/pull/10233",
+      "at": "2026-12-05T03:32:45Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "ibis-project/ibis",
+      "number": 12240,
+      "url": "https://github.com/ibis-project/ibis/pull/12240",
+      "at": "2026-12-05T03:31:37Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "holoviz/hvplot",
+      "number": 1787,
+      "url": "https://github.com/holoviz/hvplot/pull/1787",
+      "at": "2026-12-05T03:30:28Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "axios/axios",
+      "number": 11524,
+      "url": "https://github.com/axios/axios/pull/11524",
+      "at": "2026-12-05T03:29:21Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "restic/restic",
+      "number": 22243,
+      "url": "https://github.com/restic/restic/pull/22243",
+      "at": "2026-12-05T03:28:13Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "pdm-project/pdm",
+      "number": 4047,
+      "url": "https://github.com/pdm-project/pdm/pull/4047",
+      "at": "2026-12-05T03:27:05Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "fsspec/s3fs",
+      "number": 1099,
+      "url": "https://github.com/fsspec/s3fs/pull/1099",
+      "at": "2026-12-05T03:25:56Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "modelcontextprotocol/python-sdk",
+      "number": 3970,
+      "url": "https://github.com/modelcontextprotocol/python-sdk/pull/3970",
+      "at": "2026-12-05T03:24:47Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "fairlearn/fairlearn",
+      "number": 1847,
+      "url": "https://github.com/fairlearn/fairlearn/pull/1847",
+      "at": "2026-12-05T03:23:38Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "scikit-learn-contrib/imbalanced-learn",
+      "number": 1254,
+      "url": "https://github.com/scikit-learn-contrib/imbalanced-learn/pull/1254",
+      "at": "2026-12-05T03:22:30Z"
+    },
+    {
+      "kind": "pushed",
+      "repo": "eclipse-vertx/vert.x",
+      "url": "https://github.com/eclipse-vertx/vert.x",
+      "at": "2026-12-05T03:21:55Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "tokio-rs/axum",
+      "number": 4009,
+      "url": "https://github.com/tokio-rs/axum/pull/4009",
+      "at": "2026-12-05T03:21:21Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "spf13/viper",
+      "number": 2198,
+      "url": "https://github.com/spf13/viper/pull/2198",
+      "at": "2026-12-05T03:20:12Z"
+    },
+    {
+      "kind": "replied",
+      "repo": "spf13/viper",
+      "number": 2198,
+      "url": "https://github.com/spf13/viper/pull/2198#discussion_r4808741462",
+      "at": "2026-12-05T03:20:10Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "spf13/pflag",
+      "number": 563,
+      "url": "https://github.com/spf13/pflag/pull/563",
+      "at": "2026-12-05T03:19:02Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "mwaskom/seaborn",
+      "number": 4056,
+      "url": "https://github.com/mwaskom/seaborn/pull/4056",
+      "at": "2026-12-05T03:17:54Z"
+    },
+    {
+      "kind": "replied",
+      "repo": "mwaskom/seaborn",
+      "number": 4056,
+      "url": "https://github.com/mwaskom/seaborn/pull/4056#discussion_r4808729899",
+      "at": "2026-12-05T03:17:51Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "simonw/sqlite-utils",
+      "number": 992,
+      "url": "https://github.com/simonw/sqlite-utils/pull/992",
+      "at": "2026-12-05T03:16:45Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "iamkun/dayjs",
+      "number": 3398,
+      "url": "https://github.com/iamkun/dayjs/pull/3398",
+      "at": "2026-12-05T03:15:38Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "pallets/werkzeug",
+      "number": 3357,
+      "url": "https://github.com/pallets/werkzeug/pull/3357",
+      "at": "2026-12-05T03:14:31Z"
+    },
+    {
+      "kind": "replied",
+      "repo": "agno-agi/agno",
+      "number": 12134,
+      "title": "[Bug] A failed MCP tool call reaches the model as the repr of its content blocks",
+      "url": "https://github.com/agno-agi/agno/issues/12134#issuecomment-7420095391",
+      "at": "2026-12-04T18:13:22Z"
+    },
+    {
+      "kind": "replied",
+      "repo": "eclipse-vertx/vert.x",
+      "number": 6612,
+      "title": "HttpClient re-resolves its origin every 5 minutes on the event loop under a lock: with the blocking resolver all event loops stall (regression from 4.x)",
+      "url": "https://github.com/eclipse-vertx/vert.x/issues/6612#issuecomment-7420093753",
+      "at": "2026-12-04T18:13:18Z"
+    },
+    {
+      "kind": "replied",
+      "repo": "quarkusio/quarkus",
+      "number": 59081,
+      "title": "quarkus-maven-plugin as a build extension makes Maven 3.9 deploy every maven-metadata.xml twice (Sisu index of quarkus-bootstrap-maven4-resolver)",
+      "url": "https://github.com/quarkusio/quarkus/issues/59081#issuecomment-7419893844",
+      "at": "2026-12-04T18:05:10Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "dsx-ai-factory/nvke",
+      "number": 2549,
+      "url": "https://github.com/dsx-ai-factory/nvke/pull/2549",
+      "at": "2026-12-04T17:56:49Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "unionai-oss/pandera",
+      "number": 2715,
+      "url": "https://github.com/unionai-oss/pandera/pull/2715",
+      "at": "2026-12-04T17:54:46Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "qdrant/qdrant-client",
+      "number": 1738,
+      "url": "https://github.com/qdrant/qdrant-client/pull/1738",
+      "at": "2026-12-04T17:53:15Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "confident-ai/deepeval",
+      "number": 3839,
+      "url": "https://github.com/confident-ai/deepeval/pull/3839",
+      "at": "2026-12-04T17:52:02Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "huggingface/evaluate",
+      "number": 914,
+      "url": "https://github.com/huggingface/evaluate/pull/914",
+      "at": "2026-12-04T17:50:54Z"
+    },
+    {
+      "kind": "replied",
+      "repo": "huggingface/evaluate",
+      "number": 914,
+      "url": "https://github.com/huggingface/evaluate/pull/914#discussion_r4803611041",
+      "at": "2026-12-04T17:50:53Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "labstack/echo",
+      "number": 3258,
+      "url": "https://github.com/labstack/echo/pull/3258",
+      "at": "2026-12-04T17:49:41Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "ibis-project/ibis",
+      "number": 12246,
+      "url": "https://github.com/ibis-project/ibis/pull/12246",
+      "at": "2026-12-04T17:48:32Z"
+    },
+    {
+      "kind": "replied",
+      "repo": "ibis-project/ibis",
+      "number": 12246,
+      "url": "https://github.com/ibis-project/ibis/pull/12246#discussion_r4803581119",
+      "at": "2026-12-04T17:48:29Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "huggingface/smolagents",
+      "number": 3356,
+      "url": "https://github.com/huggingface/smolagents/pull/3356",
+      "at": "2026-12-04T17:47:23Z"
+    },
+    {
+      "kind": "reviewed",
+      "repo": "optuna/optuna",
+      "number": 7001,
+      "url": "https://github.com/optuna/optuna/pull/7001",
+      "at": "2026-12-04T17:46:16Z"
     }
   ],
   "owners": {
-    "scipy": {
-      "name": "SciPy",
-      "avatar": "https://avatars.githubusercontent.com/u/288277?v=4&s=48"
+    "atishay-kasliwal": {
+      "name": null,
+      "avatar": "https://avatars.githubusercontent.com/u/61780293?v=4&s=48"
     },
-    "huggingface": {
-      "name": "Hugging Face",
-      "avatar": "https://avatars.githubusercontent.com/u/25720743?v=4&s=48"
+    "kubescape": {
+      "name": "Kubescape",
+      "avatar": "https://avatars.githubusercontent.com/u/100554170?v=4&s=48"
     },
-    "NVIDIA": {
-      "name": "NVIDIA Corporation",
-      "avatar": "https://avatars.githubusercontent.com/u/1728152?v=4&s=48"
+    "ggml-org": {
+      "name": "ggml",
+      "avatar": "https://avatars.githubusercontent.com/u/134263123?v=4&s=48"
     },
-    "narwhals-dev": {
-      "name": "Narwhals Dev",
-      "avatar": "https://avatars.githubusercontent.com/u/169070048?v=4&s=48"
-    },
-    "Lightning-AI": {
-      "name": "⚡️ Lightning AI ",
-      "avatar": "https://avatars.githubusercontent.com/u/58386951?v=4&s=48"
-    },
-    "sktime": {
-      "name": "sktime",
-      "avatar": "https://avatars.githubusercontent.com/u/56396127?v=4&s=48"
-    },
-    "optuna": {
-      "name": "Optuna",
-      "avatar": "https://avatars.githubusercontent.com/u/57251745?v=4&s=48"
-    },
-    "fairlearn": {
-      "name": "Fairlearn",
-      "avatar": "https://avatars.githubusercontent.com/u/54074260?v=4&s=48"
-    },
-    "unit8co": {
-      "name": "Unit8 SA",
-      "avatar": "https://avatars.githubusercontent.com/u/39619745?v=4&s=48"
-    },
-    "google-research": {
-      "name": "Google Research",
-      "avatar": "https://avatars.githubusercontent.com/u/43830688?v=4&s=48"
-    },
-    "podman-desktop": {
-      "name": "Podman Desktop",
-      "avatar": "https://avatars.githubusercontent.com/u/129859460?v=4&s=48"
-    },
-    "kiali": {
-      "name": "Kiali",
-      "avatar": "https://avatars.githubusercontent.com/u/36001875?v=4&s=48"
-    },
-    "redhat-developer": {
-      "name": "Red Hat",
-      "avatar": "https://avatars.githubusercontent.com/u/11033755?v=4&s=48"
-    },
-    "statsmodels": {
-      "name": "statsmodels",
-      "avatar": "https://avatars.githubusercontent.com/u/717666?v=4&s=48"
-    },
-    "GoogleChrome": {
-      "name": "GoogleChrome",
-      "avatar": "https://avatars.githubusercontent.com/u/1778935?v=4&s=48"
-    },
-    "pydata": {
-      "name": "Python for Data",
-      "avatar": "https://avatars.githubusercontent.com/u/1284191?v=4&s=48"
-    },
-    "Nixtla": {
-      "name": "Nixtla",
-      "avatar": "https://avatars.githubusercontent.com/u/79945230?v=4&s=48"
-    },
-    "alibaba": {
-      "name": "Alibaba",
-      "avatar": "https://avatars.githubusercontent.com/u/1961952?v=4&s=48"
+    "emilk": {
+      "name": null,
+      "avatar": "https://avatars.githubusercontent.com/u/1148717?v=4&s=48"
     },
     "dsx-ai-factory": {
       "name": "NVIDIA",
       "avatar": "https://avatars.githubusercontent.com/u/311157577?v=4&s=48"
     },
+    "we-promise": {
+      "name": "We Promise",
+      "avatar": "https://avatars.githubusercontent.com/u/222344567?v=4&s=48"
+    },
+    "quarkusio": {
+      "name": "QuarkusIO",
+      "avatar": "https://avatars.githubusercontent.com/u/47638783?v=4&s=48"
+    },
+    "eclipse-vertx": {
+      "name": "Eclipse Vert.x",
+      "avatar": "https://avatars.githubusercontent.com/u/19804680?v=4&s=48"
+    },
+    "NVIDIA-NeMo": {
+      "name": "NVIDIA NeMo",
+      "avatar": "https://avatars.githubusercontent.com/u/213689629?v=4&s=48"
+    },
+    "optiland": {
+      "name": "optiland",
+      "avatar": "https://avatars.githubusercontent.com/u/272874188?v=4&s=48"
+    },
     "ansible": {
       "name": "Ansible",
       "avatar": "https://avatars.githubusercontent.com/u/1507452?v=4&s=48"
     },
-    "open-macaron": {
-      "name": "Open Macaron",
-      "avatar": "https://avatars.githubusercontent.com/u/342991704?v=4&s=48"
+    "python-poetry": {
+      "name": "Poetry",
+      "avatar": "https://avatars.githubusercontent.com/u/48722593?v=4&s=48"
     },
-    "yalongwastaken": {
-      "name": null,
-      "avatar": "https://avatars.githubusercontent.com/u/142839048?v=4&s=48"
+    "evidentlyai": {
+      "name": "Evidently AI",
+      "avatar": "https://avatars.githubusercontent.com/u/75031056?v=4&s=48"
     },
-    "lmcinnes": {
-      "name": null,
-      "avatar": "https://avatars.githubusercontent.com/u/11962885?v=4&s=48"
+    "mem0ai": {
+      "name": "Mem0",
+      "avatar": "https://avatars.githubusercontent.com/u/137054526?v=4&s=48"
     },
-    "atishay-kasliwal": {
+    "crewAIInc": {
+      "name": "crewAI",
+      "avatar": "https://avatars.githubusercontent.com/u/170677839?v=4&s=48"
+    },
+    "ibis-project": {
+      "name": "Ibis Project",
+      "avatar": "https://avatars.githubusercontent.com/u/27442526?v=4&s=48"
+    },
+    "holoviz": {
+      "name": "HoloViz",
+      "avatar": "https://avatars.githubusercontent.com/u/51678735?v=4&s=48"
+    },
+    "axios": {
+      "name": "axios",
+      "avatar": "https://avatars.githubusercontent.com/u/32372333?v=4&s=48"
+    },
+    "restic": {
+      "name": "The restic backup program",
+      "avatar": "https://avatars.githubusercontent.com/u/10073512?v=4&s=48"
+    },
+    "pdm-project": {
+      "name": "PDM",
+      "avatar": "https://avatars.githubusercontent.com/u/59549022?v=4&s=48"
+    },
+    "fsspec": {
+      "name": "python filesystem spec",
+      "avatar": "https://avatars.githubusercontent.com/u/92825505?v=4&s=48"
+    },
+    "modelcontextprotocol": {
+      "name": "Model Context Protocol",
+      "avatar": "https://avatars.githubusercontent.com/u/182288589?v=4&s=48"
+    },
+    "fairlearn": {
+      "name": "Fairlearn",
+      "avatar": "https://avatars.githubusercontent.com/u/54074260?v=4&s=48"
+    },
+    "scikit-learn-contrib": {
+      "name": "Scikit Learn Contrib",
+      "avatar": "https://avatars.githubusercontent.com/u/17349883?v=4&s=48"
+    },
+    "tokio-rs": {
+      "name": "Tokio",
+      "avatar": "https://avatars.githubusercontent.com/u/20248544?v=4&s=48"
+    },
+    "spf13": {
       "name": null,
-      "avatar": "https://avatars.githubusercontent.com/u/61780293?v=4&s=48"
+      "avatar": "https://avatars.githubusercontent.com/u/173412?v=4&s=48"
+    },
+    "mwaskom": {
+      "name": null,
+      "avatar": "https://avatars.githubusercontent.com/u/315810?v=4&s=48"
+    },
+    "simonw": {
+      "name": null,
+      "avatar": "https://avatars.githubusercontent.com/u/9599?v=4&s=48"
+    },
+    "iamkun": {
+      "name": null,
+      "avatar": "https://avatars.githubusercontent.com/u/17680888?v=4&s=48"
+    },
+    "pallets": {
+      "name": "Pallets",
+      "avatar": "https://avatars.githubusercontent.com/u/16748505?v=4&s=48"
+    },
+    "agno-agi": {
+      "name": "Agno",
+      "avatar": "https://avatars.githubusercontent.com/u/104874993?v=4&s=48"
+    },
+    "unionai-oss": {
+      "name": "Unionai Oss",
+      "avatar": "https://avatars.githubusercontent.com/u/94206482?v=4&s=48"
+    },
+    "qdrant": {
+      "name": "Qdrant",
+      "avatar": "https://avatars.githubusercontent.com/u/73504361?v=4&s=48"
+    },
+    "confident-ai": {
+      "name": "Confident AI",
+      "avatar": "https://avatars.githubusercontent.com/u/130858411?v=4&s=48"
+    },
+    "huggingface": {
+      "name": "Hugging Face",
+      "avatar": "https://avatars.githubusercontent.com/u/25720743?v=4&s=48"
+    },
+    "labstack": {
+      "name": "LabStack LLC",
+      "avatar": "https://avatars.githubusercontent.com/u/2624634?v=4&s=48"
+    },
+    "optuna": {
+      "name": "Optuna",
+      "avatar": "https://avatars.githubusercontent.com/u/57251745?v=4&s=48"
     }
   },
-  "contributionsLast30Days": 1013,
+  "contributionsLast30Days": 860,
   "dailyContributions": [
-    39,
-    68,
-    64,
-    34,
-    112,
-    103,
-    125,
-    48,
-    12,
-    48,
-    0,
-    20,
-    12,
-    32,
-    21,
-    15,
-    10,
-    6,
     4,
     30,
-    21,
-    34,
-    28,
+    30,
+    35,
+    29,
     11,
     5,
-    20,
-    27,
-    24,
+    22,
     28,
-    12
+    26,
+    28,
+    48,
+    43,
+    4,
+    10,
+    27,
+    40,
+    63,
+    9,
+    52,
+    32,
+    26,
+    120,
+    5,
+    43,
+    30,
+    43,
+    2,
+    5,
+    10
   ],
   "mergedUpstream": {
-    "pullRequests": 51,
-    "repositories": 17,
+    "pullRequests": 101,
+    "repositories": 33,
     "url": "https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Aatishay-kasliwal%20is%3Amerged%20-user%3Aatishay-kasliwal"
   }
 }

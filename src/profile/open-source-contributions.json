@@ -1,62 +1,159 @@
 {
   "login": "atishay-kasliwal",
-  "verifiedAt": "2026-11-19T18:54:58.909Z",
+  "verifiedAt": "2026-12-07T15:59:07.056Z",
   "source": "GitHub GraphQL API: search is:pr author:atishay-kasliwal -user:atishay-kasliwal, and reviewed-by for reviews",
   "repositoryLanguages": {
+    "agronholm/anyio": "Python",
+    "agronholm/typeguard": "Python",
+    "aio-libs/aiohttp": "Python",
+    "ajv-validator/ajv": "TypeScript",
     "alibaba/open-code-review": "Go",
     "anefzaoui/misterdownloadmanager": "Rust",
     "ansible/ansible-lint": "Python",
     "ansible/molecule": "Python",
     "ansible/vscode-ansible": "TypeScript",
+    "apache/airflow": "Python",
+    "arviz-devs/arviz-base": "Python",
+    "arviz-devs/arviz-stats": "Python",
     "aschiff98/triangle-startups-community": "TypeScript",
+    "axios/axios": "JavaScript",
+    "bambinos/bambi": "Python",
+    "BerriAI/litellm": "Python",
+    "CamDavidsonPilon/lifelines": "Python",
+    "celery/celery": "Python",
+    "celery/kombu": "Python",
+    "charmbracelet/lipgloss": "Go",
     "CiscoTestAutomation/genieparser": "Python",
+    "cleanlab/cleanlab": "Python",
     "cockpit-project/cockpit": "Python",
     "cockpit-project/cockpit-podman": "JavaScript",
+    "confident-ai/deepeval": "Python",
+    "crewAIInc/crewAI": "Python",
+    "date-fns/date-fns": "TypeScript",
+    "deepset-ai/haystack": "Python",
+    "dottxt-ai/outlines": "Python",
     "dsx-ai-factory/infra-controller": "Rust",
     "dsx-ai-factory/nvke": "Go",
     "dsx-ai-factory/nvkr": "Go",
     "dsx-ai-factory/workload-map": "Go",
+    "eclipse-vertx/vert.x": "Java",
+    "eclipse-vertx/vertx-grpc": "Java",
+    "EleutherAI/lm-evaluation-harness": "Python",
     "emilk/egui": "Rust",
     "emmabostian/developer-portfolios": "Python",
+    "encode/httpx": "Python",
     "EthanHenrickson/math-mcp": "TypeScript",
+    "evidentlyai/evidently": "Jupyter Notebook",
     "fairlearn/fairlearn": "Python",
+    "feature-engine/feature_engine": "Python",
     "FrostyX/tracer": "Python",
+    "fsspec/filesystem_spec": "Python",
+    "fsspec/s3fs": "Python",
+    "ggml-org/llama.cpp": "C++",
+    "gin-gonic/gin": "Go",
+    "go-chi/chi": "Go",
+    "go-gorm/gorm": "Go",
+    "gofiber/fiber": "Go",
     "google-research/timesfm": "Python",
     "grafana/grafana-infinity-datasource": "TypeScript",
+    "holoviz/hvplot": "Python",
+    "huggingface/accelerate": "Python",
+    "huggingface/datasets": "Python",
+    "huggingface/evaluate": "Python",
+    "huggingface/huggingface_hub": "Python",
+    "huggingface/sentence-transformers": "Python",
+    "huggingface/smolagents": "Python",
+    "huggingface/trl": "Python",
     "hushh-labs/hushh-research": "Python",
+    "iamkun/dayjs": "JavaScript",
+    "ibis-project/ibis": "Python",
     "intuit/infigraph": "Rust",
     "intuit/stunt-double": "Python",
+    "jqlang/jq": "C",
+    "kedro-org/kedro": "Python",
     "keycloak/keycloak": "Java",
     "kiali/kiali": "Go",
+    "kroxylicious/kroxylicious": "Java",
+    "kubescape/kubescape": "Go",
+    "labstack/echo": "Go",
+    "larastan/larastan": "PHP",
+    "Lightning-AI/torchmetrics": "Python",
     "lmcinnes/umap": "Python",
+    "lodash/lodash": "JavaScript",
+    "markedjs/marked": "JavaScript",
+    "mem0ai/mem0": "Python",
     "mezmo/aura": "Rust",
     "mezmo/rig": "Rust",
+    "mlflow/mlflow": "Python",
+    "modelcontextprotocol/python-sdk": "Python",
+    "mwaskom/seaborn": "Python",
     "narwhals-dev/narwhals": "Python",
     "neo4j/graph-data-science": "Java",
+    "Netflix/metaflow": "Python",
+    "Nixtla/mlforecast": "Python",
     "Nixtla/neuralforecast": "Python",
+    "Nixtla/statsforecast": "Python",
+    "Nixtla/utilsforecast": "Python",
     "numaproj/numaflow": "Rust",
     "numaproj/numaflow-python": "Python",
     "numaproj/numaflow-rs": "Rust",
+    "NVIDIA/NeMo-Agent-Toolkit": "Python",
     "NVIDIA/nodewright": "Go",
+    "nvm-sh/nvm": "Shell",
     "open-macaron/macaron": "TypeScript",
     "opensearch-project/opensearch-py-ml": "Python",
+    "optiland/optiland": "Python",
     "optuna/optuna": "Python",
     "OSSAfrica/skillguard": "Go",
     "PackageKit/PackageKit": "C",
+    "pallets/werkzeug": "Python",
+    "pdm-project/pdm": "Python",
+    "plotly/plotly.py": "Python",
     "podman-desktop/podman-desktop": "TypeScript",
+    "psf/black": "Python",
+    "PyCQA/isort": "Python",
     "pydata/xarray": "Python",
+    "pymc-devs/pytensor": "Python",
+    "pypa/setuptools": "Python",
+    "pytest-dev/pytest": "Python",
+    "Python-Markdown/markdown": "Python",
+    "python-poetry/poetry": "Python",
+    "qdrant/qdrant-client": "Python",
+    "raphaelvallat/pingouin": "Python",
     "redhat-developer/gitops-operator": "Go",
     "redhat-developer/mapt": "Go",
+    "redis/redis-py": "Python",
+    "restic/restic": "Go",
+    "rs/zerolog": "Go",
+    "scikit-learn-contrib/imbalanced-learn": "Python",
+    "scipy/scipy": "Python",
     "Seagey/couch-tv": "JavaScript",
+    "shap/shap": "Jupyter Notebook",
+    "sharkdp/fd": "Rust",
+    "simonw/datasette": "Python",
+    "simonw/llm": "Python",
+    "simonw/sqlite-utils": "Python",
+    "sktime/pytorch-forecasting": "Python",
+    "sktime/skpro": "Python",
     "sktime/sktime": "Python",
+    "spf13/cobra": "Go",
+    "spf13/pflag": "Go",
+    "spf13/viper": "Go",
     "splunk/security_content": "Python",
     "statsmodels/statsmodels": "Python",
+    "stretchr/testify": "Go",
     "temporalio/sdk-typescript": "TypeScript",
     "The-PR-Agent/pr-agent": "Python",
+    "tokio-rs/axum": "Rust",
     "tonl-dev/tonl": "TypeScript",
+    "uber/causalml": "Python",
+    "unionai-oss/pandera": "Python",
     "unit8co/darts": "Python",
     "ustaxes/UsTaxes": "TypeScript",
-    "yalongwastaken/git-koi": "Rust"
+    "we-promise/sure": "Ruby",
+    "yalongwastaken/git-koi": "Rust",
+    "yaml/pyyaml": "Python",
+    "zellij-org/zellij": "Rust"
   },
   "pullRequests": [
     {
@@ -115,15 +212,26 @@
       "closedAt": null
     },
     {
+      "repository": "ansible/ansible-lint",
+      "number": 5273,
+      "title": "fix: render task vars that hold templates in jinja[invalid]",
+      "url": "https://github.com/ansible/ansible-lint/pull/5273",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-11-30T03:50:44Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
+    {
       "repository": "ansible/molecule",
       "number": 4734,
       "title": "fix: run a custom verify playbook named in a sequence",
       "url": "https://github.com/ansible/molecule/pull/4734",
-      "state": "open",
+      "state": "closed",
       "draft": false,
       "createdAt": "2026-11-05T22:06:06Z",
       "mergedAt": null,
-      "closedAt": null
+      "closedAt": "2026-12-06T00:17:12Z"
     },
     {
       "repository": "ansible/vscode-ansible",
@@ -137,6 +245,39 @@
       "closedAt": null
     },
     {
+      "repository": "apache/airflow",
+      "number": 77853,
+      "title": "Stop CLI printing argparse.FileType deprecation warnings on Python 3.14",
+      "url": "https://github.com/apache/airflow/pull/77853",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-12-01T05:54:08Z",
+      "mergedAt": "2026-12-03T13:00:15Z",
+      "closedAt": "2026-12-03T13:00:15Z"
+    },
+    {
+      "repository": "apache/airflow",
+      "number": 78097,
+      "title": "Explain why is_stdout has no stderr counterpart",
+      "url": "https://github.com/apache/airflow/pull/78097",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-12-04T05:31:41Z",
+      "mergedAt": "2026-12-04T08:07:14Z",
+      "closedAt": "2026-12-04T08:07:14Z"
+    },
+    {
+      "repository": "arviz-devs/arviz-stats",
+      "number": 579,
+      "title": "Round the Pareto tail length up, as posterior and loo do",
+      "url": "https://github.com/arviz-devs/arviz-stats/pull/579",
+      "state": "closed",
+      "draft": false,
+      "createdAt": "2026-11-24T01:12:22Z",
+      "mergedAt": null,
+      "closedAt": "2026-11-24T22:36:43Z"
+    },
+    {
       "repository": "aschiff98/triangle-startups-community",
       "number": 22,
       "title": "Add job export comparison command",
@@ -144,6 +285,17 @@
       "state": "open",
       "draft": false,
       "createdAt": "2026-11-05T02:22:23Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
+    {
+      "repository": "bambinos/bambi",
+      "number": 1112,
+      "title": "Add the regularized horseshoe prior",
+      "url": "https://github.com/bambinos/bambi/pull/1112",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-12-04T05:21:12Z",
       "mergedAt": null,
       "closedAt": null
     },
@@ -163,11 +315,11 @@
       "number": 23896,
       "title": "systemd: Stop journal queries when leaving the logs list",
       "url": "https://github.com/cockpit-project/cockpit/pull/23896",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-03T20:16:23Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-11-23T19:56:40Z",
+      "closedAt": "2026-11-23T19:56:40Z"
     },
     {
       "repository": "cockpit-project/cockpit",
@@ -218,9 +370,20 @@
       "number": 23924,
       "title": "Fix two browser console warnings: unload listeners and the terminal theme select",
       "url": "https://github.com/cockpit-project/cockpit/pull/23924",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-10T23:14:03Z",
+      "mergedAt": "2026-12-03T10:15:11Z",
+      "closedAt": "2026-12-03T10:15:11Z"
+    },
+    {
+      "repository": "cockpit-project/cockpit",
+      "number": 23993,
+      "title": "storage: Format size fields in a way Number() can parse",
+      "url": "https://github.com/cockpit-project/cockpit/pull/23993",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-12-03T05:42:23Z",
       "mergedAt": null,
       "closedAt": null
     },
@@ -284,9 +447,20 @@
       "number": 2337,
       "title": "fix(efi): propagate required storage cleanup failures",
       "url": "https://github.com/dsx-ai-factory/nvke/pull/2337",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-15T15:43:12Z",
+      "mergedAt": "2026-11-25T00:24:56Z",
+      "closedAt": "2026-11-25T00:24:56Z"
+    },
+    {
+      "repository": "dsx-ai-factory/nvke",
+      "number": 2423,
+      "title": "fix(controller): bind every node-local DNS zone to the local IP",
+      "url": "https://github.com/dsx-ai-factory/nvke/pull/2423",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-11-22T01:40:06Z",
       "mergedAt": null,
       "closedAt": null
     },
@@ -401,26 +575,147 @@
       "closedAt": "2026-11-16T08:35:32Z"
     },
     {
-      "repository": "emilk/egui",
-      "number": 8892,
-      "title": "Fix the first frame's content_rect when the zoom factor is set before it",
-      "url": "https://github.com/emilk/egui/pull/8892",
+      "repository": "dsx-ai-factory/workload-map",
+      "number": 758,
+      "title": "feat(cli): complete only names matching -l/--selector",
+      "url": "https://github.com/dsx-ai-factory/workload-map/pull/758",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-11-30T18:26:19Z",
+      "mergedAt": "2026-12-01T10:20:14Z",
+      "closedAt": "2026-12-01T10:20:14Z"
+    },
+    {
+      "repository": "dsx-ai-factory/workload-map",
+      "number": 768,
+      "title": "test(e2e): record a CronJob resuming and scheduling a Job",
+      "url": "https://github.com/dsx-ai-factory/workload-map/pull/768",
       "state": "open",
       "draft": false,
-      "createdAt": "2026-11-15T16:26:31Z",
+      "createdAt": "2026-12-03T16:13:31Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
+    {
+      "repository": "eclipse-vertx/vert.x",
+      "number": 6618,
+      "title": "Do not compress an HTTP/2 response the application already encoded",
+      "url": "https://github.com/eclipse-vertx/vert.x/pull/6618",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-12-06T04:49:53Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
+    {
+      "repository": "eclipse-vertx/vert.x",
+      "number": 6619,
+      "title": "Do not send content in an HTTP/2 HEAD, 204 or 304 response",
+      "url": "https://github.com/eclipse-vertx/vert.x/pull/6619",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-12-06T04:49:55Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
+    {
+      "repository": "eclipse-vertx/vertx-grpc",
+      "number": 400,
+      "title": "Apply CallCredentials in the grpc-io client channel",
+      "url": "https://github.com/eclipse-vertx/vertx-grpc/pull/400",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-12-07T04:26:57Z",
       "mergedAt": null,
       "closedAt": null
     },
     {
       "repository": "emilk/egui",
+      "number": 8892,
+      "title": "Fix the first frame's content_rect when the zoom factor is set before it",
+      "url": "https://github.com/emilk/egui/pull/8892",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-11-15T16:26:31Z",
+      "mergedAt": "2026-11-23T14:49:32Z",
+      "closedAt": "2026-11-23T14:49:32Z"
+    },
+    {
+      "repository": "emilk/egui",
       "number": 8895,
-      "title": "egui_kittest: copy readback rows whole instead of byte by byte",
+      "title": "egui_kittest: optimize texture reads",
       "url": "https://github.com/emilk/egui/pull/8895",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-16T01:50:02Z",
+      "mergedAt": "2026-11-23T15:05:06Z",
+      "closedAt": "2026-11-23T15:05:06Z"
+    },
+    {
+      "repository": "emilk/egui",
+      "number": 8929,
+      "title": "Don't grow a window when its title bar icons are taller than the heading",
+      "url": "https://github.com/emilk/egui/pull/8929",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-11-23T15:57:19Z",
+      "mergedAt": "2026-11-26T11:58:07Z",
+      "closedAt": "2026-11-26T11:58:07Z"
+    },
+    {
+      "repository": "emilk/egui",
+      "number": 8930,
+      "title": "Fix `ComboBox` in a reopened `Modal` not receiving clicks",
+      "url": "https://github.com/emilk/egui/pull/8930",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-11-23T16:17:11Z",
       "mergedAt": null,
       "closedAt": null
+    },
+    {
+      "repository": "emilk/egui",
+      "number": 8931,
+      "title": "Report `lost_focus` only once per lost focus",
+      "url": "https://github.com/emilk/egui/pull/8931",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-11-23T16:28:55Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
+    {
+      "repository": "emilk/egui",
+      "number": 8932,
+      "title": "Resize `CompletionPopup` when the number of suggestions changes",
+      "url": "https://github.com/emilk/egui/pull/8932",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-11-23T16:33:58Z",
+      "mergedAt": "2026-11-30T10:11:11Z",
+      "closedAt": "2026-11-30T10:11:11Z"
+    },
+    {
+      "repository": "emilk/egui",
+      "number": 8986,
+      "title": "Don't indent a wrapped row twice when the first row broke normally",
+      "url": "https://github.com/emilk/egui/pull/8986",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-11-30T03:50:40Z",
+      "mergedAt": "2026-11-30T10:12:54Z",
+      "closedAt": "2026-11-30T10:12:54Z"
+    },
+    {
+      "repository": "emilk/egui",
+      "number": 9034,
+      "title": "Fix slow wgpu screenshots when the read-back buffer isn't CPU-cached",
+      "url": "https://github.com/emilk/egui/pull/9034",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-12-07T04:24:53Z",
+      "mergedAt": "2026-12-07T12:37:18Z",
+      "closedAt": "2026-12-07T12:37:18Z"
     },
     {
       "repository": "emmabostian/developer-portfolios",
@@ -449,9 +744,31 @@
       "number": 233,
       "title": "Don't crash on processes without a readable command line",
       "url": "https://github.com/FrostyX/tracer/pull/233",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-03T20:35:16Z",
+      "mergedAt": "2026-11-22T21:00:32Z",
+      "closedAt": "2026-11-22T21:00:32Z"
+    },
+    {
+      "repository": "fsspec/filesystem_spec",
+      "number": 2558,
+      "title": "SMB: implement cp_file instead of overriding copy",
+      "url": "https://github.com/fsspec/filesystem_spec/pull/2558",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-12-01T15:52:19Z",
+      "mergedAt": "2026-12-03T21:13:14Z",
+      "closedAt": "2026-12-03T21:13:14Z"
+    },
+    {
+      "repository": "ggml-org/llama.cpp",
+      "number": 34008,
+      "title": "qwen2vl : load the RMS norm epsilon",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/34008",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-12-07T15:18:06Z",
       "mergedAt": null,
       "closedAt": null
     },
@@ -478,6 +795,17 @@
       "closedAt": null
     },
     {
+      "repository": "grafana/grafana-infinity-datasource",
+      "number": 1854,
+      "title": "Fix cursor pagination sending JQ and JSONata cursors JSON-encoded",
+      "url": "https://github.com/grafana/grafana-infinity-datasource/pull/1854",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-11-30T22:15:59Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
+    {
       "repository": "hushh-labs/hushh-research",
       "number": 756,
       "title": "feat(kai): add PKM-backed weight-eval governance with provider outcom…",
@@ -493,44 +821,66 @@
       "number": 88,
       "title": "fix(analysis): cut long conditions at a char boundary",
       "url": "https://github.com/intuit/infigraph/pull/88",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-09T17:34:07Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-11-20T04:45:35Z",
+      "closedAt": "2026-11-20T04:45:36Z"
     },
     {
       "repository": "intuit/stunt-double",
       "number": 93,
       "title": "fix: treat oversized list indices as missing placeholder segments",
       "url": "https://github.com/intuit/stunt-double/pull/93",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-04T14:38:30Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-11-23T09:28:18Z",
+      "closedAt": "2026-11-23T09:28:18Z"
     },
     {
       "repository": "intuit/stunt-double",
       "number": 94,
       "title": "feat: let mocks return ToolMessage or Command directly",
       "url": "https://github.com/intuit/stunt-double/pull/94",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-04T15:07:46Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-12-02T16:11:40Z",
+      "closedAt": "2026-12-02T16:11:40Z"
     },
     {
       "repository": "intuit/stunt-double",
       "number": 95,
       "title": "feat: reproducible placeholder values with a fixed clock and seed",
       "url": "https://github.com/intuit/stunt-double/pull/95",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-05T15:45:31Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-11-23T10:00:28Z",
+      "closedAt": "2026-11-23T10:00:28Z"
+    },
+    {
+      "repository": "intuit/stunt-double",
+      "number": 98,
+      "title": "fix: validate async mock factories without rejecting them",
+      "url": "https://github.com/intuit/stunt-double/pull/98",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-11-23T22:58:11Z",
+      "mergedAt": "2026-11-26T11:09:27Z",
+      "closedAt": "2026-11-26T11:09:27Z"
+    },
+    {
+      "repository": "intuit/stunt-double",
+      "number": 99,
+      "title": "feat: let mocks raise configured errors",
+      "url": "https://github.com/intuit/stunt-double/pull/99",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-11-25T03:20:18Z",
+      "mergedAt": "2026-11-29T10:06:34Z",
+      "closedAt": "2026-11-29T10:06:34Z"
     },
     {
       "repository": "keycloak/keycloak",
@@ -592,20 +942,64 @@
       "number": 10567,
       "title": "Add since and to parameters to the get_metrics tool",
       "url": "https://github.com/kiali/kiali/pull/10567",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-18T13:03:48Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-12-04T07:46:14Z",
+      "closedAt": "2026-12-04T07:46:14Z"
     },
     {
       "repository": "kiali/kiali",
       "number": 10570,
       "title": "Explain link-only and empty chatbot answers",
       "url": "https://github.com/kiali/kiali/pull/10570",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-19T15:10:39Z",
+      "mergedAt": "2026-11-30T10:34:53Z",
+      "closedAt": "2026-11-30T10:34:53Z"
+    },
+    {
+      "repository": "kiali/kiali",
+      "number": 10636,
+      "title": "Retry OpenAI chat without reasoning when a model rejects tools",
+      "url": "https://github.com/kiali/kiali/pull/10636",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-11-30T18:13:51Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
+    {
+      "repository": "kroxylicious/kroxylicious",
+      "number": 5368,
+      "title": "docs(record-encryption): use a placeholder Vault token in the setup guide",
+      "url": "https://github.com/kroxylicious/kroxylicious/pull/5368",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-11-19T20:25:00Z",
+      "mergedAt": "2026-11-20T20:56:57Z",
+      "closedAt": "2026-11-20T20:56:57Z"
+    },
+    {
+      "repository": "kubescape/kubescape",
+      "number": 6229,
+      "title": "fix(color): read NO_COLOR, FORCE_COLOR and TERM the same way in every command",
+      "url": "https://github.com/kubescape/kubescape/pull/6229",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-12-05T05:14:40Z",
+      "mergedAt": "2026-12-07T15:44:28Z",
+      "closedAt": "2026-12-07T15:44:28Z"
+    },
+    {
+      "repository": "larastan/larastan",
+      "number": 2668,
+      "title": "fix: include false in the PhpRedisConnection::transaction() return type",
+      "url": "https://github.com/larastan/larastan/pull/2668",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-12-01T05:57:09Z",
       "mergedAt": null,
       "closedAt": null
     },
@@ -614,11 +1008,22 @@
       "number": 1353,
       "title": "Fix parametric UMAP cross entropy for log probabilities",
       "url": "https://github.com/lmcinnes/umap/pull/1353",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-17T17:14:10Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-11-19T21:04:10Z",
+      "closedAt": "2026-11-19T21:04:10Z"
+    },
+    {
+      "repository": "lmcinnes/umap",
+      "number": 1360,
+      "title": "Return early for empty strings in levenshtein_myers_ascii",
+      "url": "https://github.com/lmcinnes/umap/pull/1360",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-11-20T17:05:35Z",
+      "mergedAt": "2026-11-28T20:30:24Z",
+      "closedAt": "2026-11-28T20:30:24Z"
     },
     {
       "repository": "mezmo/aura",
@@ -669,11 +1074,11 @@
       "number": 866,
       "title": "fix(examples): build math-mcp at the upstream median and zero-division fix",
       "url": "https://github.com/mezmo/aura/pull/866",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-03T19:28:58Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-11-27T02:44:00Z",
+      "closedAt": "2026-11-27T02:44:00Z"
     },
     {
       "repository": "mezmo/aura",
@@ -746,11 +1151,11 @@
       "number": 902,
       "title": "fix(orchestration): keep the first attempt's answer on a blank retry",
       "url": "https://github.com/mezmo/aura/pull/902",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-10T21:47:20Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-11-27T17:44:46Z",
+      "closedAt": "2026-11-27T17:44:46Z"
     },
     {
       "repository": "mezmo/aura",
@@ -779,22 +1184,22 @@
       "number": 911,
       "title": "fix(slack): reset reconnect backoff after a stable connection",
       "url": "https://github.com/mezmo/aura/pull/911",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-15T15:55:16Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-11-27T02:48:09Z",
+      "closedAt": "2026-11-27T02:48:09Z"
     },
     {
       "repository": "mezmo/aura",
       "number": 912,
       "title": "fix(cli): select sse payloads by event name",
       "url": "https://github.com/mezmo/aura/pull/912",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-16T03:31:04Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-11-28T00:32:50Z",
+      "closedAt": "2026-11-28T00:32:50Z"
     },
     {
       "repository": "mezmo/rig",
@@ -856,9 +1261,42 @@
       "number": 1777,
       "title": "perf: sample PMM, GMM and NBMM by drawing the component index first",
       "url": "https://github.com/Nixtla/neuralforecast/pull/1777",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-19T04:20:42Z",
+      "mergedAt": "2026-11-23T01:00:17Z",
+      "closedAt": "2026-11-23T01:00:17Z"
+    },
+    {
+      "repository": "Nixtla/neuralforecast",
+      "number": 1782,
+      "title": "perf: compute the distribution mean in sample(), not on every loss step",
+      "url": "https://github.com/Nixtla/neuralforecast/pull/1782",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-11-23T15:25:31Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
+    {
+      "repository": "Nixtla/statsforecast",
+      "number": 1363,
+      "title": "fix(arima): run the unit root test that ndiffs is asked for",
+      "url": "https://github.com/Nixtla/statsforecast/pull/1363",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-11-24T01:00:33Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
+    {
+      "repository": "Nixtla/utilsforecast",
+      "number": 341,
+      "title": "fix: order the seasonal naive scale by time in scaled losses",
+      "url": "https://github.com/Nixtla/utilsforecast/pull/341",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-11-22T23:20:29Z",
       "mergedAt": null,
       "closedAt": null
     },
@@ -900,11 +1338,11 @@
       "number": 3759,
       "title": "fix: prevent scaling down a JetStream ISB Service",
       "url": "https://github.com/numaproj/numaflow/pull/3759",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-03T19:50:32Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-11-30T18:25:56Z",
+      "closedAt": "2026-11-30T18:25:56Z"
     },
     {
       "repository": "numaproj/numaflow",
@@ -973,6 +1411,17 @@
       "closedAt": null
     },
     {
+      "repository": "numaproj/numaflow",
+      "number": 3824,
+      "title": "fix: reconcile vertices when their ISB Service turns healthy",
+      "url": "https://github.com/numaproj/numaflow/pull/3824",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-11-30T18:13:48Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
+    {
       "repository": "numaproj/numaflow-python",
       "number": 390,
       "title": "fix: update asyncio_reduce example to the current reducer API (Fixes #338)",
@@ -1010,33 +1459,44 @@
       "number": 1047,
       "title": "fix(operator): keep the kustomize Role's webhook Secret name in sync with WEBHOOK_SECRET_NAME",
       "url": "https://github.com/NVIDIA/nodewright/pull/1047",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-14T16:27:51Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-11-21T02:12:11Z",
+      "closedAt": "2026-11-21T02:12:11Z"
     },
     {
       "repository": "NVIDIA/nodewright",
       "number": 1048,
       "title": "fix(operator): keep a version bump within the interruption budget",
       "url": "https://github.com/NVIDIA/nodewright/pull/1048",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-14T22:50:20Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-11-25T01:21:24Z",
+      "closedAt": "2026-11-25T01:21:24Z"
     },
     {
       "repository": "NVIDIA/nodewright",
       "number": 1067,
       "title": "fix(operator): replace stale or unreadable drain blockers",
       "url": "https://github.com/NVIDIA/nodewright/pull/1067",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-19T04:20:24Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-11-20T00:38:56Z",
+      "closedAt": "2026-11-20T00:38:56Z"
+    },
+    {
+      "repository": "NVIDIA/nodewright",
+      "number": 1087,
+      "title": "feat(cli): clear stale erroring nodes with deployment-policy reset",
+      "url": "https://github.com/NVIDIA/nodewright/pull/1087",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-11-25T04:19:40Z",
+      "mergedAt": "2026-11-30T21:50:07Z",
+      "closedAt": "2026-11-30T21:50:07Z"
     },
     {
       "repository": "open-macaron/macaron",
@@ -1054,9 +1514,20 @@
       "number": 625,
       "title": "Use pytest-managed temporary paths in tests",
       "url": "https://github.com/opensearch-project/opensearch-py-ml/pull/625",
-      "state": "open",
+      "state": "closed",
       "draft": false,
       "createdAt": "2026-11-04T12:36:49Z",
+      "mergedAt": null,
+      "closedAt": "2026-12-04T05:10:28Z"
+    },
+    {
+      "repository": "optiland/optiland",
+      "number": 1277,
+      "title": "feat(optimization): add an iterated local search optimizer",
+      "url": "https://github.com/optiland/optiland/pull/1277",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-12-06T16:30:20Z",
       "mergedAt": null,
       "closedAt": null
     },
@@ -1065,20 +1536,31 @@
       "number": 217,
       "title": "fix(parser): accept triggers as a string",
       "url": "https://github.com/OSSAfrica/skillguard/pull/217",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-04T19:35:27Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-11-20T07:17:59Z",
+      "closedAt": "2026-11-20T07:17:59Z"
     },
     {
       "repository": "OSSAfrica/skillguard",
       "number": 218,
       "title": "fix(action): report counts without the output input",
       "url": "https://github.com/OSSAfrica/skillguard/pull/218",
-      "state": "open",
+      "state": "closed",
       "draft": false,
       "createdAt": "2026-11-04T19:45:40Z",
+      "mergedAt": null,
+      "closedAt": "2026-12-04T05:10:31Z"
+    },
+    {
+      "repository": "OSSAfrica/skillguard",
+      "number": 233,
+      "title": "feat(report): include the SkillGuard version in the JSON report",
+      "url": "https://github.com/OSSAfrica/skillguard/pull/233",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-11-23T15:23:48Z",
       "mergedAt": null,
       "closedAt": null
     },
@@ -1087,9 +1569,31 @@
       "number": 1035,
       "title": "dnf5: Honour cancelling a transaction",
       "url": "https://github.com/PackageKit/PackageKit/pull/1035",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-03T20:16:14Z",
+      "mergedAt": "2026-11-25T20:43:30Z",
+      "closedAt": "2026-11-25T20:43:30Z"
+    },
+    {
+      "repository": "PackageKit/PackageKit",
+      "number": 1049,
+      "title": "dnf5: Honour cancelling a transaction (stable-1.4.x)",
+      "url": "https://github.com/PackageKit/PackageKit/pull/1049",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-11-25T03:36:38Z",
+      "mergedAt": "2026-11-25T20:57:22Z",
+      "closedAt": "2026-11-25T20:57:22Z"
+    },
+    {
+      "repository": "PackageKit/PackageKit",
+      "number": 1053,
+      "title": "Only emit offline PropertiesChanged for properties that changed",
+      "url": "https://github.com/PackageKit/PackageKit/pull/1053",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-12-02T17:36:36Z",
       "mergedAt": null,
       "closedAt": null
     },
@@ -1114,6 +1618,28 @@
       "createdAt": "2026-11-11T00:02:11Z",
       "mergedAt": null,
       "closedAt": "2026-11-19T16:28:46Z"
+    },
+    {
+      "repository": "pymc-devs/pytensor",
+      "number": 2718,
+      "title": "Give OpFromGraph a float cotangent for integer outputs",
+      "url": "https://github.com/pymc-devs/pytensor/pull/2718",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-11-24T21:33:47Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
+    {
+      "repository": "pymc-devs/pytensor",
+      "number": 2719,
+      "title": "Accept keyword dims in XTensorVariable.stack and unstack",
+      "url": "https://github.com/pymc-devs/pytensor/pull/2719",
+      "state": "closed",
+      "draft": false,
+      "createdAt": "2026-11-24T21:38:04Z",
+      "mergedAt": null,
+      "closedAt": "2026-12-07T12:40:52Z"
     },
     {
       "repository": "redhat-developer/gitops-operator",
@@ -1186,11 +1712,11 @@
       "number": 966,
       "title": "feat(gitlab): pass an egress proxy to the runner's jobs",
       "url": "https://github.com/redhat-developer/mapt/pull/966",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-10T23:01:59Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-11-24T11:26:31Z",
+      "closedAt": "2026-11-24T11:26:32Z"
     },
     {
       "repository": "redhat-developer/mapt",
@@ -1208,9 +1734,53 @@
       "number": 971,
       "title": "feat(github): start the runner from a just-in-time config",
       "url": "https://github.com/redhat-developer/mapt/pull/971",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-16T14:12:11Z",
+      "mergedAt": "2026-11-24T17:12:53Z",
+      "closedAt": "2026-11-24T17:12:54Z"
+    },
+    {
+      "repository": "redhat-developer/mapt",
+      "number": 983,
+      "title": "fix(windows): quote the runner tokens in the userdata",
+      "url": "https://github.com/redhat-developer/mapt/pull/983",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-11-25T03:43:59Z",
+      "mergedAt": "2026-11-27T11:17:11Z",
+      "closedAt": "2026-11-27T11:17:11Z"
+    },
+    {
+      "repository": "scipy/scipy",
+      "number": 26772,
+      "title": "BUG: optimize.lsq_linear: stop trf backtracking once the step vanishes",
+      "url": "https://github.com/scipy/scipy/pull/26772",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-11-19T20:31:02Z",
+      "mergedAt": "2026-11-20T19:12:53Z",
+      "closedAt": "2026-11-20T19:12:53Z"
+    },
+    {
+      "repository": "scipy/scipy",
+      "number": 26812,
+      "title": "BUG: stats.rice: add sf and isf to fix right-tail underflow",
+      "url": "https://github.com/scipy/scipy/pull/26812",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-11-24T01:12:45Z",
+      "mergedAt": "2026-11-24T07:30:01Z",
+      "closedAt": "2026-11-24T07:30:01Z"
+    },
+    {
+      "repository": "scipy/scipy",
+      "number": 26813,
+      "title": "BUG: stats: count numerically tied outcomes in exact tests",
+      "url": "https://github.com/scipy/scipy/pull/26813",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-11-24T01:18:24Z",
       "mergedAt": null,
       "closedAt": null
     },
@@ -1235,6 +1805,17 @@
       "createdAt": "2026-11-09T17:46:54Z",
       "mergedAt": null,
       "closedAt": "2026-11-09T17:59:20Z"
+    },
+    {
+      "repository": "Seagey/couch-tv",
+      "number": 323,
+      "title": "Night look: Keep watching as poster tiles (#192)",
+      "url": "https://github.com/Seagey/couch-tv/pull/323",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-11-23T16:42:47Z",
+      "mergedAt": "2026-11-23T17:20:30Z",
+      "closedAt": "2026-11-23T17:20:31Z"
     },
     {
       "repository": "splunk/security_content",
@@ -1303,40 +1884,194 @@
       "closedAt": "2026-11-17T03:05:04Z"
     },
     {
+      "repository": "ustaxes/UsTaxes",
+      "number": 2681,
+      "title": "Round amounts under a dollar on PDFs",
+      "url": "https://github.com/ustaxes/UsTaxes/pull/2681",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-11-25T03:43:53Z",
+      "mergedAt": "2026-11-26T01:36:30Z",
+      "closedAt": "2026-11-26T01:36:31Z"
+    },
+    {
+      "repository": "we-promise/sure",
+      "number": 6001,
+      "title": "Negate Brex cash ledger amounts so deposits import as income",
+      "url": "https://github.com/we-promise/sure/pull/6001",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-11-30T23:08:16Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
+    {
+      "repository": "we-promise/sure",
+      "number": 6002,
+      "title": "Fall back to vision for a scanned PDF in auto mode",
+      "url": "https://github.com/we-promise/sure/pull/6002",
+      "state": "closed",
+      "draft": false,
+      "createdAt": "2026-11-30T23:25:23Z",
+      "mergedAt": null,
+      "closedAt": "2026-12-05T11:15:59Z"
+    },
+    {
+      "repository": "we-promise/sure",
+      "number": 6003,
+      "title": "Clear a Mercury connection's requires_update once its accounts fetch again",
+      "url": "https://github.com/we-promise/sure/pull/6003",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-11-30T23:39:04Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
+    {
+      "repository": "we-promise/sure",
+      "number": 6230,
+      "title": "Stop permitting a name param on signup",
+      "url": "https://github.com/we-promise/sure/pull/6230",
+      "state": "merged",
+      "draft": false,
+      "createdAt": "2026-12-07T04:24:57Z",
+      "mergedAt": "2026-12-07T06:11:14Z",
+      "closedAt": "2026-12-07T06:11:14Z"
+    },
+    {
       "repository": "yalongwastaken/git-koi",
       "number": 72,
       "title": "coat: carry organic markings to the tip of the nose",
       "url": "https://github.com/yalongwastaken/git-koi/pull/72",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-18T23:10:08Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-11-30T07:22:48Z",
+      "closedAt": "2026-11-30T07:22:48Z"
     },
     {
       "repository": "yalongwastaken/git-koi",
       "number": 73,
-      "title": "render: name the literals that carry rules",
+      "title": "render: name the Asagi head limit and the ring widths",
       "url": "https://github.com/yalongwastaken/git-koi/pull/73",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-18T23:24:26Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-11-30T07:14:22Z",
+      "closedAt": "2026-11-30T07:14:22Z"
     },
     {
       "repository": "yalongwastaken/git-koi",
       "number": 74,
-      "title": "render: split the module by purpose",
+      "title": "render: paint the feeding rings and pellets separately",
       "url": "https://github.com/yalongwastaken/git-koi/pull/74",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "createdAt": "2026-11-18T23:28:38Z",
+      "mergedAt": "2026-11-30T07:01:44Z",
+      "closedAt": "2026-11-30T07:01:44Z"
+    },
+    {
+      "repository": "zellij-org/zellij",
+      "number": 6056,
+      "title": "fix(tab): keep floating fullscreen when a pane opens without focus",
+      "url": "https://github.com/zellij-org/zellij/pull/6056",
+      "state": "open",
+      "draft": false,
+      "createdAt": "2026-12-03T05:42:19Z",
       "mergedAt": null,
       "closedAt": null
     }
   ],
   "reviews": [
+    {
+      "repository": "agronholm/anyio",
+      "number": 1522,
+      "title": "Reap asyncio subprocesses after native task cancellation",
+      "url": "https://github.com/agronholm/anyio/pull/1522",
+      "author": "xixi-box",
+      "state": "open"
+    },
+    {
+      "repository": "agronholm/anyio",
+      "number": 1526,
+      "title": "Prevent endlessly looping when exception contexts self-reference",
+      "url": "https://github.com/agronholm/anyio/pull/1526",
+      "author": "m-u-xyz",
+      "state": "open"
+    },
+    {
+      "repository": "agronholm/typeguard",
+      "number": 638,
+      "title": "Fix ReadOnly extra_items in TypedDict not being type checked",
+      "url": "https://github.com/agronholm/typeguard/pull/638",
+      "author": "tony1233200",
+      "state": "open"
+    },
+    {
+      "repository": "agronholm/typeguard",
+      "number": 643,
+      "title": "fix: preserve falsy nonlocal annotations in @typechecked instrumentation",
+      "url": "https://github.com/agronholm/typeguard/pull/643",
+      "author": "feiiiiii5",
+      "state": "merged"
+    },
+    {
+      "repository": "agronholm/typeguard",
+      "number": 648,
+      "title": "Unwrap Annotated in type[...] annotations",
+      "url": "https://github.com/agronholm/typeguard/pull/648",
+      "author": "RavSinghChandan",
+      "state": "open"
+    },
+    {
+      "repository": "agronholm/typeguard",
+      "number": 651,
+      "title": "Recognize generator functions with a quoted return annotation",
+      "url": "https://github.com/agronholm/typeguard/pull/651",
+      "author": "Yasser-Ameur",
+      "state": "open"
+    },
+    {
+      "repository": "aio-libs/aiohttp",
+      "number": 14506,
+      "title": "fix(web): ignore empty list elements in If-None-Match and If-Match headers",
+      "url": "https://github.com/aio-libs/aiohttp/pull/14506",
+      "author": "udbhav968-creator",
+      "state": "open"
+    },
+    {
+      "repository": "aio-libs/aiohttp",
+      "number": 14508,
+      "title": "Send cookies back as the server sent them",
+      "url": "https://github.com/aio-libs/aiohttp/pull/14508",
+      "author": "tugayabdulla",
+      "state": "open"
+    },
+    {
+      "repository": "aio-libs/aiohttp",
+      "number": 14586,
+      "title": "Fix access log format literal percent escape producing an invalid format",
+      "url": "https://github.com/aio-libs/aiohttp/pull/14586",
+      "author": "321215665",
+      "state": "open"
+    },
+    {
+      "repository": "aio-libs/aiohttp",
+      "number": 14587,
+      "title": "Fix dynamic routes and static prefixes with percent-encodable fixed segments",
+      "url": "https://github.com/aio-libs/aiohttp/pull/14587",
+      "author": "shengwen0928",
+      "state": "open"
+    },
+    {
+      "repository": "ajv-validator/ajv",
+      "number": 2709,
+      "title": "fix: enforce required properties named with an empty string",
+      "url": "https://github.com/ajv-validator/ajv/pull/2709",
+      "author": "draarivpatel-ui",
+      "state": "open"
+    },
     {
       "repository": "alibaba/open-code-review",
       "number": 1999,
@@ -1351,7 +2086,15 @@
       "title": "Download button: a video its player loaded again counts once, no \"Can't tell which video this is\" on tabs left open",
       "url": "https://github.com/anefzaoui/misterdownloadmanager/pull/1373",
       "author": "JuanF007",
-      "state": "open"
+      "state": "merged"
+    },
+    {
+      "repository": "anefzaoui/misterdownloadmanager",
+      "number": 1836,
+      "title": "a11y: tabs say their place on the strip, \"5 of 12\" (#1407)",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager/pull/1836",
+      "author": "Seyamalam",
+      "state": "merged"
     },
     {
       "repository": "ansible/ansible-lint",
@@ -1367,6 +2110,486 @@
       "title": "fix: keep indentation of anchored mappings in nested sequences during --fix",
       "url": "https://github.com/ansible/ansible-lint/pull/5255",
       "author": "mccalpink",
+      "state": "merged"
+    },
+    {
+      "repository": "ansible/ansible-lint",
+      "number": 5267,
+      "title": "Preserve YAML comments when converting shell tasks to command",
+      "url": "https://github.com/ansible/ansible-lint/pull/5267",
+      "author": "Hoomanghkhani",
+      "state": "open"
+    },
+    {
+      "repository": "arviz-devs/arviz-base",
+      "number": 245,
+      "title": "Fix xarray_to_ndarray truncating floats when the first variable is discrete or boolean",
+      "url": "https://github.com/arviz-devs/arviz-base/pull/245",
+      "author": "Anurag1428",
+      "state": "open"
+    },
+    {
+      "repository": "axios/axios",
+      "number": 11514,
+      "title": "fix(http): strip the BOM for every UTF-8 responseEncoding spelling",
+      "url": "https://github.com/axios/axios/pull/11514",
+      "author": "JayPokale",
+      "state": "open"
+    },
+    {
+      "repository": "axios/axios",
+      "number": 11518,
+      "title": "fix(fetch): cap fetch adapter timeout at 0x7FFFFFFF",
+      "url": "https://github.com/axios/axios/pull/11518",
+      "author": "keshav-hue",
+      "state": "closed"
+    },
+    {
+      "repository": "axios/axios",
+      "number": 11524,
+      "title": "fix(fetch): do not set a default User-Agent header in browsers",
+      "url": "https://github.com/axios/axios/pull/11524",
+      "author": "rodrigogaraujo",
+      "state": "open"
+    },
+    {
+      "repository": "BerriAI/litellm",
+      "number": 56012,
+      "title": "fix(utils): honor escaped dots in delete_nested_value paths",
+      "url": "https://github.com/BerriAI/litellm/pull/56012",
+      "author": "Aditya2375",
+      "state": "open"
+    },
+    {
+      "repository": "CamDavidsonPilon/lifelines",
+      "number": 1731,
+      "title": "Forward weights argument in BreslowFlemingHarringtonFitter.fit",
+      "url": "https://github.com/CamDavidsonPilon/lifelines/pull/1731",
+      "author": "soodoku",
+      "state": "open"
+    },
+    {
+      "repository": "CamDavidsonPilon/lifelines",
+      "number": 1732,
+      "title": "Fix CoxTimeVaryingFitter Newton-Raphson r_precision check and stale ll/hessian",
+      "url": "https://github.com/CamDavidsonPilon/lifelines/pull/1732",
+      "author": "soodoku",
+      "state": "open"
+    },
+    {
+      "repository": "CamDavidsonPilon/lifelines",
+      "number": 1734,
+      "title": "Fix npmle scipy boundary guard, convergence warning, and EM line-search normalization",
+      "url": "https://github.com/CamDavidsonPilon/lifelines/pull/1734",
+      "author": "soodoku",
+      "state": "open"
+    },
+    {
+      "repository": "CamDavidsonPilon/lifelines",
+      "number": 1737,
+      "title": "Vectorize CoxPHFitter._compute_score_within_strata from O(n^2 d) to O(n d)",
+      "url": "https://github.com/CamDavidsonPilon/lifelines/pull/1737",
+      "author": "soodoku",
+      "state": "open"
+    },
+    {
+      "repository": "CamDavidsonPilon/lifelines",
+      "number": 1738,
+      "title": "Preserve fractional censoring weights in survival tables",
+      "url": "https://github.com/CamDavidsonPilon/lifelines/pull/1738",
+      "author": "sixty-66",
+      "state": "open"
+    },
+    {
+      "repository": "CamDavidsonPilon/lifelines",
+      "number": 1739,
+      "title": "Parse censoring cutoffs separately from observation dates",
+      "url": "https://github.com/CamDavidsonPilon/lifelines/pull/1739",
+      "author": "sixty-66",
+      "state": "open"
+    },
+    {
+      "repository": "celery/celery",
+      "number": 11161,
+      "title": "Cancel the eventlet Timer's entry so repeating timers stop",
+      "url": "https://github.com/celery/celery/pull/11161",
+      "author": "AliMuhammadAslam",
+      "state": "open"
+    },
+    {
+      "repository": "celery/celery",
+      "number": 11166,
+      "title": "Don't fail composing an empty chain that has a success callback",
+      "url": "https://github.com/celery/celery/pull/11166",
+      "author": "shu-chen-dot-ca",
+      "state": "merged"
+    },
+    {
+      "repository": "celery/celery",
+      "number": 11197,
+      "title": "Skip trail tracking when parent task ignores results",
+      "url": "https://github.com/celery/celery/pull/11197",
+      "author": "kernelshard",
+      "state": "open"
+    },
+    {
+      "repository": "celery/kombu",
+      "number": 2867,
+      "title": "fix(utils): keep LRUCache.copy() an LRU cache",
+      "url": "https://github.com/celery/kombu/pull/2867",
+      "author": "imsurya26",
+      "state": "merged"
+    },
+    {
+      "repository": "celery/kombu",
+      "number": 2892,
+      "title": "perf(serialization): make _reraise_errors a class, not a @contextmanager",
+      "url": "https://github.com/celery/kombu/pull/2892",
+      "author": "g4lb",
+      "state": "open"
+    },
+    {
+      "repository": "celery/kombu",
+      "number": 2900,
+      "title": "fix(sqs): renew each predefined queue's STS credentials when they expire",
+      "url": "https://github.com/celery/kombu/pull/2900",
+      "author": "xKrishnaSaxena",
+      "state": "open"
+    },
+    {
+      "repository": "charmbracelet/lipgloss",
+      "number": 794,
+      "title": "fix(table): return empty cells for negative indices",
+      "url": "https://github.com/charmbracelet/lipgloss/pull/794",
+      "author": "lanqing431",
+      "state": "open"
+    },
+    {
+      "repository": "charmbracelet/lipgloss",
+      "number": 795,
+      "title": "fix: keep spaces reversed when underline or strikethrough is set",
+      "url": "https://github.com/charmbracelet/lipgloss/pull/795",
+      "author": "lrstanley",
+      "state": "open"
+    },
+    {
+      "repository": "charmbracelet/lipgloss",
+      "number": 796,
+      "title": "fix: clip compositor drawing to the requested area",
+      "url": "https://github.com/charmbracelet/lipgloss/pull/796",
+      "author": "Boulea7",
+      "state": "open"
+    },
+    {
+      "repository": "cleanlab/cleanlab",
+      "number": 1384,
+      "title": "Count null patterns using packed byte keys",
+      "url": "https://github.com/cleanlab/cleanlab/pull/1384",
+      "author": "Afloat16",
+      "state": "open"
+    },
+    {
+      "repository": "confident-ai/deepeval",
+      "number": 3748,
+      "title": "fix(classifiers): detect \"no X\" absence labels for classifier names ending in \"ss\"",
+      "url": "https://github.com/confident-ai/deepeval/pull/3748",
+      "author": "1AbdullahButt",
+      "state": "merged"
+    },
+    {
+      "repository": "confident-ai/deepeval",
+      "number": 3762,
+      "title": "fix(scorer): score ROUGE on text in any script, not only [a-z0-9]",
+      "url": "https://github.com/confident-ai/deepeval/pull/3762",
+      "author": "codewithcid",
+      "state": "merged"
+    },
+    {
+      "repository": "confident-ai/deepeval",
+      "number": 3835,
+      "title": "fix(metrics): reject out-of-bounds end index in conversational DAG turn_window",
+      "url": "https://github.com/confident-ai/deepeval/pull/3835",
+      "author": "xiaoyuCR7",
+      "state": "open"
+    },
+    {
+      "repository": "confident-ai/deepeval",
+      "number": 3836,
+      "title": "fix(plugin): print each skipped test's reason, escaped for Rich markup",
+      "url": "https://github.com/confident-ai/deepeval/pull/3836",
+      "author": "gjreddy",
+      "state": "open"
+    },
+    {
+      "repository": "confident-ai/deepeval",
+      "number": 3838,
+      "title": "fix(models): keep \", ]\" and \", }\" inside valid JSON strings when parsing judge output",
+      "url": "https://github.com/confident-ai/deepeval/pull/3838",
+      "author": "SanderYaz",
+      "state": "closed"
+    },
+    {
+      "repository": "confident-ai/deepeval",
+      "number": 3839,
+      "title": "fix(evaluate): drain sibling cases before propagating async failures",
+      "url": "https://github.com/confident-ai/deepeval/pull/3839",
+      "author": "compiler-segfault",
+      "state": "merged"
+    },
+    {
+      "repository": "crewAIInc/crewAI",
+      "number": 10233,
+      "title": "fix(task): keep absolute output_file paths absolute",
+      "url": "https://github.com/crewAIInc/crewAI/pull/10233",
+      "author": "sujairibrahim",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4483,
+      "title": "fix(parse): validate ISO week number against weeks in year",
+      "url": "https://github.com/date-fns/date-fns/pull/4483",
+      "author": "Ganesh1729-ui",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4484,
+      "title": "fix(lastDayOfWeek): normalize midnight after moving to the last day",
+      "url": "https://github.com/date-fns/date-fns/pull/4484",
+      "author": "waw666waw666",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4485,
+      "title": "fix(locale/mt): parse Maltese Thursday names",
+      "url": "https://github.com/date-fns/date-fns/pull/4485",
+      "author": "lanqing431",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4489,
+      "title": "Fix parsing formatted noon in the Turkish locale",
+      "url": "https://github.com/date-fns/date-fns/pull/4489",
+      "author": "tolgacodes-dev",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4490,
+      "title": "Fix parsing of `p.m.` in the Malay locale",
+      "url": "https://github.com/date-fns/date-fns/pull/4490",
+      "author": "xmsnmo444",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4491,
+      "title": "Fix French afternoon times failing to parse after formatting",
+      "url": "https://github.com/date-fns/date-fns/pull/4491",
+      "author": "FFspiky",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4492,
+      "title": "fix(locale/gl): parse accented weekday names",
+      "url": "https://github.com/date-fns/date-fns/pull/4492",
+      "author": "lanqing431",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4494,
+      "title": "fix(locale): parse Simplified Chinese morning, night, and narrow noon labels",
+      "url": "https://github.com/date-fns/date-fns/pull/4494",
+      "author": "bug-origin",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4495,
+      "title": "Fix Hungarian narrow month parsing for August and September",
+      "url": "https://github.com/date-fns/date-fns/pull/4495",
+      "author": "benjaminkincses",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4496,
+      "title": "fix(eachMinuteOfInterval): preserve repeated DST minute occurrences",
+      "url": "https://github.com/date-fns/date-fns/pull/4496",
+      "author": "RealBhupesh",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4497,
+      "title": "fix(locale/km): preserve Khmer weekday parsing round trips",
+      "url": "https://github.com/date-fns/date-fns/pull/4497",
+      "author": "RealBhupesh",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4499,
+      "title": "Fix parsing full Finnish dates with the PPPP format",
+      "url": "https://github.com/date-fns/date-fns/pull/4499",
+      "author": "Twiink",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4500,
+      "title": "Fix parsing of abbreviated Latvian dates in March",
+      "url": "https://github.com/date-fns/date-fns/pull/4500",
+      "author": "xmsnmo444",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4503,
+      "title": "Fix Danish abbreviated and short weekday parsing",
+      "url": "https://github.com/date-fns/date-fns/pull/4503",
+      "author": "Twiink",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4504,
+      "title": "Fix Portuguese AD era labels parsing as BC",
+      "url": "https://github.com/date-fns/date-fns/pull/4504",
+      "author": "Twiink",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4505,
+      "title": "Fix Welsh midnight and night time parsing",
+      "url": "https://github.com/date-fns/date-fns/pull/4505",
+      "author": "Twiink",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4509,
+      "title": "Fix id locale parsing of abbreviated quarters and day periods",
+      "url": "https://github.com/date-fns/date-fns/pull/4509",
+      "author": "FSA-G",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4510,
+      "title": "fix(locale/es): parse noon and midnight labels",
+      "url": "https://github.com/date-fns/date-fns/pull/4510",
+      "author": "Alanmupa",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4512,
+      "title": "Validate ISO week 53 against the week-numbering year",
+      "url": "https://github.com/date-fns/date-fns/pull/4512",
+      "author": "whoalin1",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4515,
+      "title": "Match native Date strings in UTCDate",
+      "url": "https://github.com/date-fns/date-fns/pull/4515",
+      "author": "yucheng-du",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4520,
+      "title": "Fix expanded year formatting in formatISO",
+      "url": "https://github.com/date-fns/date-fns/pull/4520",
+      "author": "wenayy",
+      "state": "open"
+    },
+    {
+      "repository": "date-fns/date-fns",
+      "number": 4535,
+      "title": "fix: truncate fractional hour interval steps",
+      "url": "https://github.com/date-fns/date-fns/pull/4535",
+      "author": "Harshit2722",
+      "state": "open"
+    },
+    {
+      "repository": "deepset-ai/haystack",
+      "number": 13888,
+      "title": "fix(MarkdownHeaderSplitter): handle page_number=None and headers following page breaks (#13885, #13883)",
+      "url": "https://github.com/deepset-ai/haystack/pull/13888",
+      "author": "shotsan",
+      "state": "open"
+    },
+    {
+      "repository": "deepset-ai/haystack",
+      "number": 13926,
+      "title": "fix(filters): distinguish booleans from numbers in metadata filters",
+      "url": "https://github.com/deepset-ai/haystack/pull/13926",
+      "author": "juemimgcd",
+      "state": "merged"
+    },
+    {
+      "repository": "deepset-ai/haystack",
+      "number": 13957,
+      "title": "fix: keep non-ASCII few-shot examples readable in LLMEvaluator prompts",
+      "url": "https://github.com/deepset-ai/haystack/pull/13957",
+      "author": "binilab",
+      "state": "merged"
+    },
+    {
+      "repository": "deepset-ai/haystack",
+      "number": 13962,
+      "title": "fix: return False for string metadata in numeric ordering filters",
+      "url": "https://github.com/deepset-ai/haystack/pull/13962",
+      "author": "kingroyale537",
+      "state": "closed"
+    },
+    {
+      "repository": "deepset-ai/haystack",
+      "number": 13986,
+      "title": "fix: keep token_usage total_tokens complete across usage conventions",
+      "url": "https://github.com/deepset-ai/haystack/pull/13986",
+      "author": "dante01yoon",
+      "state": "open"
+    },
+    {
+      "repository": "deepset-ai/haystack",
+      "number": 14013,
+      "title": "fix: count mixed-type metadata values as distinct",
+      "url": "https://github.com/deepset-ai/haystack/pull/14013",
+      "author": "kabishou11",
+      "state": "merged"
+    },
+    {
+      "repository": "deepset-ai/haystack",
+      "number": 14037,
+      "title": "fix: honor split_threshold in sentence-aware word splitting",
+      "url": "https://github.com/deepset-ai/haystack/pull/14037",
+      "author": "Ninjax26",
+      "state": "open"
+    },
+    {
+      "repository": "dottxt-ai/outlines",
+      "number": 2107,
+      "title": "Reject unexpected fields when converting closed object schemas to Pydantic",
+      "url": "https://github.com/dottxt-ai/outlines/pull/2107",
+      "author": "ErenAta16",
+      "state": "open"
+    },
+    {
+      "repository": "dottxt-ai/outlines",
+      "number": 2112,
+      "title": "fix(types): escape JSON string literals inside container constraints",
+      "url": "https://github.com/dottxt-ai/outlines/pull/2112",
+      "author": "ApacheWang",
       "state": "open"
     },
     {
@@ -1386,11 +2609,83 @@
       "state": "open"
     },
     {
+      "repository": "dsx-ai-factory/nvke",
+      "number": 2549,
+      "title": "fix(cli): strip UTF-8 BOM before parsing site spec CSV",
+      "url": "https://github.com/dsx-ai-factory/nvke/pull/2549",
+      "author": "Beehtrix",
+      "state": "open"
+    },
+    {
       "repository": "dsx-ai-factory/workload-map",
       "number": 666,
       "title": "fix(cli): show the init container status in describe",
       "url": "https://github.com/dsx-ai-factory/workload-map/pull/666",
       "author": "rogirun",
+      "state": "closed"
+    },
+    {
+      "repository": "dsx-ai-factory/workload-map",
+      "number": 718,
+      "title": "fix(api): keep metadataPath valid without podSpecPath",
+      "url": "https://github.com/dsx-ai-factory/workload-map/pull/718",
+      "author": "ankitgala007",
+      "state": "closed"
+    },
+    {
+      "repository": "EleutherAI/lm-evaluation-harness",
+      "number": 4654,
+      "title": "fix: preserve explicitly provided empty CLI values in from_cli",
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness/pull/4654",
+      "author": "feiiiiii5",
+      "state": "open"
+    },
+    {
+      "repository": "EleutherAI/lm-evaluation-harness",
+      "number": 4675,
+      "title": "fix(metrics): strip Unicode punctuation in exact_match ignore_punctuation",
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness/pull/4675",
+      "author": "aman-singh01",
+      "state": "open"
+    },
+    {
+      "repository": "EleutherAI/lm-evaluation-harness",
+      "number": 4685,
+      "title": "fix(fewshot): resolve list-of-index answers against choices",
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness/pull/4685",
+      "author": "JunyangLian",
+      "state": "open"
+    },
+    {
+      "repository": "EleutherAI/lm-evaluation-harness",
+      "number": 4688,
+      "title": "fix(hendrycks_math): extract answers written in display math",
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness/pull/4688",
+      "author": "Rohit4507",
+      "state": "open"
+    },
+    {
+      "repository": "EleutherAI/lm-evaluation-harness",
+      "number": 4690,
+      "title": "fix(metrics): reject multiple gold choices for Brier score",
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness/pull/4690",
+      "author": "linye157",
+      "state": "open"
+    },
+    {
+      "repository": "EleutherAI/lm-evaluation-harness",
+      "number": 4705,
+      "title": "Keep single string references intact when scoring tasks with answer aliases",
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness/pull/4705",
+      "author": "Himal-Badu",
+      "state": "open"
+    },
+    {
+      "repository": "EleutherAI/lm-evaluation-harness",
+      "number": 4716,
+      "title": "Fix unconditional continuation scoring for multiple-input mutual information",
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness/pull/4716",
+      "author": "Heihaierr",
       "state": "open"
     },
     {
@@ -1399,6 +2694,78 @@
       "title": "Don't interrupt IME composition when re-requesting existing focus",
       "url": "https://github.com/emilk/egui/pull/8885",
       "author": "abdorah",
+      "state": "merged"
+    },
+    {
+      "repository": "encode/httpx",
+      "number": 3865,
+      "title": "Scope cached `DigestAuth` challenge to the origin that issued it",
+      "url": "https://github.com/encode/httpx/pull/3865",
+      "author": "Ramya-9353",
+      "state": "open"
+    },
+    {
+      "repository": "encode/httpx",
+      "number": 3877,
+      "title": "Allow multipart requests with empty files mapping or sequence",
+      "url": "https://github.com/encode/httpx/pull/3877",
+      "author": "meat-daemon-404",
+      "state": "open"
+    },
+    {
+      "repository": "encode/httpx",
+      "number": 3882,
+      "title": "Return a 500 response from WSGITransport when `raise_app_exceptions=False`",
+      "url": "https://github.com/encode/httpx/pull/3882",
+      "author": "qianeric-backup",
+      "state": "open"
+    },
+    {
+      "repository": "encode/httpx",
+      "number": 3883,
+      "title": "Raise InvalidURL for out-of-range ports",
+      "url": "https://github.com/encode/httpx/pull/3883",
+      "author": "swastiktawate",
+      "state": "open"
+    },
+    {
+      "repository": "evidentlyai/evidently",
+      "number": 2002,
+      "title": "fix(report): give each legacy metric dependency its own result",
+      "url": "https://github.com/evidentlyai/evidently/pull/2002",
+      "author": "sarankumar1325",
+      "state": "open"
+    },
+    {
+      "repository": "evidentlyai/evidently",
+      "number": 2006,
+      "title": "fix: doane bin edges backport deviates from numpy for constant data",
+      "url": "https://github.com/evidentlyai/evidently/pull/2006",
+      "author": "Jefferyjia",
+      "state": "open"
+    },
+    {
+      "repository": "evidentlyai/evidently",
+      "number": 2008,
+      "title": "Fix ContextRelevance score grouping for unsorted or duplicate indexes",
+      "url": "https://github.com/evidentlyai/evidently/pull/2008",
+      "author": "beartester34",
+      "state": "open"
+    },
+    {
+      "repository": "evidentlyai/evidently",
+      "number": 2009,
+      "title": "Fix dataset drift crash on numerical extension dtypes",
+      "url": "https://github.com/evidentlyai/evidently/pull/2009",
+      "author": "ty1260",
+      "state": "open"
+    },
+    {
+      "repository": "evidentlyai/evidently",
+      "number": 2010,
+      "title": "Label each classification heatmap with its own classes",
+      "url": "https://github.com/evidentlyai/evidently/pull/2010",
+      "author": "Ayushdevo",
       "state": "open"
     },
     {
@@ -1408,6 +2775,190 @@
       "url": "https://github.com/fairlearn/fairlearn/pull/1818",
       "author": "laasyapriya2007",
       "state": "open"
+    },
+    {
+      "repository": "fairlearn/fairlearn",
+      "number": 1829,
+      "title": "fix(reductions): align regression prediction weights with predictors",
+      "url": "https://github.com/fairlearn/fairlearn/pull/1829",
+      "author": "aniruddhaadak80",
+      "state": "open"
+    },
+    {
+      "repository": "fairlearn/fairlearn",
+      "number": 1847,
+      "title": "FIX Validate grid_size in GridSearch and eps in ExponentiatedGradient",
+      "url": "https://github.com/fairlearn/fairlearn/pull/1847",
+      "author": "MohamedO6",
+      "state": "open"
+    },
+    {
+      "repository": "feature-engine/feature_engine",
+      "number": 1136,
+      "title": "fix: handle constant targets in MeanEncoder auto smoothing",
+      "url": "https://github.com/feature-engine/feature_engine/pull/1136",
+      "author": "Ritik0835",
+      "state": "open"
+    },
+    {
+      "repository": "feature-engine/feature_engine",
+      "number": 1137,
+      "title": "[BUG] Fix OneHotEncoder losing dummy column when name matches encoded column (#1106)",
+      "url": "https://github.com/feature-engine/feature_engine/pull/1137",
+      "author": "Aadrit555",
+      "state": "open"
+    },
+    {
+      "repository": "fsspec/filesystem_spec",
+      "number": 2489,
+      "title": "Drop HTTPFileSystem client_kwargs auth on cross-origin redirects",
+      "url": "https://github.com/fsspec/filesystem_spec/pull/2489",
+      "author": "rajath201",
+      "state": "merged"
+    },
+    {
+      "repository": "fsspec/filesystem_spec",
+      "number": 2554,
+      "title": "Honor maxdepth in ArrowFSWrapper.rm",
+      "url": "https://github.com/fsspec/filesystem_spec/pull/2554",
+      "author": "itzzdev09",
+      "state": "open"
+    },
+    {
+      "repository": "fsspec/filesystem_spec",
+      "number": 2562,
+      "title": "Fix http.file_size, which always raised AttributeError",
+      "url": "https://github.com/fsspec/filesystem_spec/pull/2562",
+      "author": "Mohith-Kumar28",
+      "state": "open"
+    },
+    {
+      "repository": "fsspec/s3fs",
+      "number": 1097,
+      "title": "Preserve leading slashes in S3 directory listings",
+      "url": "https://github.com/fsspec/s3fs/pull/1097",
+      "author": "samhoon000",
+      "state": "open"
+    },
+    {
+      "repository": "fsspec/s3fs",
+      "number": 1099,
+      "title": "Recognize expired reads by the S3 error code",
+      "url": "https://github.com/fsspec/s3fs/pull/1099",
+      "author": "imeerkhurram",
+      "state": "open"
+    },
+    {
+      "repository": "gin-gonic/gin",
+      "number": 4949,
+      "title": "fix(errors): keep non-string map keys in Error.JSON meta",
+      "url": "https://github.com/gin-gonic/gin/pull/4949",
+      "author": "piovani",
+      "state": "open"
+    },
+    {
+      "repository": "gin-gonic/gin",
+      "number": 4951,
+      "title": "fix(context): encode spaces as %20 in FileAttachment filename*",
+      "url": "https://github.com/gin-gonic/gin/pull/4951",
+      "author": "piovani",
+      "state": "open"
+    },
+    {
+      "repository": "gin-gonic/gin",
+      "number": 4956,
+      "title": "binding: validate ProtoBuf structs and bump go-toml/v2 to v2.4.3",
+      "url": "https://github.com/gin-gonic/gin/pull/4956",
+      "author": "DicksonWu654",
+      "state": "open"
+    },
+    {
+      "repository": "gin-gonic/gin",
+      "number": 4957,
+      "title": "fix(render): escape non-BMP runes as surrogate pairs in AsciiJSON",
+      "url": "https://github.com/gin-gonic/gin/pull/4957",
+      "author": "amalsaidov",
+      "state": "open"
+    },
+    {
+      "repository": "go-chi/chi",
+      "number": 1268,
+      "title": "fix: detect indirect mount cycles in Mount()",
+      "url": "https://github.com/go-chi/chi/pull/1268",
+      "author": "waw666waw666",
+      "state": "open"
+    },
+    {
+      "repository": "go-chi/chi",
+      "number": 1269,
+      "title": "fix: parse Accept-Encoding tokens and quality values",
+      "url": "https://github.com/go-chi/chi/pull/1269",
+      "author": "Gorkem-Taha",
+      "state": "merged"
+    },
+    {
+      "repository": "go-chi/chi",
+      "number": 1271,
+      "title": "middleware: defer compression decisions until the final response",
+      "url": "https://github.com/go-chi/chi/pull/1271",
+      "author": "Twiink",
+      "state": "open"
+    },
+    {
+      "repository": "go-chi/chi",
+      "number": 1274,
+      "title": "fix(middleware): do not write 504 after the handler has responded",
+      "url": "https://github.com/go-chi/chi/pull/1274",
+      "author": "CJstate",
+      "state": "open"
+    },
+    {
+      "repository": "go-chi/chi",
+      "number": 1275,
+      "title": "middleware: escape request ID and URI in DefaultLogFormatter",
+      "url": "https://github.com/go-chi/chi/pull/1275",
+      "author": "andrewstellman",
+      "state": "open"
+    },
+    {
+      "repository": "go-gorm/gorm",
+      "number": 7918,
+      "title": "Fix PostgreSQL @ operators in raw SQL",
+      "url": "https://github.com/go-gorm/gorm/pull/7918",
+      "author": "realPJL",
+      "state": "open"
+    },
+    {
+      "repository": "go-gorm/gorm",
+      "number": 7926,
+      "title": "fix: call AfterFind when Find dest is a pointer to an interface holding a slice",
+      "url": "https://github.com/go-gorm/gorm/pull/7926",
+      "author": "Benjamin142857",
+      "state": "open"
+    },
+    {
+      "repository": "go-gorm/gorm",
+      "number": 7932,
+      "title": "fix: release the DefaultContextTimeout timer once callbacks return",
+      "url": "https://github.com/go-gorm/gorm/pull/7932",
+      "author": "PerryLink",
+      "state": "open"
+    },
+    {
+      "repository": "go-gorm/gorm",
+      "number": 7933,
+      "title": "fix: copy driver-owned bytes in serializer scanner",
+      "url": "https://github.com/go-gorm/gorm/pull/7933",
+      "author": "avkrishnamurthy",
+      "state": "open"
+    },
+    {
+      "repository": "gofiber/fiber",
+      "number": 4943,
+      "title": "🐛 bug: format float32 and complex64 client struct fields at their own precision",
+      "url": "https://github.com/gofiber/fiber/pull/4943",
+      "author": "ninadsutrave",
+      "state": "merged"
     },
     {
       "repository": "google-research/timesfm",
@@ -1426,6 +2977,662 @@
       "state": "open"
     },
     {
+      "repository": "holoviz/hvplot",
+      "number": 1787,
+      "title": "Keep hover_cols when plotting multiple y columns as bars",
+      "url": "https://github.com/holoviz/hvplot/pull/1787",
+      "author": "Umer-Butt07",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/accelerate",
+      "number": 4611,
+      "title": "Handle empty inputs in split_between_processes",
+      "url": "https://github.com/huggingface/accelerate/pull/4611",
+      "author": "remote-controlled-man",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/datasets",
+      "number": 9052,
+      "title": "Speed up train_test_split(stratify_by_column=...) by reading labels as one column",
+      "url": "https://github.com/huggingface/datasets/pull/9052",
+      "author": "RyanKim17920",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/datasets",
+      "number": 9088,
+      "title": "Preserve numeric timestamps in the pandas JSON reader",
+      "url": "https://github.com/huggingface/datasets/pull/9088",
+      "author": "chessing234",
+      "state": "closed"
+    },
+    {
+      "repository": "huggingface/datasets",
+      "number": 9137,
+      "title": "fix: reject zero-probability sources in all_exhausted_without_replacement",
+      "url": "https://github.com/huggingface/datasets/pull/9137",
+      "author": "feiiiiii5",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/datasets",
+      "number": 9158,
+      "title": "Fix crash when a column holds NumPy arrays of different numeric dtypes",
+      "url": "https://github.com/huggingface/datasets/pull/9158",
+      "author": "aghasalim",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/datasets",
+      "number": 9175,
+      "title": "Fix Dataset.from_list dropping rows of empty dicts",
+      "url": "https://github.com/huggingface/datasets/pull/9175",
+      "author": "zhengdaodeguL",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/datasets",
+      "number": 9205,
+      "title": "Fix `ConcatenationTable.filter` crash on list and expression masks",
+      "url": "https://github.com/huggingface/datasets/pull/9205",
+      "author": "zhengdaodeguL",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/datasets",
+      "number": 9230,
+      "title": "Fix approximate_mode excluding an exactly tied class due to floating-point rounding",
+      "url": "https://github.com/huggingface/datasets/pull/9230",
+      "author": "zhengdaodeguL",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/datasets",
+      "number": 9232,
+      "title": "Reject trailing newlines in Version strings",
+      "url": "https://github.com/huggingface/datasets/pull/9232",
+      "author": "zhengdaodeguL",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/datasets",
+      "number": 9272,
+      "title": "Fix Dataset.to_json() with lines=False producing invalid JSON arrays",
+      "url": "https://github.com/huggingface/datasets/pull/9272",
+      "author": "LeonxLJX",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/datasets",
+      "number": 9288,
+      "title": "Restore RNG state when temp_seed setup fails",
+      "url": "https://github.com/huggingface/datasets/pull/9288",
+      "author": "gps-1234",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/datasets",
+      "number": 9295,
+      "title": "Fix Dataset.to_sql replace leaving stale rows for an empty dataset",
+      "url": "https://github.com/huggingface/datasets/pull/9295",
+      "author": "QTSHI",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/datasets",
+      "number": 9305,
+      "title": "Fix IterableDataset.add_column error for short columns",
+      "url": "https://github.com/huggingface/datasets/pull/9305",
+      "author": "mertkayacs",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/evaluate",
+      "number": 882,
+      "title": "Avoid pairwise allocation in Mahalanobis metric",
+      "url": "https://github.com/huggingface/evaluate/pull/882",
+      "author": "Muzaqil555",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/evaluate",
+      "number": 885,
+      "title": "fix(brier_score): infer pos_label=None by default to match docs",
+      "url": "https://github.com/huggingface/evaluate/pull/885",
+      "author": "fanjiahe",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/evaluate",
+      "number": 892,
+      "title": "Fix BLEU brevity penalty with multiple references (use the closest reference length)",
+      "url": "https://github.com/huggingface/evaluate/pull/892",
+      "author": "0xrichardlu",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/evaluate",
+      "number": 895,
+      "title": "Handle all-empty reference batches in WER and CER",
+      "url": "https://github.com/huggingface/evaluate/pull/895",
+      "author": "snygginghani",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/evaluate",
+      "number": 914,
+      "title": "McNemar: optional exact test, and no crash when the models never disagree",
+      "url": "https://github.com/huggingface/evaluate/pull/914",
+      "author": "WatchTree-19",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/huggingface_hub",
+      "number": 5471,
+      "title": "[CLI] Add `--permissions` to `hf auth whoami`",
+      "url": "https://github.com/huggingface/huggingface_hub/pull/5471",
+      "author": "cansentay",
+      "state": "closed"
+    },
+    {
+      "repository": "huggingface/sentence-transformers",
+      "number": 4485,
+      "title": "Preserve zero rows when normalizing float16 embeddings",
+      "url": "https://github.com/huggingface/sentence-transformers/pull/4485",
+      "author": "JennyMa11",
+      "state": "merged"
+    },
+    {
+      "repository": "huggingface/sentence-transformers",
+      "number": 4495,
+      "title": "fix(datasets): honor with_replacement=False in SentenceLabelDataset",
+      "url": "https://github.com/huggingface/sentence-transformers/pull/4495",
+      "author": "rtmalikian",
+      "state": "closed"
+    },
+    {
+      "repository": "huggingface/smolagents",
+      "number": 3293,
+      "title": "fix: handle circular references in make_json_serializable",
+      "url": "https://github.com/huggingface/smolagents/pull/3293",
+      "author": "HankGrimm",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/smolagents",
+      "number": 3312,
+      "title": "Bind a generator expression's leftmost iterable at creation",
+      "url": "https://github.com/huggingface/smolagents/pull/3312",
+      "author": "Wooohaaa",
+      "state": "closed"
+    },
+    {
+      "repository": "huggingface/smolagents",
+      "number": 3315,
+      "title": "Resolve class-body assignments in the class scope",
+      "url": "https://github.com/huggingface/smolagents/pull/3315",
+      "author": "Wooohaaa",
+      "state": "closed"
+    },
+    {
+      "repository": "huggingface/smolagents",
+      "number": 3335,
+      "title": "fix(local_python_executor): bind top-level package on unaliased dotted imports",
+      "url": "https://github.com/huggingface/smolagents/pull/3335",
+      "author": "Echolonius",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/smolagents",
+      "number": 3356,
+      "title": "Let try/except preserve return, break and continue",
+      "url": "https://github.com/huggingface/smolagents/pull/3356",
+      "author": "Wooohaaa",
+      "state": "open"
+    },
+    {
+      "repository": "huggingface/trl",
+      "number": 8664,
+      "title": "Use the per-token ratio for the KL bias correction at any importance sampling level",
+      "url": "https://github.com/huggingface/trl/pull/8664",
+      "author": "gowtham-sai-yadav",
+      "state": "merged"
+    },
+    {
+      "repository": "iamkun/dayjs",
+      "number": 3375,
+      "title": "fix: handle quarter unit in core add()/subtract()",
+      "url": "https://github.com/iamkun/dayjs/pull/3375",
+      "author": "A2wkiller",
+      "state": "open"
+    },
+    {
+      "repository": "iamkun/dayjs",
+      "number": 3378,
+      "title": "fix(types): add QUnitType to isBetween unit param",
+      "url": "https://github.com/iamkun/dayjs/pull/3378",
+      "author": "Ganesh1729-ui",
+      "state": "open"
+    },
+    {
+      "repository": "iamkun/dayjs",
+      "number": 3379,
+      "title": "fix: add quarters as three months in core",
+      "url": "https://github.com/iamkun/dayjs/pull/3379",
+      "author": "Saipragadesh",
+      "state": "open"
+    },
+    {
+      "repository": "iamkun/dayjs",
+      "number": 3380,
+      "title": "fix(locale): use the genitive month in cs dates",
+      "url": "https://github.com/iamkun/dayjs/pull/3380",
+      "author": "draarivpatel-ui",
+      "state": "open"
+    },
+    {
+      "repository": "iamkun/dayjs",
+      "number": 3382,
+      "title": "fix(calendar): pass the reference time to format callbacks",
+      "url": "https://github.com/iamkun/dayjs/pull/3382",
+      "author": "travisim",
+      "state": "open"
+    },
+    {
+      "repository": "iamkun/dayjs",
+      "number": 3383,
+      "title": "fix(customParseFormat): parse week tokens when parsing with dayjs.utc()",
+      "url": "https://github.com/iamkun/dayjs/pull/3383",
+      "author": "travisim",
+      "state": "open"
+    },
+    {
+      "repository": "iamkun/dayjs",
+      "number": 3384,
+      "title": "fix(timezone): offsetName returns undefined for invalid dates instead of throwing RangeError",
+      "url": "https://github.com/iamkun/dayjs/pull/3384",
+      "author": "waw666waw666",
+      "state": "open"
+    },
+    {
+      "repository": "iamkun/dayjs",
+      "number": 3385,
+      "title": "fix(localizedFormat): expand locale format tokens before advancedFormat replacement",
+      "url": "https://github.com/iamkun/dayjs/pull/3385",
+      "author": "Surri757",
+      "state": "closed"
+    },
+    {
+      "repository": "iamkun/dayjs",
+      "number": 3388,
+      "title": "fix(customParseFormat): parse afternoon meridiem starting at noon",
+      "url": "https://github.com/iamkun/dayjs/pull/3388",
+      "author": "blueDaydreaming725",
+      "state": "open"
+    },
+    {
+      "repository": "iamkun/dayjs",
+      "number": 3389,
+      "title": "fix(duration): apply leading sign when parsing ISO 8601 duration strings",
+      "url": "https://github.com/iamkun/dayjs/pull/3389",
+      "author": "priyanshub18",
+      "state": "open"
+    },
+    {
+      "repository": "iamkun/dayjs",
+      "number": 3392,
+      "title": "fix(isoWeeksInYear): return NaN for invalid dates",
+      "url": "https://github.com/iamkun/dayjs/pull/3392",
+      "author": "xianjianlf2",
+      "state": "open"
+    },
+    {
+      "repository": "iamkun/dayjs",
+      "number": 3393,
+      "title": "fix: use genitive month names in Slovak dates",
+      "url": "https://github.com/iamkun/dayjs/pull/3393",
+      "author": "AmanBoronbaev",
+      "state": "open"
+    },
+    {
+      "repository": "iamkun/dayjs",
+      "number": 3398,
+      "title": "fix: `utcOffset('+00:15')` applies a 15-hour offset",
+      "url": "https://github.com/iamkun/dayjs/pull/3398",
+      "author": "mgarcia-improving",
+      "state": "open"
+    },
+    {
+      "repository": "ibis-project/ibis",
+      "number": 12240,
+      "title": "fix(strings): return NULL from find on a NULL string when start is given",
+      "url": "https://github.com/ibis-project/ibis/pull/12240",
+      "author": "chrikrah",
+      "state": "open"
+    },
+    {
+      "repository": "ibis-project/ibis",
+      "number": 12241,
+      "title": "fix(duckdb): compute left shift in int64 to avoid narrow-type overflow",
+      "url": "https://github.com/ibis-project/ibis/pull/12241",
+      "author": "Amorth",
+      "state": "open"
+    },
+    {
+      "repository": "ibis-project/ibis",
+      "number": 12244,
+      "title": "fix(sqlite): format inserted timestamps the same way as literals",
+      "url": "https://github.com/ibis-project/ibis/pull/12244",
+      "author": "bhargaviHQ",
+      "state": "open"
+    },
+    {
+      "repository": "ibis-project/ibis",
+      "number": 12246,
+      "title": "fix: support maps with unhashable keys (#8604)",
+      "url": "https://github.com/ibis-project/ibis/pull/12246",
+      "author": "entertainingrover01",
+      "state": "open"
+    },
+    {
+      "repository": "jqlang/jq",
+      "number": 3769,
+      "title": "main: don't treat halt_error(256) or nan as success",
+      "url": "https://github.com/jqlang/jq/pull/3769",
+      "author": "kaygaaf",
+      "state": "merged"
+    },
+    {
+      "repository": "jqlang/jq",
+      "number": 3772,
+      "title": "Make %s in strftime/1 and strptime/1 independent of the local time zone",
+      "url": "https://github.com/jqlang/jq/pull/3772",
+      "author": "varunswaika",
+      "state": "closed"
+    },
+    {
+      "repository": "jqlang/jq",
+      "number": 3790,
+      "title": "Don't report --rawfile read failures as \"Bad JSON\"",
+      "url": "https://github.com/jqlang/jq/pull/3790",
+      "author": "lingyicute",
+      "state": "merged"
+    },
+    {
+      "repository": "jqlang/jq",
+      "number": 3794,
+      "title": "Fix unchecked double-to-int cast in implode",
+      "url": "https://github.com/jqlang/jq/pull/3794",
+      "author": "saudademjj",
+      "state": "open"
+    },
+    {
+      "repository": "kedro-org/kedro",
+      "number": 5884,
+      "title": "Preserve dataset factory patterns in DataCatalog.to_config()",
+      "url": "https://github.com/kedro-org/kedro/pull/5884",
+      "author": "ekanshbannsal",
+      "state": "merged"
+    },
+    {
+      "repository": "labstack/echo",
+      "number": 3247,
+      "title": "fix(context): clear pathValues backing array in Context.Reset()",
+      "url": "https://github.com/labstack/echo/pull/3247",
+      "author": "BrunoF2P",
+      "state": "open"
+    },
+    {
+      "repository": "labstack/echo",
+      "number": 3258,
+      "title": "fix: defer the JSONP response until the serializer writes",
+      "url": "https://github.com/labstack/echo/pull/3258",
+      "author": "Yahiro025",
+      "state": "closed"
+    },
+    {
+      "repository": "Lightning-AI/torchmetrics",
+      "number": 3644,
+      "title": "Fix `higher_is_better` direction for `WordInfoPreserved`, `DaviesBouldinScore` and `SpectralDistortionIndex`",
+      "url": "https://github.com/Lightning-AI/torchmetrics/pull/3644",
+      "author": "BahaaMattar",
+      "state": "merged"
+    },
+    {
+      "repository": "Lightning-AI/torchmetrics",
+      "number": 3662,
+      "title": "Reject a zero lower fpr_range bound in LogAUC",
+      "url": "https://github.com/Lightning-AI/torchmetrics/pull/3662",
+      "author": "chenyangsu",
+      "state": "open"
+    },
+    {
+      "repository": "Lightning-AI/torchmetrics",
+      "number": 3663,
+      "title": "Fix TER counting zero edits against an empty reference",
+      "url": "https://github.com/Lightning-AI/torchmetrics/pull/3663",
+      "author": "MohammadHijjawi97",
+      "state": "open"
+    },
+    {
+      "repository": "Lightning-AI/torchmetrics",
+      "number": 3671,
+      "title": "Keep the sample axis in multilabel stat scores",
+      "url": "https://github.com/Lightning-AI/torchmetrics/pull/3671",
+      "author": "WeiLiuu",
+      "state": "open"
+    },
+    {
+      "repository": "Lightning-AI/torchmetrics",
+      "number": 3674,
+      "title": "Fix KL and Jensen-Shannon divergence returning NaN for -inf inputs with log_prob=True",
+      "url": "https://github.com/Lightning-AI/torchmetrics/pull/3674",
+      "author": "Ali-Tharwat",
+      "state": "open"
+    },
+    {
+      "repository": "Lightning-AI/torchmetrics",
+      "number": 3675,
+      "title": "Preserve small Kendall asymptotic p-values",
+      "url": "https://github.com/Lightning-AI/torchmetrics/pull/3675",
+      "author": "WeiLiuu",
+      "state": "open"
+    },
+    {
+      "repository": "Lightning-AI/torchmetrics",
+      "number": 3677,
+      "title": "Fix RASE dividing the target mean by window_size**2 twice",
+      "url": "https://github.com/Lightning-AI/torchmetrics/pull/3677",
+      "author": "harshil-sri",
+      "state": "open"
+    },
+    {
+      "repository": "Lightning-AI/torchmetrics",
+      "number": 3681,
+      "title": "Fix Minkowski distance for infinite order",
+      "url": "https://github.com/Lightning-AI/torchmetrics/pull/3681",
+      "author": "WeiLiuu",
+      "state": "open"
+    },
+    {
+      "repository": "Lightning-AI/torchmetrics",
+      "number": 3683,
+      "title": "Skip chrF hypothesis n-grams of orders missing from the reference",
+      "url": "https://github.com/Lightning-AI/torchmetrics/pull/3683",
+      "author": "MohammadHijjawi97",
+      "state": "open"
+    },
+    {
+      "repository": "Lightning-AI/torchmetrics",
+      "number": 3687,
+      "title": "Fix HausdorffDistance raising for classes absent from both preds and target (#3682)",
+      "url": "https://github.com/Lightning-AI/torchmetrics/pull/3687",
+      "author": "debojyoti10CC",
+      "state": "open"
+    },
+    {
+      "repository": "Lightning-AI/torchmetrics",
+      "number": 3689,
+      "title": "Validate net_type in functional learned_perceptual_image_patch_similarity",
+      "url": "https://github.com/Lightning-AI/torchmetrics/pull/3689",
+      "author": "VISHNU0906",
+      "state": "open"
+    },
+    {
+      "repository": "lmcinnes/umap",
+      "number": 1374,
+      "title": "Return the initial UMAP transform when no epochs remain",
+      "url": "https://github.com/lmcinnes/umap/pull/1374",
+      "author": "AHMETHAKANBEZIR1",
+      "state": "merged"
+    },
+    {
+      "repository": "lmcinnes/umap",
+      "number": 1378,
+      "title": "Validate neighbor count and minimum distance before fitting UMAP",
+      "url": "https://github.com/lmcinnes/umap/pull/1378",
+      "author": "emme1t",
+      "state": "open"
+    },
+    {
+      "repository": "lodash/lodash",
+      "number": 6310,
+      "title": "Fix debounce flush leaving pending timeout armed",
+      "url": "https://github.com/lodash/lodash/pull/6310",
+      "author": "kelpforge",
+      "state": "open"
+    },
+    {
+      "repository": "markedjs/marked",
+      "number": 4285,
+      "title": "fix: keep strong after a word when it contains emphasis",
+      "url": "https://github.com/markedjs/marked/pull/4285",
+      "author": "yuyongyan29-dev",
+      "state": "merged"
+    },
+    {
+      "repository": "markedjs/marked",
+      "number": 4297,
+      "title": "fix: preserve Unicode whitespace in GFM table cells",
+      "url": "https://github.com/markedjs/marked/pull/4297",
+      "author": "jaredrainsha",
+      "state": "open"
+    },
+    {
+      "repository": "markedjs/marked",
+      "number": 4298,
+      "title": "fix: close emphasis before a tilde after punctuation in GFM",
+      "url": "https://github.com/markedjs/marked/pull/4298",
+      "author": "phatstraws",
+      "state": "open"
+    },
+    {
+      "repository": "markedjs/marked",
+      "number": 4302,
+      "title": "fix: continue list item text with a line that starts an html block of type 7",
+      "url": "https://github.com/markedjs/marked/pull/4302",
+      "author": "tonycoder-hub",
+      "state": "open"
+    },
+    {
+      "repository": "markedjs/marked",
+      "number": 4305,
+      "title": "fix: keep raw HTML text unescaped after a closerless emphasis or strikethrough run",
+      "url": "https://github.com/markedjs/marked/pull/4305",
+      "author": "O1sumitkumar",
+      "state": "open"
+    },
+    {
+      "repository": "markedjs/marked",
+      "number": 4308,
+      "title": "fix: isolate async parse hook options and block mode",
+      "url": "https://github.com/markedjs/marked/pull/4308",
+      "author": "aslanmuradov",
+      "state": "open"
+    },
+    {
+      "repository": "mem0ai/mem0",
+      "number": 8207,
+      "title": "fix(vector_stores): honor OpenSearch default host when omitted",
+      "url": "https://github.com/mem0ai/mem0/pull/8207",
+      "author": "kekubhai",
+      "state": "open"
+    },
+    {
+      "repository": "mlflow/mlflow",
+      "number": 28246,
+      "title": "Keep `pkg @ url` direct references when deduplicating model pip requirements",
+      "url": "https://github.com/mlflow/mlflow/pull/28246",
+      "author": "anishmehta24",
+      "state": "open"
+    },
+    {
+      "repository": "modelcontextprotocol/python-sdk",
+      "number": 3970,
+      "title": "Clear the Client session after an exceptional context exit",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/pull/3970",
+      "author": "jonxsong",
+      "state": "open"
+    },
+    {
+      "repository": "mwaskom/seaborn",
+      "number": 4043,
+      "title": "Use common bins for stacked histograms when common_bins=False",
+      "url": "https://github.com/mwaskom/seaborn/pull/4043",
+      "author": "toobaqasim716-afk",
+      "state": "open"
+    },
+    {
+      "repository": "mwaskom/seaborn",
+      "number": 4045,
+      "title": "fix: close unfilled step histogram outlines",
+      "url": "https://github.com/mwaskom/seaborn/pull/4045",
+      "author": "fatimaLaraibBonk",
+      "state": "open"
+    },
+    {
+      "repository": "mwaskom/seaborn",
+      "number": 4051,
+      "title": "Add linecolor='match' option to boxplot",
+      "url": "https://github.com/mwaskom/seaborn/pull/4051",
+      "author": "yusra08",
+      "state": "open"
+    },
+    {
+      "repository": "mwaskom/seaborn",
+      "number": 4055,
+      "title": "Handle a single nonzero weight in univariate KDE",
+      "url": "https://github.com/mwaskom/seaborn/pull/4055",
+      "author": "umrndem",
+      "state": "open"
+    },
+    {
+      "repository": "mwaskom/seaborn",
+      "number": 4056,
+      "title": "Honor custom tick formatters on nominal axes",
+      "url": "https://github.com/mwaskom/seaborn/pull/4056",
+      "author": "HKUCaoJinrui",
+      "state": "open"
+    },
+    {
+      "repository": "mwaskom/seaborn",
+      "number": 4057,
+      "title": "Fix Dodge order mismatch between layers after a Stat",
+      "url": "https://github.com/mwaskom/seaborn/pull/4057",
+      "author": "ANAS-alt-ctr",
+      "state": "open"
+    },
+    {
+      "repository": "mwaskom/seaborn",
+      "number": 4059,
+      "title": "Fix violinplot density_norm=\"count\" being ignored when hue is set",
+      "url": "https://github.com/mwaskom/seaborn/pull/4059",
+      "author": "IshKej",
+      "state": "open"
+    },
+    {
       "repository": "narwhals-dev/narwhals",
       "number": 4167,
       "title": "fix: keep nulls in `DataFrame.to_dict` for pyarrow-backed pandas",
@@ -1434,12 +3641,124 @@
       "state": "open"
     },
     {
-      "repository": "NVIDIA/nodewright",
-      "number": 1046,
-      "title": "fix(operator): stop a merged interrupt leaking services to other nodes",
-      "url": "https://github.com/NVIDIA/nodewright/pull/1046",
-      "author": "0z5a",
+      "repository": "narwhals-dev/narwhals",
+      "number": 4173,
+      "title": "fix: return correct `cum_max`/`cum_min` for float columns on PyArrow<26",
+      "url": "https://github.com/narwhals-dev/narwhals/pull/4173",
+      "author": "emreocell",
+      "state": "merged"
+    },
+    {
+      "repository": "Netflix/metaflow",
+      "number": 3455,
+      "title": "Fix ConfigValue shallow copy serializing as {} with json.dumps",
+      "url": "https://github.com/Netflix/metaflow/pull/3455",
+      "author": "k-kj0",
       "state": "open"
+    },
+    {
+      "repository": "Netflix/metaflow",
+      "number": 3459,
+      "title": "Only add \"...\" to card table values that are truncated",
+      "url": "https://github.com/Netflix/metaflow/pull/3459",
+      "author": "omkarbandikatte",
+      "state": "open"
+    },
+    {
+      "repository": "Netflix/metaflow",
+      "number": 3462,
+      "title": "Fix Python version constraint parsing #3461",
+      "url": "https://github.com/Netflix/metaflow/pull/3462",
+      "author": "anirala123",
+      "state": "open"
+    },
+    {
+      "repository": "Netflix/metaflow",
+      "number": 3472,
+      "title": "Fix TypeError in DeployTimeField._check_type for multi-type fields",
+      "url": "https://github.com/Netflix/metaflow/pull/3472",
+      "author": "Utkarsh-upadhyay9",
+      "state": "open"
+    },
+    {
+      "repository": "Netflix/metaflow",
+      "number": 3473,
+      "title": "Disarm @timeout when the step raises",
+      "url": "https://github.com/Netflix/metaflow/pull/3473",
+      "author": "0x5t4l1n",
+      "state": "open"
+    },
+    {
+      "repository": "Nixtla/mlforecast",
+      "number": 856,
+      "title": "fix: align polars date feature names and weekday with pandas",
+      "url": "https://github.com/Nixtla/mlforecast/pull/856",
+      "author": "alibb007",
+      "state": "open"
+    },
+    {
+      "repository": "Nixtla/mlforecast",
+      "number": 858,
+      "title": "fix: support prediction intervals with sparse horizons",
+      "url": "https://github.com/Nixtla/mlforecast/pull/858",
+      "author": "David-Wu1119",
+      "state": "open"
+    },
+    {
+      "repository": "Nixtla/neuralforecast",
+      "number": 1776,
+      "title": "fix(core): fill NaN in rows with available_mask=0 before scaling and training",
+      "url": "https://github.com/Nixtla/neuralforecast/pull/1776",
+      "author": "pcbeingused33",
+      "state": "open"
+    },
+    {
+      "repository": "Nixtla/neuralforecast",
+      "number": 1785,
+      "title": "perf: batch the AR(1) estimate and avoid per-series loops in simulate()",
+      "url": "https://github.com/Nixtla/neuralforecast/pull/1785",
+      "author": "nguille0307",
+      "state": "open"
+    },
+    {
+      "repository": "Nixtla/statsforecast",
+      "number": 1369,
+      "title": "fix(csp): return fitted intervals from forecast(fitted=True, level=...)",
+      "url": "https://github.com/Nixtla/statsforecast/pull/1369",
+      "author": "jjohnnystwsss",
+      "state": "open"
+    },
+    {
+      "repository": "Nixtla/utilsforecast",
+      "number": 339,
+      "title": "fix(losses): promote integer inputs before squared error",
+      "url": "https://github.com/Nixtla/utilsforecast/pull/339",
+      "author": "jackiectl2",
+      "state": "open"
+    },
+    {
+      "repository": "Nixtla/utilsforecast",
+      "number": 345,
+      "title": "fix(losses): exclude zero actuals from MAPE consistently across backends",
+      "url": "https://github.com/Nixtla/utilsforecast/pull/345",
+      "author": "Jefferyjia",
+      "state": "open"
+    },
+    {
+      "repository": "Nixtla/utilsforecast",
+      "number": 349,
+      "title": "fix: reject NaN baselines in Polars RMAE",
+      "url": "https://github.com/Nixtla/utilsforecast/pull/349",
+      "author": "AryanRG",
+      "state": "open"
+    },
+    {
+      "repository": "NVIDIA/NeMo-Agent-Toolkit",
+      "number": 2626,
+      "title": "fix(auth): send the client secret value on OAuth2 token refresh",
+      "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2626",
+      "author": "dfedoryshchev",
+      "state": "merged"
     },
     {
       "repository": "NVIDIA/nodewright",
@@ -1447,7 +3766,15 @@
       "title": "fix(operator): stop a stale FailureTarget from re-marking the node erroring",
       "url": "https://github.com/NVIDIA/nodewright/pull/1052",
       "author": "nko-cpu",
-      "state": "open"
+      "state": "merged"
+    },
+    {
+      "repository": "nvm-sh/nvm",
+      "number": 4016,
+      "title": "[Fix] `nvm_process_nvmrc`: strip a UTF-8 BOM from `.nvmrc`",
+      "url": "https://github.com/nvm-sh/nvm/pull/4016",
+      "author": "NUAAwqy",
+      "state": "merged"
     },
     {
       "repository": "optuna/optuna",
@@ -1455,6 +3782,102 @@
       "title": "Add deepcopy test for LazyRandomState",
       "url": "https://github.com/optuna/optuna/pull/6973",
       "author": "mehulikhanra904-prog",
+      "state": "closed"
+    },
+    {
+      "repository": "optuna/optuna",
+      "number": 6990,
+      "title": "Clarify the error for missing distribution JSON fields",
+      "url": "https://github.com/optuna/optuna/pull/6990",
+      "author": "kurapov-peter",
+      "state": "open"
+    },
+    {
+      "repository": "optuna/optuna",
+      "number": 6995,
+      "title": "Fix percentile pruning with infinite intermediate values",
+      "url": "https://github.com/optuna/optuna/pull/6995",
+      "author": "WeiLiuu",
+      "state": "open"
+    },
+    {
+      "repository": "optuna/optuna",
+      "number": 6996,
+      "title": "Reject duplicate metric names in `Study.set_metric_names`",
+      "url": "https://github.com/optuna/optuna/pull/6996",
+      "author": "M-Colley",
+      "state": "closed"
+    },
+    {
+      "repository": "optuna/optuna",
+      "number": 6998,
+      "title": "Fix `_untransform_numerical_param` half-step quantization",
+      "url": "https://github.com/optuna/optuna/pull/6998",
+      "author": "feiiiiii5",
+      "state": "open"
+    },
+    {
+      "repository": "optuna/optuna",
+      "number": 6999,
+      "title": "Fix GA generation cache leaking across storages with identical study IDs",
+      "url": "https://github.com/optuna/optuna/pull/6999",
+      "author": "ApacheWang",
+      "state": "open"
+    },
+    {
+      "repository": "optuna/optuna",
+      "number": 7001,
+      "title": "Preserve cumulative hypervolume for overlapping boxes",
+      "url": "https://github.com/optuna/optuna/pull/7001",
+      "author": "Riken0321",
+      "state": "open"
+    },
+    {
+      "repository": "pallets/werkzeug",
+      "number": 3357,
+      "title": "Prevent UnicodeDecodeError when null in request.args",
+      "url": "https://github.com/pallets/werkzeug/pull/3357",
+      "author": "alanhamlett",
+      "state": "open"
+    },
+    {
+      "repository": "pdm-project/pdm",
+      "number": 4047,
+      "title": "fix: rebuild missing cached wheel files",
+      "url": "https://github.com/pdm-project/pdm/pull/4047",
+      "author": "deepspace28",
+      "state": "open"
+    },
+    {
+      "repository": "plotly/plotly.py",
+      "number": 5898,
+      "title": "Fix millisecond truncation in px.timeline bar lengths",
+      "url": "https://github.com/plotly/plotly.py/pull/5898",
+      "author": "Enricoftw",
+      "state": "open"
+    },
+    {
+      "repository": "plotly/plotly.py",
+      "number": 5900,
+      "title": "Accept NumPy scalar positions and counts in sample_colorscale",
+      "url": "https://github.com/plotly/plotly.py/pull/5900",
+      "author": "xhl123XHL352",
+      "state": "open"
+    },
+    {
+      "repository": "plotly/plotly.py",
+      "number": 5922,
+      "title": "Fix ZeroDivisionError when requesting a single color from palette helpers",
+      "url": "https://github.com/plotly/plotly.py/pull/5922",
+      "author": "rashedrana",
+      "state": "open"
+    },
+    {
+      "repository": "plotly/plotly.py",
+      "number": 5924,
+      "title": "Keep title style properties in to_templated",
+      "url": "https://github.com/plotly/plotly.py/pull/5924",
+      "author": "KainanP",
       "state": "open"
     },
     {
@@ -1466,12 +3889,660 @@
       "state": "open"
     },
     {
+      "repository": "psf/black",
+      "number": 5738,
+      "title": "Fix --line-ranges crash with a fmt: off block before else/except",
+      "url": "https://github.com/psf/black/pull/5738",
+      "author": "cestercian",
+      "state": "open"
+    },
+    {
+      "repository": "psf/black",
+      "number": 5768,
+      "title": "Fix parsing of starred expressions in subscripts",
+      "url": "https://github.com/psf/black/pull/5768",
+      "author": "ayoushbirjani4-spec",
+      "state": "merged"
+    },
+    {
+      "repository": "psf/black",
+      "number": 5773,
+      "title": "Fix --line-ranges line splitting on non-newline separators and CR endings",
+      "url": "https://github.com/psf/black/pull/5773",
+      "author": "semanym",
+      "state": "open"
+    },
+    {
+      "repository": "psf/black",
+      "number": 5777,
+      "title": "Reject non-positive line lengths in blackd",
+      "url": "https://github.com/psf/black/pull/5777",
+      "author": "sulaimwn",
+      "state": "merged"
+    },
+    {
+      "repository": "PyCQA/isort",
+      "number": 2810,
+      "title": "Cache compiled known-module regex patterns across Config instances (#2805)",
+      "url": "https://github.com/PyCQA/isort/pull/2810",
+      "author": "Burakceliks",
+      "state": "open"
+    },
+    {
+      "repository": "PyCQA/isort",
+      "number": 2813,
+      "title": "fix: sort lazy imports by module name with force_sort_within_sections",
+      "url": "https://github.com/PyCQA/isort/pull/2813",
+      "author": "rahul05ranjan",
+      "state": "open"
+    },
+    {
+      "repository": "PyCQA/isort",
+      "number": 2816,
+      "title": "fix: keep non-integral float line_length instead of raising OverflowError",
+      "url": "https://github.com/PyCQA/isort/pull/2816",
+      "author": "rahul05ranjan",
+      "state": "open"
+    },
+    {
+      "repository": "PyCQA/isort",
+      "number": 2821,
+      "title": "Fix reexport assignment detection",
+      "url": "https://github.com/PyCQA/isort/pull/2821",
+      "author": "dongyikuan919",
+      "state": "open"
+    },
+    {
+      "repository": "PyCQA/isort",
+      "number": 2823,
+      "title": "Require one character for ? in known-module patterns",
+      "url": "https://github.com/PyCQA/isort/pull/2823",
+      "author": "Gambit-Checkmate",
+      "state": "open"
+    },
+    {
+      "repository": "PyCQA/isort",
+      "number": 2834,
+      "title": "Fix append-only mode placing added __future__ imports after code",
+      "url": "https://github.com/PyCQA/isort/pull/2834",
+      "author": "FullStraing",
+      "state": "open"
+    },
+    {
+      "repository": "PyCQA/isort",
+      "number": 2842,
+      "title": "Preserve comments on multi-member lines in aliased imports",
+      "url": "https://github.com/PyCQA/isort/pull/2842",
+      "author": "SemTiOne",
+      "state": "open"
+    },
+    {
       "repository": "pydata/xarray",
       "number": 11916,
       "title": "Allow interp along dimensions with a single coordinate value",
       "url": "https://github.com/pydata/xarray/pull/11916",
       "author": "VanshajPoonia",
       "state": "open"
+    },
+    {
+      "repository": "pypa/setuptools",
+      "number": 5380,
+      "title": "fold metadata continuation lines in write_pkg_file",
+      "url": "https://github.com/pypa/setuptools/pull/5380",
+      "author": "sahvx655-wq",
+      "state": "open"
+    },
+    {
+      "repository": "pypa/setuptools",
+      "number": 5384,
+      "title": "Fix inverted check when writing Provides-Extra",
+      "url": "https://github.com/pypa/setuptools/pull/5384",
+      "author": "vladosskins178",
+      "state": "open"
+    },
+    {
+      "repository": "pypa/setuptools",
+      "number": 5386,
+      "title": "fix: parse parenthesized extra markers in dependency metadata",
+      "url": "https://github.com/pypa/setuptools/pull/5386",
+      "author": "feiiiiii5",
+      "state": "open"
+    },
+    {
+      "repository": "pypa/setuptools",
+      "number": 5390,
+      "title": "Fix abi3 suffixes for pre-3.15 wheel targets",
+      "url": "https://github.com/pypa/setuptools/pull/5390",
+      "author": "LittleChenLiya",
+      "state": "open"
+    },
+    {
+      "repository": "pytest-dev/pytest",
+      "number": 15431,
+      "title": "Fix fixture teardown after BaseExceptionGroup",
+      "url": "https://github.com/pytest-dev/pytest/pull/15431",
+      "author": "rraghav01",
+      "state": "open"
+    },
+    {
+      "repository": "pytest-dev/pytest",
+      "number": 15451,
+      "title": "Improve datetime approximation failure details",
+      "url": "https://github.com/pytest-dev/pytest/pull/15451",
+      "author": "prateekbaibhav",
+      "state": "closed"
+    },
+    {
+      "repository": "pytest-dev/pytest",
+      "number": 15515,
+      "title": "Fix missing operand explanations in comparison diffs",
+      "url": "https://github.com/pytest-dev/pytest/pull/15515",
+      "author": "SP2213",
+      "state": "open"
+    },
+    {
+      "repository": "pytest-dev/pytest",
+      "number": 15516,
+      "title": "Fix Pytester.popen() ignoring an explicit env",
+      "url": "https://github.com/pytest-dev/pytest/pull/15516",
+      "author": "Nabeel-akk",
+      "state": "open"
+    },
+    {
+      "repository": "pytest-dev/pytest",
+      "number": 15522,
+      "title": "Hide progress output when running with -qq",
+      "url": "https://github.com/pytest-dev/pytest/pull/15522",
+      "author": "scribu",
+      "state": "open"
+    },
+    {
+      "repository": "Python-Markdown/markdown",
+      "number": 1732,
+      "title": "Escape fenced code classes passed to codehilite",
+      "url": "https://github.com/Python-Markdown/markdown/pull/1732",
+      "author": "naaz234",
+      "state": "merged"
+    },
+    {
+      "repository": "python-poetry/poetry",
+      "number": 11271,
+      "title": "fix: do not duplicate credentials already present in the url",
+      "url": "https://github.com/python-poetry/poetry/pull/11271",
+      "author": "umutKaracelebi",
+      "state": "open"
+    },
+    {
+      "repository": "python-poetry/poetry",
+      "number": 11294,
+      "title": "Fix case-sensitive source validation in poetry check",
+      "url": "https://github.com/python-poetry/poetry/pull/11294",
+      "author": "wiski-i",
+      "state": "open"
+    },
+    {
+      "repository": "python-poetry/poetry",
+      "number": 11307,
+      "title": "fix(env): make relative virtualenvs.path absolute",
+      "url": "https://github.com/python-poetry/poetry/pull/11307",
+      "author": "zuromu",
+      "state": "open"
+    },
+    {
+      "repository": "qdrant/qdrant-client",
+      "number": 1714,
+      "title": "fix(client): parse bare host:port URL as authority, not scheme",
+      "url": "https://github.com/qdrant/qdrant-client/pull/1714",
+      "author": "inchang-ing",
+      "state": "open"
+    },
+    {
+      "repository": "qdrant/qdrant-client",
+      "number": 1716,
+      "title": "fix(local): reject boolean point IDs in normalize_point_id",
+      "url": "https://github.com/qdrant/qdrant-client/pull/1716",
+      "author": "xgbtxy",
+      "state": "closed"
+    },
+    {
+      "repository": "qdrant/qdrant-client",
+      "number": 1718,
+      "title": "Skip unmatched indices when scoring local sparse vectors",
+      "url": "https://github.com/qdrant/qdrant-client/pull/1718",
+      "author": "hellomiku831",
+      "state": "merged"
+    },
+    {
+      "repository": "qdrant/qdrant-client",
+      "number": 1725,
+      "title": "fix(migrate): preserve a destination created after the collision check",
+      "url": "https://github.com/qdrant/qdrant-client/pull/1725",
+      "author": "Shy7777",
+      "state": "open"
+    },
+    {
+      "repository": "qdrant/qdrant-client",
+      "number": 1730,
+      "title": "fix(local): validate lookup collections for listing queries",
+      "url": "https://github.com/qdrant/qdrant-client/pull/1730",
+      "author": "raunakpandey1",
+      "state": "open"
+    },
+    {
+      "repository": "qdrant/qdrant-client",
+      "number": 1734,
+      "title": "fix: allow host:port urls without scheme in QdrantRemote and AsyncQdrantRemote",
+      "url": "https://github.com/qdrant/qdrant-client/pull/1734",
+      "author": "AadityaBhuree",
+      "state": "open"
+    },
+    {
+      "repository": "qdrant/qdrant-client",
+      "number": 1738,
+      "title": "fix(local): reject OverflowError and non-finite math results in formula evaluation",
+      "url": "https://github.com/qdrant/qdrant-client/pull/1738",
+      "author": "Debiddo0506",
+      "state": "open"
+    },
+    {
+      "repository": "raphaelvallat/pingouin",
+      "number": 567,
+      "title": "P1: Fix paired ttest achieved power to use Cohen's d_z",
+      "url": "https://github.com/raphaelvallat/pingouin/pull/567",
+      "author": "soodoku",
+      "state": "open"
+    },
+    {
+      "repository": "raphaelvallat/pingouin",
+      "number": 570,
+      "title": "Filter sample weights alongside X and y when remove_na=True in linear_regression",
+      "url": "https://github.com/raphaelvallat/pingouin/pull/570",
+      "author": "soodoku",
+      "state": "open"
+    },
+    {
+      "repository": "redis/redis-py",
+      "number": 4707,
+      "title": "fix(search): include query_params in FT.PROFILE AGGREGATE commands",
+      "url": "https://github.com/redis/redis-py/pull/4707",
+      "author": "wanghao-SunSky",
+      "state": "merged"
+    },
+    {
+      "repository": "redis/redis-py",
+      "number": 4726,
+      "title": "fix(asyncio): await results from asynchronous PubSub handlers",
+      "url": "https://github.com/redis/redis-py/pull/4726",
+      "author": "xtianWang",
+      "state": "open"
+    },
+    {
+      "repository": "restic/restic",
+      "number": 22212,
+      "title": "fix: correct blob count in BlobSet.String summary",
+      "url": "https://github.com/restic/restic/pull/22212",
+      "author": "theobarrague",
+      "state": "merged"
+    },
+    {
+      "repository": "restic/restic",
+      "number": 22223,
+      "title": "data: keep calendar months when computing --keep-within cut-off",
+      "url": "https://github.com/restic/restic/pull/22223",
+      "author": "sohailshk",
+      "state": "open"
+    },
+    {
+      "repository": "restic/restic",
+      "number": 22226,
+      "title": "restorer: report errors from closing restored files",
+      "url": "https://github.com/restic/restic/pull/22226",
+      "author": "cv-superding",
+      "state": "open"
+    },
+    {
+      "repository": "restic/restic",
+      "number": 22232,
+      "title": "repository: wait for async blob savers before flushing",
+      "url": "https://github.com/restic/restic/pull/22232",
+      "author": "berkpolatCE",
+      "state": "open"
+    },
+    {
+      "repository": "restic/restic",
+      "number": 22243,
+      "title": "retry: don't report lock files that vanished before loading",
+      "url": "https://github.com/restic/restic/pull/22243",
+      "author": "kelyonn",
+      "state": "open"
+    },
+    {
+      "repository": "rs/zerolog",
+      "number": 832,
+      "title": "fix: preserve BasicSampler cadence across counter wrap",
+      "url": "https://github.com/rs/zerolog/pull/832",
+      "author": "abu-tahir-0",
+      "state": "open"
+    },
+    {
+      "repository": "rs/zerolog",
+      "number": 834,
+      "title": "Fix dropped string map fields in logs",
+      "url": "https://github.com/rs/zerolog/pull/834",
+      "author": "azizu06",
+      "state": "open"
+    },
+    {
+      "repository": "rs/zerolog",
+      "number": 836,
+      "title": "Skip missing custom console parts",
+      "url": "https://github.com/rs/zerolog/pull/836",
+      "author": "draarivpatel-ui",
+      "state": "merged"
+    },
+    {
+      "repository": "rs/zerolog",
+      "number": 837,
+      "title": "fix(json): avoid trailing comma and panic in AppendObjectData for empty objects",
+      "url": "https://github.com/rs/zerolog/pull/837",
+      "author": "xgbtxy",
+      "state": "open"
+    },
+    {
+      "repository": "rs/zerolog",
+      "number": 842,
+      "title": "perf(console): format plain strings without fmt",
+      "url": "https://github.com/rs/zerolog/pull/842",
+      "author": "javabetatester",
+      "state": "open"
+    },
+    {
+      "repository": "rs/zerolog",
+      "number": 843,
+      "title": "fix(cbor): encode uint above MaxInt64 as unsigned, not negative",
+      "url": "https://github.com/rs/zerolog/pull/843",
+      "author": "waw666waw666",
+      "state": "open"
+    },
+    {
+      "repository": "rs/zerolog",
+      "number": 844,
+      "title": "fix: avoid panic on typed nil errors with nilable kinds",
+      "url": "https://github.com/rs/zerolog/pull/844",
+      "author": "CJstate",
+      "state": "open"
+    },
+    {
+      "repository": "scikit-learn-contrib/imbalanced-learn",
+      "number": 1252,
+      "title": "[MRG] FIX Detect Tomek links between duplicate samples with different labels",
+      "url": "https://github.com/scikit-learn-contrib/imbalanced-learn/pull/1252",
+      "author": "yqia03",
+      "state": "open"
+    },
+    {
+      "repository": "scikit-learn-contrib/imbalanced-learn",
+      "number": 1254,
+      "title": "[MRG] FIX ADASYN: generate the requested number of samples when sampling_strategy asks for few samples",
+      "url": "https://github.com/scikit-learn-contrib/imbalanced-learn/pull/1254",
+      "author": "MohamedO6",
+      "state": "open"
+    },
+    {
+      "repository": "shap/shap",
+      "number": 5367,
+      "title": "FIX: respect the main_effects argument in Explainer.__call__ and AdditiveExplainer",
+      "url": "https://github.com/shap/shap/pull/5367",
+      "author": "rishi02102017",
+      "state": "open"
+    },
+    {
+      "repository": "sharkdp/fd",
+      "number": 2246,
+      "title": "Add end-to-end regression test that `{.}` keeps the `./` prefix for dash-prefixed names",
+      "url": "https://github.com/sharkdp/fd/pull/2246",
+      "author": "pei711",
+      "state": "merged"
+    },
+    {
+      "repository": "simonw/datasette",
+      "number": 3121,
+      "title": "Preserve blank query values in row view CSV export args and add regression tests",
+      "url": "https://github.com/simonw/datasette/pull/3121",
+      "author": "whysooraj",
+      "state": "open"
+    },
+    {
+      "repository": "simonw/datasette",
+      "number": 3125,
+      "title": "fix: match numeric JSON filter values in no-affinity columns",
+      "url": "https://github.com/simonw/datasette/pull/3125",
+      "author": "feiiiiii5",
+      "state": "open"
+    },
+    {
+      "repository": "simonw/datasette",
+      "number": 3126,
+      "title": "fix: return 400 for malformed facet configs",
+      "url": "https://github.com/simonw/datasette/pull/3126",
+      "author": "feiiiiii5",
+      "state": "open"
+    },
+    {
+      "repository": "simonw/datasette",
+      "number": 3129,
+      "title": "Allow facet time limit to exceed SQL time limit, closes #1780",
+      "url": "https://github.com/simonw/datasette/pull/3129",
+      "author": "leo7martins",
+      "state": "open"
+    },
+    {
+      "repository": "simonw/datasette",
+      "number": 3161,
+      "title": "fix: escape_fts returns valid FTS5 syntax for termless queries",
+      "url": "https://github.com/simonw/datasette/pull/3161",
+      "author": "kelpforge",
+      "state": "open"
+    },
+    {
+      "repository": "simonw/datasette",
+      "number": 3173,
+      "title": "Return 403 for POST to a stored query not marked as a write query",
+      "url": "https://github.com/simonw/datasette/pull/3173",
+      "author": "brevitywithorion",
+      "state": "open"
+    },
+    {
+      "repository": "simonw/llm",
+      "number": 1943,
+      "title": "Handle missing timestamps in log listings",
+      "url": "https://github.com/simonw/llm/pull/1943",
+      "author": "XSY-28",
+      "state": "open"
+    },
+    {
+      "repository": "simonw/llm",
+      "number": 1949,
+      "title": "Preserve empty metadata dictionaries in embedding collections",
+      "url": "https://github.com/simonw/llm/pull/1949",
+      "author": "Twiink",
+      "state": "open"
+    },
+    {
+      "repository": "simonw/llm",
+      "number": 1955,
+      "title": "fix: preserve response keys across replies",
+      "url": "https://github.com/simonw/llm/pull/1955",
+      "author": "wsj040303",
+      "state": "open"
+    },
+    {
+      "repository": "simonw/llm",
+      "number": 1966,
+      "title": "Preserve stdin for -f - and --sf - fragments",
+      "url": "https://github.com/simonw/llm/pull/1966",
+      "author": "1656351159",
+      "state": "open"
+    },
+    {
+      "repository": "simonw/llm",
+      "number": 1971,
+      "title": "Preserve null responses in logs --data-array output",
+      "url": "https://github.com/simonw/llm/pull/1971",
+      "author": "yuefdev",
+      "state": "open"
+    },
+    {
+      "repository": "simonw/llm",
+      "number": 1972,
+      "title": "Reset the !multi end token for each !multi in llm chat",
+      "url": "https://github.com/simonw/llm/pull/1972",
+      "author": "alialrikabi313",
+      "state": "open"
+    },
+    {
+      "repository": "simonw/sqlite-utils",
+      "number": 936,
+      "title": "Honor truncate for empty imports",
+      "url": "https://github.com/simonw/sqlite-utils/pull/936",
+      "author": "peterolkhov",
+      "state": "merged"
+    },
+    {
+      "repository": "simonw/sqlite-utils",
+      "number": 965,
+      "title": "Respect --limit 0 in sqlite-utils rows",
+      "url": "https://github.com/simonw/sqlite-utils/pull/965",
+      "author": "LucioLiu",
+      "state": "merged"
+    },
+    {
+      "repository": "simonw/sqlite-utils",
+      "number": 968,
+      "title": "Include generated columns in pks_and_rows_where results",
+      "url": "https://github.com/simonw/sqlite-utils/pull/968",
+      "author": "yushuosun",
+      "state": "open"
+    },
+    {
+      "repository": "simonw/sqlite-utils",
+      "number": 975,
+      "title": "Store NumPy booleans as SQLite integers",
+      "url": "https://github.com/simonw/sqlite-utils/pull/975",
+      "author": "ShianMike",
+      "state": "open"
+    },
+    {
+      "repository": "simonw/sqlite-utils",
+      "number": 985,
+      "title": "Detect full-text indexes for table names containing double quotes",
+      "url": "https://github.com/simonw/sqlite-utils/pull/985",
+      "author": "khushalx",
+      "state": "open"
+    },
+    {
+      "repository": "simonw/sqlite-utils",
+      "number": 987,
+      "title": "Reject duplicate CSV/TSV column names instead of dropping values",
+      "url": "https://github.com/simonw/sqlite-utils/pull/987",
+      "author": "Jun-shisheng",
+      "state": "open"
+    },
+    {
+      "repository": "simonw/sqlite-utils",
+      "number": 992,
+      "title": "Preserve iterator-backed hash ID columns",
+      "url": "https://github.com/simonw/sqlite-utils/pull/992",
+      "author": "0xeriiic",
+      "state": "open"
+    },
+    {
+      "repository": "sktime/pytorch-forecasting",
+      "number": 2559,
+      "title": "[BUG] use the fallback scale for single-observation groups in GroupNormalizer.get_parameters",
+      "url": "https://github.com/sktime/pytorch-forecasting/pull/2559",
+      "author": "nishantbkl3345-ship-it",
+      "state": "open"
+    },
+    {
+      "repository": "sktime/pytorch-forecasting",
+      "number": 2569,
+      "title": "[BUG] Fix for...else misindentation in NHiTS.log_interpretation",
+      "url": "https://github.com/sktime/pytorch-forecasting/pull/2569",
+      "author": "Dhruv-Kumar-Singh",
+      "state": "open"
+    },
+    {
+      "repository": "sktime/pytorch-forecasting",
+      "number": 2575,
+      "title": "[BUG] fix `TweedieLoss` returning `-inf`/`nan` for `p=1`",
+      "url": "https://github.com/sktime/pytorch-forecasting/pull/2575",
+      "author": "sshivanshg",
+      "state": "open"
+    },
+    {
+      "repository": "sktime/skpro",
+      "number": 1248,
+      "title": "[BUG] Fix TruncatedDistribution._ppf upper quantile and domain handling",
+      "url": "https://github.com/sktime/skpro/pull/1248",
+      "author": "Aadrit555",
+      "state": "open"
+    },
+    {
+      "repository": "sktime/skpro",
+      "number": 1253,
+      "title": "[BUG] fix `Beta` energy w.r.t. a point above the support",
+      "url": "https://github.com/sktime/skpro/pull/1253",
+      "author": "Chetansahney",
+      "state": "open"
+    },
+    {
+      "repository": "sktime/skpro",
+      "number": 1254,
+      "title": "[BUG] fix `LogNormal`, `Weibull` and `Histogram` `pdf`, `log_pdf` and `cdf` outside of the support",
+      "url": "https://github.com/sktime/skpro/pull/1254",
+      "author": "Chetansahney",
+      "state": "open"
+    },
+    {
+      "repository": "sktime/skpro",
+      "number": 1258,
+      "title": "[BUG] stable Normal survival in upper tail via erfc",
+      "url": "https://github.com/sktime/skpro/pull/1258",
+      "author": "Souravrajvi0",
+      "state": "merged"
+    },
+    {
+      "repository": "sktime/skpro",
+      "number": 1259,
+      "title": "[BUG] reject invalid TruncatedDistribution bounds",
+      "url": "https://github.com/sktime/skpro/pull/1259",
+      "author": "Souravrajvi0",
+      "state": "open"
+    },
+    {
+      "repository": "sktime/skpro",
+      "number": 1269,
+      "title": "[BUG] fix `Histogram` energy for points in the last bin and for self-energy",
+      "url": "https://github.com/sktime/skpro/pull/1269",
+      "author": "Karman580",
+      "state": "open"
+    },
+    {
+      "repository": "sktime/skpro",
+      "number": 1283,
+      "title": "[BUG] fix `AUCalibration` comparing cdf ranks to row positions instead of cdf values to ranks",
+      "url": "https://github.com/sktime/skpro/pull/1283",
+      "author": "SajalDevX",
+      "state": "merged"
+    },
+    {
+      "repository": "sktime/skpro",
+      "number": 1293,
+      "title": "[BUG] fix `AFTLogNormal` passing exponentiated `mu` to `LogNormal`",
+      "url": "https://github.com/sktime/skpro/pull/1293",
+      "author": "sshivanshg",
+      "state": "merged"
     },
     {
       "repository": "sktime/sktime",
@@ -1490,12 +4561,276 @@
       "state": "open"
     },
     {
+      "repository": "sktime/sktime",
+      "number": 11909,
+      "title": "[BUG] Handle constant observations in random imputation",
+      "url": "https://github.com/sktime/sktime/pull/11909",
+      "author": "Utkarsh3725",
+      "state": "open"
+    },
+    {
+      "repository": "sktime/sktime",
+      "number": 11941,
+      "title": "[BUG] Handle custom missing values in drift imputer",
+      "url": "https://github.com/sktime/sktime/pull/11941",
+      "author": "prateekbaibhav",
+      "state": "open"
+    },
+    {
+      "repository": "sktime/sktime",
+      "number": 11948,
+      "title": "[BUG] fix `PolynomialTrendForecaster.predict_var` and `predict_interval` using the wrong time points after `update`",
+      "url": "https://github.com/sktime/sktime/pull/11948",
+      "author": "dinesh-patel45",
+      "state": "open"
+    },
+    {
+      "repository": "sktime/sktime",
+      "number": 12010,
+      "title": "[BUG] Fix CutoffSplitter.get_cutoffs for pandas Index inputs",
+      "url": "https://github.com/sktime/sktime/pull/12010",
+      "author": "JayBhadoria11",
+      "state": "open"
+    },
+    {
+      "repository": "sktime/sktime",
+      "number": 12013,
+      "title": "[BUG] Prevent integer overflow in PAA for uneven frame sizes",
+      "url": "https://github.com/sktime/sktime/pull/12013",
+      "author": "jaydeep83721-dev",
+      "state": "open"
+    },
+    {
+      "repository": "sktime/sktime",
+      "number": 12044,
+      "title": "[BUG] Preserve absolute horizon types in FhPlexForecaster",
+      "url": "https://github.com/sktime/sktime/pull/12044",
+      "author": "dhruvgupta2109",
+      "state": "open"
+    },
+    {
+      "repository": "sktime/sktime",
+      "number": 12051,
+      "title": "[BUG] Validate sp in TheilU2 is an integer >= 1",
+      "url": "https://github.com/sktime/sktime/pull/12051",
+      "author": "vikash7485",
+      "state": "open"
+    },
+    {
+      "repository": "spf13/cobra",
+      "number": 2583,
+      "title": "Keep command path padding current without scanning siblings",
+      "url": "https://github.com/spf13/cobra/pull/2583",
+      "author": "ZHT0711",
+      "state": "open"
+    },
+    {
+      "repository": "spf13/cobra",
+      "number": 2586,
+      "title": "fix: treat args with whitespace after a dash as positional",
+      "url": "https://github.com/spf13/cobra/pull/2586",
+      "author": "Sakibpedia",
+      "state": "open"
+    },
+    {
+      "repository": "spf13/cobra",
+      "number": 2587,
+      "title": "fix(completion): re-run bash completion request under sudo",
+      "url": "https://github.com/spf13/cobra/pull/2587",
+      "author": "dinsesh-builds",
+      "state": "open"
+    },
+    {
+      "repository": "spf13/cobra",
+      "number": 2588,
+      "title": "fix(doc): keep long flag default values unchanged in YAML docs",
+      "url": "https://github.com/spf13/cobra/pull/2588",
+      "author": "amdadulbari",
+      "state": "open"
+    },
+    {
+      "repository": "spf13/cobra",
+      "number": 2592,
+      "title": "Don't prefix CompError output with [Debug]",
+      "url": "https://github.com/spf13/cobra/pull/2592",
+      "author": "khasanovbi",
+      "state": "open"
+    },
+    {
+      "repository": "spf13/pflag",
+      "number": 556,
+      "title": "Return the zero value for an unset IPNet flag",
+      "url": "https://github.com/spf13/pflag/pull/556",
+      "author": "FFspiky",
+      "state": "open"
+    },
+    {
+      "repository": "spf13/pflag",
+      "number": 557,
+      "title": "Treat empty StringArray values consistently",
+      "url": "https://github.com/spf13/pflag/pull/557",
+      "author": "draarivpatel-ui",
+      "state": "open"
+    },
+    {
+      "repository": "spf13/pflag",
+      "number": 560,
+      "title": "Preserve positional arguments after imported Go boolean shorthands",
+      "url": "https://github.com/spf13/pflag/pull/560",
+      "author": "wissaaamm",
+      "state": "open"
+    },
+    {
+      "repository": "spf13/pflag",
+      "number": 563,
+      "title": "Don't let a count shorthand consume the next argument",
+      "url": "https://github.com/spf13/pflag/pull/563",
+      "author": "kolinabir",
+      "state": "open"
+    },
+    {
+      "repository": "spf13/viper",
+      "number": 2191,
+      "title": "fix(env): use the configured key delimiter in Sub environment lookups",
+      "url": "https://github.com/spf13/viper/pull/2191",
+      "author": "Twiink",
+      "state": "open"
+    },
+    {
+      "repository": "spf13/viper",
+      "number": 2198,
+      "title": "fix: stop rebuilding key path prefixes while searching the config",
+      "url": "https://github.com/spf13/viper/pull/2198",
+      "author": "0x969",
+      "state": "open"
+    },
+    {
+      "repository": "stretchr/testify",
+      "number": 2015,
+      "title": "fix(mock): allow Unset() on calls with type matchers",
+      "url": "https://github.com/stretchr/testify/pull/2015",
+      "author": "Yshuro",
+      "state": "open"
+    },
+    {
+      "repository": "stretchr/testify",
+      "number": 2016,
+      "title": "assert: avoid false changes to map entries in equality diffs",
+      "url": "https://github.com/stretchr/testify/pull/2016",
+      "author": "businessdeveloper69",
+      "state": "open"
+    },
+    {
+      "repository": "stretchr/testify",
+      "number": 2021,
+      "title": "Fix Empty for pointers to interfaces",
+      "url": "https://github.com/stretchr/testify/pull/2021",
+      "author": "draarivpatel-ui",
+      "state": "open"
+    },
+    {
+      "repository": "stretchr/testify",
+      "number": 2022,
+      "title": "fix(mock): do not panic on nil in FunctionalOptions matching",
+      "url": "https://github.com/stretchr/testify/pull/2022",
+      "author": "waw666waw666",
+      "state": "open"
+    },
+    {
       "repository": "temporalio/sdk-typescript",
       "number": 2694,
       "title": "fix(worker): apply maxConcurrent*TaskPolls options",
       "url": "https://github.com/temporalio/sdk-typescript/pull/2694",
-      "author": "pcbeingused333",
+      "author": "pcbeingused33",
       "state": "merged"
+    },
+    {
+      "repository": "temporalio/sdk-typescript",
+      "number": 2722,
+      "title": "fix(worker): accept pre-loaded LoadedDataConverter",
+      "url": "https://github.com/temporalio/sdk-typescript/pull/2722",
+      "author": "umeraamir69",
+      "state": "open"
+    },
+    {
+      "repository": "tokio-rs/axum",
+      "number": 4009,
+      "title": "axum: keep client order in WebSocketUpgrade::requested_protocols",
+      "url": "https://github.com/tokio-rs/axum/pull/4009",
+      "author": "hicay",
+      "state": "open"
+    },
+    {
+      "repository": "uber/causalml",
+      "number": 1077,
+      "title": "Count rows per group in create_table_one's n row",
+      "url": "https://github.com/uber/causalml/pull/1077",
+      "author": "leninworld",
+      "state": "merged"
+    },
+    {
+      "repository": "uber/causalml",
+      "number": 1078,
+      "title": "Make get_std_diffs independent of how a binary covariate is coded",
+      "url": "https://github.com/uber/causalml/pull/1078",
+      "author": "leninworld",
+      "state": "merged"
+    },
+    {
+      "repository": "uber/causalml",
+      "number": 1079,
+      "title": "Average over tied scores in the uplift and TOC curves",
+      "url": "https://github.com/uber/causalml/pull/1079",
+      "author": "MaddipatlaChetan24",
+      "state": "open"
+    },
+    {
+      "repository": "uber/causalml",
+      "number": 1093,
+      "title": "Keep the fitted column count in OneHotEncoder.transform",
+      "url": "https://github.com/uber/causalml/pull/1093",
+      "author": "vishalhabib99",
+      "state": "open"
+    },
+    {
+      "repository": "unionai-oss/pandera",
+      "number": 2662,
+      "title": "fix: copy check statistics when parsing them for serialization",
+      "url": "https://github.com/unionai-oss/pandera/pull/2662",
+      "author": "Krushil-Dhankecha",
+      "state": "open"
+    },
+    {
+      "repository": "unionai-oss/pandera",
+      "number": 2705,
+      "title": "fix(pandas): honour drop_invalid_rows on Index",
+      "url": "https://github.com/unionai-oss/pandera/pull/2705",
+      "author": "mennafathy2",
+      "state": "open"
+    },
+    {
+      "repository": "unionai-oss/pandera",
+      "number": 2706,
+      "title": "fix(polars): skip field parsers for absent columns",
+      "url": "https://github.com/unionai-oss/pandera/pull/2706",
+      "author": "akchhayasharma",
+      "state": "merged"
+    },
+    {
+      "repository": "unionai-oss/pandera",
+      "number": 2714,
+      "title": "fix(decisions): keep integer values in multi-column pandas states",
+      "url": "https://github.com/unionai-oss/pandera/pull/2714",
+      "author": "furqan-khan07",
+      "state": "open"
+    },
+    {
+      "repository": "unionai-oss/pandera",
+      "number": 2715,
+      "title": "fix(io): keep columns whose labels sanitize to the same model attribute",
+      "url": "https://github.com/unionai-oss/pandera/pull/2715",
+      "author": "pinjun99",
+      "state": "open"
     },
     {
       "repository": "unit8co/darts",
@@ -1511,6 +4846,38 @@
       "title": "Warn on TimeSeries arithmetic with different time indexes",
       "url": "https://github.com/unit8co/darts/pull/3397",
       "author": "Divisht10",
+      "state": "merged"
+    },
+    {
+      "repository": "yaml/pyyaml",
+      "number": 1015,
+      "title": "Fix merge key deduplication to use key node identity (#1013)",
+      "url": "https://github.com/yaml/pyyaml/pull/1015",
+      "author": "Burakceliks",
+      "state": "open"
+    },
+    {
+      "repository": "yaml/pyyaml",
+      "number": 1021,
+      "title": "Fix YAMLObject serialization when __getstate__ returns None",
+      "url": "https://github.com/yaml/pyyaml/pull/1021",
+      "author": "dheerajc8073",
+      "state": "open"
+    },
+    {
+      "repository": "yaml/pyyaml",
+      "number": 1023,
+      "title": "Fix #1020: dump YAMLObject with no member variables",
+      "url": "https://github.com/yaml/pyyaml/pull/1023",
+      "author": "tony1233200",
+      "state": "open"
+    },
+    {
+      "repository": "yaml/pyyaml",
+      "number": 1028,
+      "title": "Preserve more-indented lines when emitting folded scalars",
+      "url": "https://github.com/yaml/pyyaml/pull/1028",
+      "author": "noooooooookro",
       "state": "open"
     }
   ]
