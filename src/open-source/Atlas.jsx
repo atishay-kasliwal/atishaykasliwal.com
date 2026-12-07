@@ -66,6 +66,17 @@ export default function Atlas({ model }) {
     return zoomIdentity.translate(headW + (width - headW) / 2, (height - 96) / 2 + 4).scale(k);
   }, [width, height, layout, stacked, stackedK, headBottom]);
 
+  // Where the map opens and returns to. On wide screens that is one zoom step (1.3×) in from the
+  // whole field, about the middle of the window, so the projects read at a glance and the outer
+  // rings run off the edges. Phones open on the whole field. `fit` stays the reference for sizes.
+  const HOME_ZOOM = 1.3;
+  const home = useMemo(() => {
+    if (!fit || stacked) return fit;
+    const cx = width / 2;
+    const cy = height / 2;
+    return zoomIdentity.translate(cx + (fit.x - cx) * HOME_ZOOM, cy + (fit.y - cy) * HOME_ZOOM).scale(fit.k * HOME_ZOOM);
+  }, [fit, stacked, width, height]);
+
   useEffect(() => {
     if (!fit || !svgRef.current) return;
     const zoom = d3zoom()
@@ -77,9 +88,9 @@ export default function Atlas({ model }) {
       .on("end", () => { holdUntil.current = performance.now() + 2000; });
     zoomRef.current = zoom;
     const svg = select(svgRef.current).call(zoom).on("dblclick.zoom", null);
-    svg.call(zoom.transform, fit);
+    svg.call(zoom.transform, home);
     return () => svg.on(".zoom", null);
-  }, [fit]);
+  }, [fit, home]);
 
   // The slow turn around me. Pauses while the visitor hovers, drags or reads a story.
   useEffect(() => {
@@ -127,8 +138,8 @@ export default function Atlas({ model }) {
     if (!focus) return;
     setFocus(null);
     holdUntil.current = performance.now() + 1200;
-    if (fit) flyTo(fit, 900);
-  }, [focus, fit, flyTo]);
+    if (home) flyTo(home, 900);
+  }, [focus, home, flyTo]);
   useEscape(close);
 
   // Replay: the map fills in one pull request at a time.
@@ -180,7 +191,7 @@ export default function Atlas({ model }) {
       </section>
     );
   }
-  const t = transform ?? fit;
+  const t = transform ?? home;
   const rel = t.k / fit.k;
   const px = v => v / t.k; // a size that stays constant on screen
   const icon = layout.dotR * Math.pow(rel, -0.45);

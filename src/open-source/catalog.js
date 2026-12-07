@@ -36,6 +36,7 @@ export const REPOS = {
   "dsx-ai-factory/infra-controller": ["infra", "Bare-metal provisioning controller."],
   "redhat-developer/mapt": ["infra", "Red Hat's multi-architecture provisioning tool."],
   "redhat-developer/gitops-operator": ["infra", "OpenShift GitOps operator built on Argo CD."],
+  "kubev2v/forklift": ["infra", "Migrates virtual machines from VMware, OpenStack and others to KubeVirt."],
   "kubescape/kubescape": ["infra", "Kubernetes security scanner."],
   "kroxylicious/kroxylicious": ["infra", "A pluggable proxy for Apache Kafka."],
   "podman-desktop/podman-desktop": ["infra", "Desktop app for containers and Kubernetes."],
