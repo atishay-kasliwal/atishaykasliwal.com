@@ -613,6 +613,7 @@ export const contributionSkills = {
   "dsx-ai-factory/workload-map": ["go", "release-tooling"],
   "emmabostian/developer-portfolios": [],
   "EthanHenrickson/math-mcp": ["typescript", "agent-tooling"],
+  "fsspec/filesystem_spec": ["python", "automated-testing"],
   "keycloak/keycloak": ["web-accessibility"],
   "kiali/kiali": ["go", "kubernetes", "resilience-patterns", "authentication-authorization"],
   "mezmo/aura": ["rust", "agent-tooling", "ci-cd"],

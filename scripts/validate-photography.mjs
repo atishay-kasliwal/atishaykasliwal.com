@@ -9,6 +9,13 @@ const attribute = (node, name) => node?.attrs?.find(item => item.name === name)?
 function elementsIn(node) {
   return [node, ...(node.childNodes ?? []).flatMap(elementsIn)];
 }
+// Text a screen reader announces: skips anything inside aria-hidden="true", like the H1's
+// decorative full stop.
+function spokenText(node) {
+  if (attribute(node, "aria-hidden") === "true") return "";
+  if (node.nodeName === "#text") return node.value;
+  return (node.childNodes ?? []).map(spokenText).join("");
+}
 
 export async function validatePhotography({ home, page, entries, dist }) {
   const person = home.graph.find(node => node["@type"] === "Person");
@@ -18,7 +25,7 @@ export async function validatePhotography({ home, page, entries, dist }) {
   assert.equal(page.canonical, photographyPage.url);
   assert.equal(page.title, photographyPage.title);
   assert.equal(page.description, photographyPage.description);
-  assert.equal(elementsIn(page.headings[0]).filter(node => node.nodeName === "#text").map(node => node.value).join(""), "Photography");
+  assert.equal(spokenText(page.headings[0]), "Photography");
   const link = home.elements.find(node => attribute(node, "id") === "photography-toggle");
   assert.equal(link?.tagName, "button");
   assert.equal(attribute(link, "data-section-toggle"), "");
