@@ -2,7 +2,6 @@
 // around me. Angle is the field, distance is when I started there (earliest nearest the middle),
 // and each GitHub icon is one pull request. The static page under it lists the same work as HTML.
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { rollup } from "d3-array";
 import { easeCubicInOut } from "d3-ease";
 import { select } from "d3-selection";
 import "d3-transition";
@@ -31,7 +30,7 @@ function flow(ax, ay, bx, by, gap) {
   const y = by - (ey / el) * gap;
   return { d: `M${ax},${ay}C${c1x},${c1y} ${c2x},${c2y} ${x},${y}`, x, y };
 }
-import { HEADLINE, fmtDate, fmtMonth, fmtRange, headlineSub, plural } from "./model.js";
+import { HEADLINE, INTRO, fmtDate, fmtMonth, fmtRange, plural } from "./model.js";
 import { Annotation, Legend, Logo, PrCaption, PrMark, RepoCaption, StoryBody, SvgLogo, prefersReducedMotion, useEscape, useSize } from "./ui.jsx";
 
 const DOMAIN_LABEL = Object.fromEntries(DOMAINS.map(d => [d.id, d.label]));
@@ -182,17 +181,7 @@ export default function Atlas({ model }) {
   }, [playing, model]);
 
   const visible = useMemo(() => new Set(model.prs.slice(0, upto).map(pr => pr.id)), [model, upto]);
-  const live = useMemo(() => {
-    const prs = model.prs.slice(0, upto);
-    const merged = prs.filter(pr => pr.state === "merged");
-    const byRepo = rollup(merged, v => v.length, pr => pr.repo);
-    const top = [...byRepo].sort((a, b) => b[1] - a[1]).slice(0, 4).map(([id]) => model.repoById[id].name);
-    return {
-      merged: merged.length, reposMerged: byRepo.size, top,
-      open: prs.filter(pr => pr.state === "open").length,
-      asOf: prs.length ? prs[prs.length - 1].created : model.totals.first,
-    };
-  }, [model, upto]);
+  const asOf = upto ? model.prs[Math.min(upto, model.prs.length) - 1].created : model.totals.first;
 
   const lit = useMemo(() => {
     const key = hover ?? (lang ? { kind: "lang", id: lang } : null);
@@ -239,7 +228,7 @@ export default function Atlas({ model }) {
       <header className="at-head" ref={headRef}>
         <p className="eyebrow">Open source</p>
         <h1>{HEADLINE}</h1>
-        <p className="at-sub">{headlineSub(live)}</p>
+        <p className="at-sub">{INTRO}</p>
         <Legend />
       </header>
 
@@ -437,7 +426,7 @@ export default function Atlas({ model }) {
       </div>
 
       <Scrubber model={model} upto={upto} setUpto={v => { setPlaying(false); setUpto(v); }} playing={playing}
-        onPlay={() => { if (upto >= model.prs.length) setUpto(1); setPlaying(p => !p); }} asOf={live.asOf} />
+        onPlay={() => { if (upto >= model.prs.length) setUpto(1); setPlaying(p => !p); }} asOf={asOf} />
 
       <Annotation at={!focus && hover?.at ? hover.at : null}>
         {hover?.kind === "pr" ? <PrCaption pr={model.prs.find(p => p.id === hover.id)} repo={hoveredRepo} /> : null}

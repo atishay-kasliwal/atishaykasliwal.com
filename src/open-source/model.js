@@ -186,10 +186,8 @@ export const fmtRange = (a, b) => {
 export const STATE_LABEL = { merged: "Merged", open: "Open", closed: "Closed" };
 export const plural = (n, one, many = `${one}s`) => `${n.toLocaleString("en-US")} ${n === 1 ? one : many}`;
 
-export const HEADLINE = "Code I’ve landed in other people’s projects";
+export const HEADLINE = "Open Source Contributions";
 
-// The headline's live line, shared by the static page and the Atlas so they read the same.
 export const listOf = names => (names.length < 2 ? names.join("") : `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`);
-export function headlineSub({ merged, reposMerged, top, open }) {
-  return `${merged} have merged, in ${plural(reposMerged, "repository", "repositories")}${top.length ? ` that include ${listOf(top)}` : ""}.${open ? ` ${open} more are waiting on review.` : ""}`;
-}
+// The line under the headline, shared by the static page and the Atlas so they read the same.
+export const INTRO = "Fixes and features I’ve sent upstream to teams at Red Hat, NVIDIA, Intuit, Mezmo and others. Every project and pull request is on this map.";

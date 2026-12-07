@@ -347,7 +347,7 @@ h3 {
   font: 12px var(--mono);
   color: var(--accent);
 }
-/* Stack and open source as monochrome logos, all in white. Each mark's height
+/* Stack and open source as single-colour logos, each in its brand colour (white where none shows). Each mark's height
    (--h, in em of the row's text) is balanced by eye: tall marks a little taller, wordmarks shorter. */
 .fact-logos,
 .fact-logos > a {
@@ -395,6 +395,26 @@ h3 {
 .fact-logos .arrow {
   margin-left: -6px;
 }
+/* Every mark in its own colour. Where the real colour is black and would vanish on the dark page,
+   the mark borrows a colour from its logo (Mezmo's yellow star) or GitHub's colour for it (Rust),
+   and Kafka, black and white only, stays white. Dark blues (Cockpit, Python, PostgreSQL) are lifted
+   a step so they hold up on black. */
+.fact-logo[data-label="Java"] { color: #ed8b00; }
+.fact-logo[data-label="Python"] { color: #4b8bbe; }
+.fact-logo[data-label="Go"] { color: #00add8; }
+.fact-logo[data-label="TypeScript"] { color: #3178c6; }
+.fact-logo[data-label="Rust"] { color: #dea584; }
+.fact-logo[data-label="React"] { color: #61dafb; }
+.fact-logo[data-label="Kubernetes"] { color: #326ce5; }
+.fact-logo[data-label="Docker"] { color: #2496ed; }
+.fact-logo[data-label="PostgreSQL"] { color: #5b86e5; }
+.fact-logo[data-label="NVIDIA"] { color: #76b900; }
+.fact-logo[data-label="Red Hat"] { color: #ee0000; }
+.fact-logo[data-label="Intuit"] { color: #236cff; }
+.fact-logo[data-label="Mezmo"] { color: #f6b51e; }
+.fact-logo[data-label="Keycloak"] { color: #00b8e3; }
+.fact-logo[data-label="Cockpit"] { color: #2a7fd9; }
+.fact-logo[data-label="Kiali"] { color: #3c97da; }
 /* Beside the city, in the labels' grey; under it on narrower windows, where the row is full. */
 .fact-note {
   margin-left: 6px;

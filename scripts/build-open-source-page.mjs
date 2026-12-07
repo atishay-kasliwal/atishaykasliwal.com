@@ -25,15 +25,10 @@ async function load(stamp) {
 }
 
 function render(m, lib) {
-  const { STATE_ICON, STATE_LABEL, HEADLINE, headlineSub, fmtDate, fmtDay, listOf, plural } = lib;
+  const { STATE_ICON, STATE_LABEL, HEADLINE, INTRO, fmtDate, fmtDay, listOf, plural } = lib;
   const t = m.totals;
   const day = m.verifiedAt.toISOString().slice(0, 10);
 
-  // The same line the Atlas shows once it has drawn every pull request.
-  const mergedBy = new Map();
-  for (const pr of m.prs) if (pr.state === "merged") mergedBy.set(pr.repo, (mergedBy.get(pr.repo) ?? 0) + 1);
-  const top = [...mergedBy].sort((a, b) => b[1] - a[1]).slice(0, 4).map(([id]) => m.repoById[id].name);
-  const sub = headlineSub({ merged: t.merged, reposMerged: mergedBy.size, top, open: t.open });
 
   const ranked = m.repos.filter(repo => repo.merged);
   const title = "Open Source Contributions - Atishay Kasliwal";
@@ -185,7 +180,7 @@ ${JSON.stringify(graph, null, 2)}
           <header class="at-head">
             <p class="eyebrow">Open source</p>
             <h1>${escape(HEADLINE)}</h1>
-            <p class="at-sub">${escape(sub)}</p>
+            <p class="at-sub">${escape(INTRO)}</p>
             <div class="legend label"><span>${glyph("merged")} Merged</span><span>${glyph("open")} Open</span><span>${glyph("closed")} Closed</span></div>
           </header>
         </section>
