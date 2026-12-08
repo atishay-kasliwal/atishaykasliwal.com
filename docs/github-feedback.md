@@ -34,6 +34,12 @@ Generated SQL and the cache stay in the git-ignored `.wrangler/` directory. Feed
 
 Re-imports match entries by URL, refresh content and automated suggestions, and retain existing manual labels when the input supplies automated labels. An input carrying manual labels replaces current labels. Imports are additive; omitting a previously imported entry does not delete it.
 
+## Reviews page
+
+`/reviews/` shows the positive code review comments other people left on my work, as columns that drift on one screen. It is built from `src/reviews/reviews.json`, a committed snapshot. After an import, refresh it with `npm run reviews:snapshot` and commit the JSON.
+
+The snapshot keeps public repositories only (`gh_repositories.visibility`), since the file is published. A comment must be on a pull request or issue I opened, or mention me, and is left out when the first person it @-mentions is someone else. Bots, my own replies and approvals with no text are left out too. Correcting a comment's sentiment in Admin takes it off the page at the next snapshot.
+
 ## Admin API
 
 Every route requires a valid Cloudflare Access JWT and an email in `ADMIN_EMAILS`. Responses use `Cache-Control: no-store`. The existing `DB`, `ACCESS_TEAM_DOMAIN`, `ACCESS_AUD`, and `ADMIN_EMAILS` bindings are reused.
