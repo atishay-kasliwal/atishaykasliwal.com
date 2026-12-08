@@ -1,0 +1,1473 @@
+{
+  "source": "GitHub code review on Atishay Kasliwal's pull requests and issues, public repositories only",
+  "snapshotAt": "2026-12-08T22:17:34.924Z",
+  "reviews": [
+    {
+      "author": "tomicapretto",
+      "repository": "bambinos/bambi",
+      "url": "https://github.com/bambinos/bambi/pull/1112#issuecomment-7531874959",
+      "type": "comment",
+      "date": "2026-12-08T21:30:55Z",
+      "thread": "Add the regularized horseshoe prior",
+      "text": "Thanks @atishay-kasliwal !"
+    },
+    {
+      "author": "HarrisonKramer",
+      "repository": "optiland/optiland",
+      "url": "https://github.com/optiland/optiland/pull/1277#issuecomment-7530255515",
+      "type": "comment",
+      "date": "2026-12-08T20:28:56Z",
+      "thread": "feat(optimization): add an iterated local search optimizer",
+      "text": "Nice work @atishay-kasliwal, thanks. Merging this."
+    },
+    {
+      "author": "azizu06",
+      "repository": "rs/zerolog",
+      "url": "https://github.com/rs/zerolog/pull/834#issuecomment-7526636190",
+      "type": "comment",
+      "date": "2026-12-08T18:19:57Z",
+      "thread": "Fix dropped string map fields in logs",
+      "text": "Thanks for testing it against master, @atishay-kasliwal. Could a maintainer give this a review when there's time?"
+    },
+    {
+      "author": "hasnain-afkar",
+      "repository": "holoviz/hvplot",
+      "url": "https://github.com/holoviz/hvplot/pull/1786#issuecomment-7524745132",
+      "type": "comment",
+      "date": "2026-12-08T17:12:40Z",
+      "thread": "Map contour line color to z by default (fixes #1668)",
+      "text": "Thanks for testing both versions, @atishay-kasliwal. The style-option tests catch the change on HoloViews 1.23.2, and the Matplotlib rendering test catches the original bug on 1.22.1. I checked the CI config and didn’t see a job pinned below 1.23.\nGitHub shows two workflows awaiting approval. Could a maintainer approve them so CI can run?"
+    },
+    {
+      "author": "overtrue",
+      "repository": "rustfs/rustfs",
+      "url": "https://github.com/rustfs/rustfs/pull/10144#pullrequestreview-6235157335",
+      "type": "review",
+      "date": "2026-12-08T06:05:59Z",
+      "thread": "fix(scanner): keep the reclaim error when rotation is blocked",
+      "text": "LGTM"
+    },
+    {
+      "author": "Karthik-beta",
+      "repository": "deepset-ai/haystack",
+      "url": "https://github.com/deepset-ai/haystack/pull/14087#discussion_r4835878386",
+      "type": "review_comment",
+      "date": "2026-12-08T04:18:23Z",
+      "thread": "fix: make AskOncePolicy remember every confirmed call",
+      "text": "Thanks @atishay-kasliwal for checking it and for the suggestion! Good catch: the strategy hands the same dict back as final_tool_params, so a later change to it would also count as confirmed. I've added a deepcopy when storing confirmed params and a test (test_should_ask_after_confirmed_params_are_mutated) that fails without it, in 1da907bd7."
+    },
+    {
+      "author": "jimmyallinai",
+      "repository": "crewAIInc/crewAI",
+      "url": "https://github.com/crewAIInc/crewAI/pull/10265#issuecomment-7501972608",
+      "type": "comment",
+      "date": "2026-12-08T01:29:08Z",
+      "thread": "fix(agent): only line-anchored Final Answer: ends the turn",
+      "text": "Thanks for verifying, @atishay-kasliwal — both inline points are addressed in 76a99e7:\nMarkdown-prefixed lines (Final Answer:, # ..., > ...) now finish the turn again, with the same output main produced (** 42), and the thought is still recovered.\nThe output now comes from the first line-anchored match, so an answer that itself contains the phrase is no longer cut (the Final Answer: is 42).\nOn the hallucinated-step behaviour change you flagged: agreed it is the better outcome — a Final Answer: inside an action turn is not a termination signal, so the tool runs. I noted it in the PR description as well. test_crew_agent_parser.py is now 52 passed (2 new regression tests, both verified red before the fix); test_parser.py 18 passed; ruff check/format clean."
+    },
+    {
+      "author": "davecheney",
+      "repository": "tinygo-org/tinygo",
+      "url": "https://github.com/tinygo-org/tinygo/pull/6938#pullrequestreview-6231933559",
+      "type": "review",
+      "date": "2026-12-08T00:15:43Z",
+      "thread": "builder: read the size of 32-bit Windows binaries",
+      "text": "@atishay-kasliwal LGTM, thank you."
+    },
+    {
+      "author": "tomicapretto",
+      "repository": "bambinos/bambi",
+      "url": "https://github.com/bambinos/bambi/pull/1112#issuecomment-7496711946",
+      "type": "comment",
+      "date": "2026-12-07T21:29:19Z",
+      "thread": "Add the regularized horseshoe prior",
+      "text": "@atishay-kasliwal thanks for the contribution, could you fix the CI so we can merge?"
+    },
+    {
+      "author": "biefan",
+      "repository": "simonw/sqlite-utils",
+      "url": "https://github.com/simonw/sqlite-utils/pull/1006#issuecomment-7493504509",
+      "type": "comment",
+      "date": "2026-12-07T19:23:03Z",
+      "thread": "Keep memory imports separate when a generated table name matches a filename",
+      "text": "Thanks @atishay-kasliwal for checking the six input sets and spotting the case collision. I reproduced the “table already exists” error and pushed a fix in 756a6d7. The CLI now uses SQLite’s ASCII-only case comparison when reserving table names and preserves each stem’s spelling. With inputs named A.csv, a.csv, and A_2.csv in separate directories, the tables are A, a_3, and A_2. Non-ASCII names such as Ä and ä stay distinct.\nBoth cases are covered by CLI regression tests. The full local suite passed (1,635 passed, 17 skipped), along with Black, Flake8, and mypy."
+    },
+    {
+      "author": "matthyx",
+      "repository": "kubescape/kubescape",
+      "url": "https://github.com/kubescape/kubescape/pull/6229#pullrequestreview-6224413923",
+      "type": "review",
+      "date": "2026-12-07T15:43:55Z",
+      "thread": "fix(color): read NO_COLOR, FORCE_COLOR and TERM the same way in every command",
+      "text": "Approve, and open a follow-up issue. Reviewed ce97f095f43c9019952c6a9964f782cd4e24cc63 against PR base 42aaa2414520132e8625d262c9a715d51a7eda08 and current master 1a683e2cdee288df036a4b1643218c8edec11548.\nThe Windows test now stubs and restores the console probe, resolving my last blocker. The earlier rendering, malformed input, and Before/After proof concerns are addressed. The fresh-process PTY regression test failed on master and passed on the revised implementation. Targeted Linux tests, build, and go vet passed. The scanner passed its build and Windows core tests. System tests were skipped. I did not run Windows locally.\nThe change addresses inconsistent color rules described in #6166. Earlier color PRs and test work do not supersede it. The existing redirected-Windows and fix TERM=dumb gaps are tracked in #6376. No remaining blockers found."
+    },
+    {
+      "author": "mvollmer",
+      "repository": "cockpit-project/cockpit",
+      "url": "https://github.com/cockpit-project/cockpit/pull/23993#issuecomment-7484590266",
+      "type": "comment",
+      "date": "2026-12-07T14:08:40Z",
+      "thread": "storage: Format size fields in a way Number() can parse",
+      "text": "Thanks! Let's run the tests."
+    },
+    {
+      "author": "semanym",
+      "repository": "psf/black",
+      "url": "https://github.com/psf/black/pull/5773#issuecomment-7475877109",
+      "type": "comment",
+      "date": "2026-12-07T08:10:29Z",
+      "thread": "Fix --line-ranges line splitting on non-newline separators and CR endings",
+      "text": "Thanks for testing this, @atishay-kasliwal. Rebased on main and updated CHANGES.md to clarify that the CR-only case only affects format_str callers."
+    },
+    {
+      "author": "kokosabu",
+      "repository": "ansible/ansible-lint",
+      "url": "https://github.com/ansible/ansible-lint/pull/5273#issuecomment-7473353323",
+      "type": "comment",
+      "date": "2026-12-07T06:01:26Z",
+      "thread": "fix: render task vars that hold templates in jinja[invalid]",
+      "text": "@atishay-kasliwal Thanks for creating this PR.\nI tried the branch locally.\nIn my environment, it works as intended.\nEnvironment: ansible-core 2.21.5, Python 3.12.7, Ubuntu 22.04, --offline."
+    },
+    {
+      "author": "chaitanya0305",
+      "repository": "NVIDIA-NeMo/Guardrails",
+      "url": "https://github.com/NVIDIA-NeMo/Guardrails/issues/2648#issuecomment-7461152544",
+      "type": "comment",
+      "date": "2026-12-06T16:55:40Z",
+      "thread": "bug: streamed single-call bot message is returned and checked with its last chunk repeated",
+      "text": "Thanks @atishay-kasliwal, appreciated. The fix is still on chaitanya0305:fix/streaming-stop-duplicate-completion. I'll open the PR once a maintainer triages the issue."
+    },
+    {
+      "author": "HarrisonKramer",
+      "repository": "optiland/optiland",
+      "url": "https://github.com/optiland/optiland/issues/1080#issuecomment-7455763207",
+      "type": "comment",
+      "date": "2026-12-06T10:18:46Z",
+      "thread": "Add an iterated local search optimizer (perturb and re-optimize)",
+      "text": "Hi @atishay-kasliwal, thanks for the clear proposal. A standalone IteratedLocalSearch next to ParticleSwarm and CMAES is the right shape, and kicks in scaled space with the best design restored on rejection are what I had in mind. One request: please draw each kick from its own stream (SeedSequence.spawn), so a later multi-chain or parallel version gives the same results per seed. Go ahead, I'll assign it to you.\nBest,\nKramer"
+    },
+    {
+      "author": "josh-sanders",
+      "repository": "we-promise/sure",
+      "url": "https://github.com/we-promise/sure/pull/6002#issuecomment-7437053505",
+      "type": "comment",
+      "date": "2026-12-05T11:15:58Z",
+      "thread": "Fall back to vision for a scanned PDF in auto mode",
+      "text": "Thanks for this, and for the tests: the diagnosis and the fix were both right for the code as it was.\nMilestone 1 of the AI plumbing redesign (#6123) merged into main on 2026-12-05 and deletes app/models/provider/openai/pdf_processor.rb and its test, which is why this PR now conflicts. PDF reading moved to Ai::PdfReading. There, Auto checks each page's text (DocumentFile#text_layer?, which ignores whitespace-only pages, including non-breaking spaces) before using the text route, so a scanned PDF goes to vision or OCR. test/models/ai/pdf_reading_test.rb covers the same cases as your two tests.\nSo I'm closing this as superseded by #6123 rather than asking for a rebase, since there's no file left to change."
+    },
+    {
+      "author": "chaitanya0305",
+      "repository": "NVIDIA-NeMo/Guardrails",
+      "url": "https://github.com/NVIDIA-NeMo/Guardrails/issues/2648#issuecomment-7422837192",
+      "type": "comment",
+      "date": "2026-12-04T20:06:32Z",
+      "thread": "bug: streamed single-call bot message is returned and checked with its last chunk repeated",
+      "text": "Thanks @atishay-kasliwal! I already have a tested fix for this on chaitanya0305:fix/streaming-stop-duplicate-completion ( with regression tests for the streaming handler (wait()) and for single-call generate_async streaming, so I'm happy to take this one. I'll open the PR as soon as a maintainer triages the issue."
+    },
+    {
+      "author": "vietj",
+      "repository": "eclipse-vertx/vert.x",
+      "url": "https://github.com/eclipse-vertx/vert.x/issues/6612#issuecomment-7420872381",
+      "type": "comment",
+      "date": "2026-12-04T18:45:19Z",
+      "thread": "HttpClient re-resolves its origin every 5 minutes on the event loop under a lock: with the blocking resolver all event loops stall (regression from 4.x)",
+      "text": "I'll handle it @atishay-kasliwal , thanks for proposing your help"
+    },
+    {
+      "author": "WatchTree-19",
+      "repository": "huggingface/evaluate",
+      "url": "https://github.com/huggingface/evaluate/pull/914#issuecomment-7420431025",
+      "type": "comment",
+      "date": "2026-12-04T18:27:11Z",
+      "thread": "McNemar: optional exact test, and no crash when the models never disagree",
+      "text": "Thanks @atishay-kasliwal, agreed on both points. In cfa55b1 the exact test is opt-in with exact=True, as in statsmodels: stat is min(b, c) and p is the two-sided binomial p, so 8/16 and 8/17 give 0.1516 and 0.1078 with no jump, the same as statsmodels' mcnemar(exact=True). The default stays the chi-square test, so existing results don't change (the module example is back to p = 0.317). The zero-disagreement fix and the float p are kept, and the README documents exact."
+    },
+    {
+      "author": "JSONbored",
+      "repository": "we-promise/sure",
+      "url": "https://github.com/we-promise/sure/pull/6001#pullrequestreview-6187265609",
+      "type": "review",
+      "date": "2026-12-04T10:22:21Z",
+      "thread": "Negate Brex cash ledger amounts so deposits import as income",
+      "text": "Thanks for picking this up! As the reporter of #5977, I've been running this exact change (negating #amount only when brex_account.cash?) as a local patch and checked it against real Brex data: deposits import as income, outgoing payments as spending, and card purchases and card payments keep their sign and their cc_payment kind. The diff matches what I verified, and it still merges cleanly onto current main after #6049 and #6021.\nApproving, with a few non-blocking notes:\nDescription: \"corrected on the next sync\" is only partly true. BrexItem::Importer#store_new_transactions keeps only transactions inside the sync window in raw_transactions_payload, and after the first sync that window starts at last_synced_at - 7.days. The first sync reaches back up to 90 days, so wrong-sign cash rows older than the window are never processed again. Because Brex transaction requests were rejected until #6021, only installs that synced between #6021 and this PR are affected, but they'd keep those rows. Could you either reword the description and add a release note, or add a small one-time data migration that flips source: \"brex\" cash entries that aren't user_modified and have no locked amount (then syncs the affected accounts)? Before this change every such row carries Brex's raw sign, so flipping once at deploy is safe.\nTest for the re-sync path. The description relies on the import adapter rewriting an existing entry's amount. A test that processes a cash transaction, flips the stored sign back to the old value, processes it again and expects the corrected amount (and a second case where a locked amount is left alone) would pin that down.\nOptional: cash-to-card repayment. With the cash leg now an outflow and the card COLLECTION an inflow, the two legs of a card repayment from Brex cash can finally auto-match as a transfer. Before, both were inflows. A test for that pairing would be nice but isn't required.\nNit: the new cash test reuses card_transaction and a CreditCard-backed account. A cash-named helper and a Depository account would read closer to real use.\nThanks again, this fixes a real correctness problem for every Brex cash account."
+    },
+    {
+      "author": "JSONbored",
+      "repository": "we-promise/sure",
+      "url": "https://github.com/we-promise/sure/pull/6003#pullrequestreview-6187250982",
+      "type": "review",
+      "date": "2026-12-04T10:21:21Z",
+      "thread": "Clear a Mercury connection's requires_update once its accounts fetch again",
+      "text": "Thanks for picking this up! I filed #5979 and have been running an equivalent fix downstream: it clears requires_update once import returns without an :error (so, after the accounts fetch succeeds), and it has worked on real data. Your version is a strict improvement: re-flagging on a 401/403 from the transaction fetch covers a token that can list accounts but not read them, which mine would have cleared wrongly.\nI checked this against current main after #6049. The lifecycle unification doesn't touch Mercury's status (neither the shared ProviderItem::Syncer nor ProviderItemsController#update writes it), so this is still needed. git merge-tree against main is clean, the hunks land in the right places, and ProviderItemsController#update already calls sync_later, so a token change now clears the flag on the next sync as your description says.\nA few small, non-blocking suggestions:\nimporter.rb (the reset after fetch_accounts_data, and the new update! in the transactions rescue): the existing status writes in this file wrap update! in begin/rescue and log. Following the same pattern would stop a failed status write from aborting an import whose token actually works.\nTests: a negative case would lock in the rule. If get_accounts fails with a non-auth error (e.g. MercuryError.new(\"x\", :rate_limited)), the item should stay requires_update.\n\"marks requires_update when a transaction fetch is unauthorized\" starts from requires_update, so it checks the reset and the re-flag together. Starting from good (or adding that case) would show the transaction-side branch sets the flag on its own.\nThe branch predates #6049. A rebase would let CI run the new tests against the paged importer.\nLGTM otherwise. Thanks!"
+    },
+    {
+      "author": "JSONbored",
+      "repository": "we-promise/sure",
+      "url": "https://github.com/we-promise/sure/pull/6002#pullrequestreview-6187238271",
+      "type": "review",
+      "date": "2026-12-04T10:20:29Z",
+      "thread": "Fall back to vision for a scanned PDF in auto mode",
+      "text": "Thanks for picking this up! I filed #5972, and we run an equivalent fix downstream, verified on real scanned statements: with it, image-only PDFs in :auto go through the vision path and summarize correctly.\nThis fixes the actual cause. Checking the page texts before adding the --- Page N --- markers is cleaner than what we did downstream (stripping the markers back out of the joined string). Using blank? rather than strip.empty? also matters: String#strip leaves a lone U+00A0 in place, so a page holding only a non-breaking space would still have gone to the text model. Your version handles that, and the test pins it. Output for PDFs with any page text is unchanged, and the second test covers the \"page 1 empty, page 2 has text\" layout.\nOne optional suggestion, not blocking: in :text mode a scanned PDF now raises Provider::Openai::Error (\"Could not extract text from PDF\") instead of sending a request with only markers. That's the right behaviour, and the only in-app :text caller (the AI health probe) uses a synthetic PDF with a real text layer, so nothing regresses. A one-line test asserting that :text + blank pages raises without calling client.chat would pin it.\nIt merges cleanly with current main. Once #5504 lands, the blank-page cases here (empty, whitespace-only, NBSP-only) would be worth carrying over to Ai::PdfReading's tests.\nLGTM 👍"
+    },
+    {
+      "author": "lingyicute",
+      "repository": "jqlang/jq",
+      "url": "https://github.com/jqlang/jq/pull/3790#issuecomment-7403561233",
+      "type": "comment",
+      "date": "2026-12-04T06:32:25Z",
+      "thread": "Don't report --rawfile read failures as \"Bad JSON\"",
+      "text": "Thanks for taking part, @atishay-kasliwal!"
+    },
+    {
+      "author": "josunect",
+      "repository": "kiali/kiali",
+      "url": "https://github.com/kiali/kiali/pull/10567#pullrequestreview-6174662257",
+      "type": "review",
+      "date": "2026-12-03T17:11:31Z",
+      "thread": "Add since and to parameters to the get_metrics tool",
+      "text": "LG!"
+    },
+    {
+      "author": "xtianWang",
+      "repository": "redis/redis-py",
+      "url": "https://github.com/redis/redis-py/pull/4726#discussion_r4786116345",
+      "type": "review_comment",
+      "date": "2026-12-03T14:24:01Z",
+      "thread": "fix(asyncio): await results from asynchronous PubSub handlers",
+      "text": "Good catch, @atishay-kasliwal! Updated \\PubSub.handle_message\\ in 866cdf9 to check \\inspect.iscoroutine(result)\\ instead of \\inspect.isawaitable(result)\\, so fire-and-forget handlers returning a \\Task\\ or \\Future\\ are no longer awaited."
+    },
+    {
+      "author": "amoghrajesh",
+      "repository": "apache/airflow",
+      "url": "https://github.com/apache/airflow/pull/77853#pullrequestreview-6168984769",
+      "type": "review",
+      "date": "2026-12-03T11:38:33Z",
+      "thread": "Stop CLI printing argparse.FileType deprecation warnings on Python 3.14",
+      "text": "The nit can be a follow up if we want to include this in 3.4.1"
+    },
+    {
+      "author": "mvollmer",
+      "repository": "cockpit-project/cockpit",
+      "url": "https://github.com/cockpit-project/cockpit/pull/23993#issuecomment-7376744137",
+      "type": "comment",
+      "date": "2026-12-03T11:28:12Z",
+      "thread": "storage: Format size fields in a way Number() can parse",
+      "text": "@atishay-kasliwal, thanks!\nSo the fundamental problem is that JS has Number.toLocaleString, but not Number.fromLocaleString. Not even the Intl.NumberFormat API seems to have that.\nI don't think we should try to implement our own Number.fromLocaleString, to be honest. Your approach works to a degree, but Number.toLocaleString() does not even always use western digits, for example:\nWe could use d2l-intl, maybe. But I think that's not worth it.\nSo, what we should do (IMO) when formatting numbers that we later want to parse again is to use Number.toString, Number.toFixed, etc, instead of cockpit.format_number in its current form.\ncockpit.format_number tries to produce \"nice\" output. We should keep that. Maybe the best way forward is to add a lang parameter to cockpit.format_number and set it to \"en\" when calling it inside SizeSliderElement. That seems cleaner than overriding cockpit.language temporarily or duplicating the code with small changes.\nWhat do you think?"
+    },
+    {
+      "author": "jelly",
+      "repository": "cockpit-project/cockpit",
+      "url": "https://github.com/cockpit-project/cockpit/pull/23924#pullrequestreview-6167490016",
+      "type": "review",
+      "date": "2026-12-03T09:59:45Z",
+      "thread": "Fix two browser console warnings: unload listeners and the terminal theme select",
+      "text": "Thanks!"
+    },
+    {
+      "author": "xtianWang",
+      "repository": "redis/redis-py",
+      "url": "https://github.com/redis/redis-py/pull/4726#issuecomment-7367947189",
+      "type": "comment",
+      "date": "2026-12-03T04:41:54Z",
+      "thread": "fix(asyncio): await results from asynchronous PubSub handlers",
+      "text": "Thanks for pointing this out, @atishay-kasliwal! I updated redis/asyncio/keyspace_notifications.py in 96b81dd to await the result when a handler returns an awaitable. The regression tests cover a synchronous function, a coroutine function, and a callable instance with async def call. All 19 focused keyspace notification and PubSub cases passed without RuntimeWarning."
+    },
+    {
+      "author": "Mohith-Kumar28",
+      "repository": "fsspec/filesystem_spec",
+      "url": "https://github.com/fsspec/filesystem_spec/pull/2562#issuecomment-7361708651",
+      "type": "comment",
+      "date": "2026-12-02T23:12:54Z",
+      "thread": "Fix http.file_size, which always raised AttributeError",
+      "text": "Thanks @atishay-kasliwal for testing this against a real server and checking both size policies and the session handling."
+    },
+    {
+      "author": "lexingtonhibiki",
+      "repository": "fsspec/filesystem_spec",
+      "url": "https://github.com/fsspec/filesystem_spec/pull/2558#issuecomment-7361348948",
+      "type": "comment",
+      "date": "2026-12-02T22:56:05Z",
+      "thread": "SMB: implement cp_file instead of overriding copy",
+      "text": "Thanks for checking MemoryFS and LocalFS. If we keep the generic glob behavior, I verified a migration on 22d2a4d: fs.copy([\"/home/report[1].txt\"], [\"/home/out.txt\"]) copies the literal bracket-named file to the exact destination. Both sides need to be lists; a source-only list still expands the pattern. This held with and without the matching sibling and with auto_mkdir on or off.\nCould we add one line to the changelog noting that scalar SMB sources now follow generic glob rules, with the paired-list example for direct callers? I also ran Airflow’s same-store ObjectStoragePath.copy method in a fixture against this SMB implementation: it passes two scalars and reproduced the original behavior, so the paired-list workaround is only for direct fsspec callers. This used a local SMB double and the isolated Airflow method, not a full Airflow or Samba run."
+    },
+    {
+      "author": "vikash7485",
+      "repository": "sktime/sktime",
+      "url": "https://github.com/sktime/sktime/pull/12051#issuecomment-7356807313",
+      "type": "comment",
+      "date": "2026-12-02T19:50:24Z",
+      "thread": "[BUG] Validate sp in TheilU2 is an integer >= 1",
+      "text": "Thanks for checking this, @atishay-kasliwal!\nGood catch. I confirmed it on current main: sp=-1 silently gives wrong values for MeanAbsoluteScaledError, MeanSquaredScaledError, and also the median variants (MedianAbsoluteScaledError, MedianSquaredScaledError), and three of them treat sp=True as 1.\nTo keep this PR focused on TheilU2, I'll open a follow-up PR that adds the same sp check to those four metrics, and link it here."
+    },
+    {
+      "author": "TerryHowe",
+      "repository": "dsx-ai-factory/nvke",
+      "url": "https://github.com/dsx-ai-factory/nvke/pull/2246#pullrequestreview-6135552689",
+      "type": "review",
+      "date": "2026-12-01T16:34:04Z",
+      "thread": "fix(qualify): drop a failure cause that a later value mismatch outdates",
+      "text": "/lgtm"
+    },
+    {
+      "author": "josunect",
+      "repository": "kiali/kiali",
+      "url": "https://github.com/kiali/kiali/pull/10567#pullrequestreview-6132649499",
+      "type": "review",
+      "date": "2026-12-01T14:20:06Z",
+      "thread": "Add since and to parameters to the get_metrics tool",
+      "text": "Thanks for the changes, @atishay-kasliwal !\nI've added one comment for better readability."
+    },
+    {
+      "author": "hali011",
+      "repository": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui/issues/3504#issuecomment-7308392643",
+      "type": "comment",
+      "date": "2026-12-01T10:34:30Z",
+      "thread": "[Bug]: RUN_STARTED resets the run's tool-call tally even when a subscriber suppresses the event",
+      "text": "Thanks @atishay-kasliwal.\nI filed this one and already have the failing test and the two-line fix ready locally (the new test fails without the change and passes with it, and the rest of src/apply passes).\nI'd like to open the PR right away if that works for everyone.\n@NathanTarbert, could you assign it to me, or let us know whether the reset is meant to stay where it is?"
+    },
+    {
+      "author": "shaked-bouktus",
+      "repository": "dsx-ai-factory/workload-map",
+      "url": "https://github.com/dsx-ai-factory/workload-map/pull/758#issuecomment-7307771566",
+      "type": "comment",
+      "date": "2026-12-01T10:10:00Z",
+      "thread": "feat(cli): complete only names matching -l/--selector",
+      "text": "@atishay-kasliwal Thank you for your contribution!"
+    },
+    {
+      "author": "ekanshbannsal",
+      "repository": "kedro-org/kedro",
+      "url": "https://github.com/kedro-org/kedro/pull/5884#issuecomment-7306896039",
+      "type": "comment",
+      "date": "2026-12-01T09:34:26Z",
+      "thread": "Preserve dataset factory patterns in DataCatalog.to_config()",
+      "text": "Thanks @atishay-kasliwal for validating the round-trip, including the {default} catch-all and pattern credentials. I've added the missing RELEASE.md entry for the fix in a0bd8fc (and listed the contribution under Community contributions), which completes the previously unchecked checklist item. There were no inline change requests in the review, so no code edits were needed beyond this — let me know if you had specific edits in mind."
+    },
+    {
+      "author": "Afloat16",
+      "repository": "cleanlab/cleanlab",
+      "url": "https://github.com/cleanlab/cleanlab/pull/1384#issuecomment-7298668248",
+      "type": "comment",
+      "date": "2026-12-01T02:29:17Z",
+      "thread": "Count null patterns using packed byte keys",
+      "text": "Thanks for the independent comparison, @atishay-kasliwal. The matching outputs across your random masks and the separate timing result are useful confirmation of the intended behavior.\nI also checked the outstanding CI failures against the scheduled run on unchanged master 7506257: the same 23 formatting files, ten type diagnostics, three maximum-dependency test failures, and Python 3.10 dependency-audit findings are present there. Neither changed file is a formatting failure. All 24 null-related cases, including the eleven new cases, passed in the current PR's maximum-dependency job.\nI've added the exact run links and remaining CI limits to the description. The patch remains limited to null-pattern counting; could a maintainer review it with those baseline failures accounted for?"
+    },
+    {
+      "author": "MaddipatlaChetan24",
+      "repository": "uber/causalml",
+      "url": "https://github.com/uber/causalml/pull/1079#issuecomment-7297779093",
+      "type": "comment",
+      "date": "2026-12-01T01:41:13Z",
+      "thread": "Average over tied scores in the uplift and TOC curves",
+      "text": "Thanks @atishay-kasliwal for checking this independently, and for testing against row shuffles. Good to know the curves match master at the tie boundaries and are unchanged for untied scores.\n@jeongyoonlee this is rebased on the latest master, so it should be ready for another look whenever you have time."
+    },
+    {
+      "author": "MohammadHijjawi97",
+      "repository": "Lightning-AI/torchmetrics",
+      "url": "https://github.com/Lightning-AI/torchmetrics/pull/3683#issuecomment-7292982163",
+      "type": "comment",
+      "date": "2026-11-30T21:50:40Z",
+      "thread": "Skip chrF hypothesis n-grams of orders missing from the reference",
+      "text": "@atishay-kasliwal thanks for checking this against sacreBLEU. I ran a similar comparison on the PR head (aa56404): 2000 random corpora of short sentences, n_word_order 0 and 2, with lowercase and whitespace on and off, checking both chrf_score and CHRFScore with one update per sentence. With a single reference everything matched CHRF(eps_smoothing=True) to within float32 rounding (max abs diff 4e-08).\nI also saw a separate difference that was already on master and that this PR doesn't change. With several references, when a segment scores 0 against all of them, sacreBLEU's eps terms decide which reference it keeps, while torchmetrics keeps the first one. For example, hyps ['ccc eaeab cce', 'cddc'] with refs [['e b e ecbe', 'cdc ecee ab'], ['eb b eaae', 'b aee a']] and n_word_order=0 give 0.1649 in sacreBLEU and 0.1468 here. I'm happy to look at that in a separate PR if it's useful."
+    },
+    {
+      "author": "whynowy",
+      "repository": "numaproj/numaflow",
+      "url": "https://github.com/numaproj/numaflow/pull/3759#discussion_r4743348592",
+      "type": "review_comment",
+      "date": "2026-11-30T18:03:32Z",
+      "thread": "fix: prevent scaling down a JetStream ISB Service",
+      "text": "Makes sense. Thanks!"
+    },
+    {
+      "author": "Karman580",
+      "repository": "sktime/skpro",
+      "url": "https://github.com/sktime/skpro/pull/1269#issuecomment-7286354232",
+      "type": "comment",
+      "date": "2026-11-30T17:28:28Z",
+      "thread": "[BUG] fix `Histogram` energy for points in the last bin and for self-energy",
+      "text": "Thanks @atishay-kasliwal for validating this with the exact integrals and Monte Carlo comparison. Glad to see the fix addresses the inconsistencies."
+    },
+    {
+      "author": "vigith",
+      "repository": "numaproj/numaflow",
+      "url": "https://github.com/numaproj/numaflow/issues/3818#issuecomment-7285485673",
+      "type": "comment",
+      "date": "2026-11-30T16:57:10Z",
+      "thread": "Vertex stays Failed and skips autoscaling after JetStream buffer recovery",
+      "text": "thank you @atishay-kasliwal , assigning to you"
+    },
+    {
+      "author": "josunect",
+      "repository": "kiali/kiali",
+      "url": "https://github.com/kiali/kiali/pull/10567#pullrequestreview-6113853644",
+      "type": "review",
+      "date": "2026-11-30T14:23:37Z",
+      "thread": "Add since and to parameters to the get_metrics tool",
+      "text": "Thanks for the PR, @atishay-kasliwal , I've added some comments.\nAlso, this PR adds since/to so the chat can query historical windows, but the system prompt ai/types/prompt.go still says temporal params default to recent/\"now\" and do not match a past investigation window, it never mentions since/to. Consider this guidance so the model knows to pass since/to on get_metrics when the user asks for a past range (e.g. “last 2 days”, “between T1 and T2”)."
+    },
+    {
+      "author": "aljesusg",
+      "repository": "kiali/kiali",
+      "url": "https://github.com/kiali/kiali/pull/10570#pullrequestreview-6110581964",
+      "type": "review",
+      "date": "2026-11-30T10:34:22Z",
+      "thread": "Explain link-only and empty chatbot answers",
+      "text": "LGFM"
+    },
+    {
+      "author": "aljesusg",
+      "repository": "kiali/kiali",
+      "url": "https://github.com/kiali/kiali/issues/10595#issuecomment-7274312211",
+      "type": "comment",
+      "date": "2026-11-30T09:30:57Z",
+      "thread": "OpenAI chat is not working with gpt-6-luna",
+      "text": "Thanks @atishay-kasliwal, and yes, please go ahead, feel free to take it. I'm not working on it.\nProposed fix (this issue): option 1, applied only where supported\nSet reasoning_effort: \"none\", but only for models that accept it. It must NOT be sent unconditionally: models that are not reasoning models (e.g. gpt-4o, gpt-4.1) reject the parameter with a 400 even with \"none\", and OpenAI-compatible endpoints (Ollama, vLLM, Azure, ...) may do the same. Not all reasoning models accept every value either. So:\nDefault behavior stays unchanged: do not send reasoning_effort. Models that work today keep working with the exact same request, and there is no extra failed round trip for them.\nReactive fallback instead of a hardcoded model list (which would go stale with every release): if the API answers with a 400 whose message says that function tools are not supported with reasoning_effort (the gpt-6-luna case), retry the request once with ReasoningEffort = \"none\".\nIf the retried request is rejected because the parameter itself is not supported, do not retry again; return the error as today through enrichAPIError.\nCache the outcome per model in the provider (mutex or atomic), so later requests send \"none\" directly for models that need it and we don't pay the failed round trip every time.\nTests to add:\n400 with the tools + reasoning_effort message, then success on retry: assert the second request carries reasoning_effort: \"none\" and that tokens/usage are reported once.\n400 that persists after the retry: assert there is no further retry and the enriched error is returned.\nModel that already works: assert the request never includes reasoning_effort and there is no retry.\nCached model: assert the second request sends \"none\" directly.\nRetry is not attempted if tokens or tool calls were already received.\nKnown limitation: with this fix gpt-6-luna will run with reasoning effectively disabled while tools are attached (which is always, in both ask and troubleshooting modes). That is the price of staying on /v1/chat/completions, because according to the API error, tools plus reasoning on this model is only available through /v1/responses. It should be documented in the PR description.\nFollow-up (separate issue): migrate to /v1/responses\nI'll open a new issue for this, so the bugfix above doesn't get blocked by a larger change. Scope, to be refined there:\nOpt-in, not a replacement: add a provider option to use the Responses API (something like api: chat | responses, default chat), because OpenAI-compatible providers that only implement chat completions must keep working.\nGoal: allow reasoning together with tools, so troubleshooting mode can use a real reasoning_effort (configurable per interaction mode, unset by default) on models like gpt-6-luna, while ask mode can stay without reasoning.\nParts of the provider that would change:\nRequest building and message/tool format in SendChat and ConversationToProvider.\nStreaming: Responses uses typed events instead of chat completion chunks, so the loop in streamTurn and the manual tool-call accumulator need an equivalent.\nTool results: sent back as function call outputs instead of tool messages.\nToken usage extraction.\nTruncation handling: the finish_reason == \"length\" logic needs its Responses equivalent (incomplete response).\nReduceConversation.\nOpen questions to settle there:\nHow to carry reasoning items across tool-loop iterations (e.g. previous_response_id vs. resending items) and how that interacts with how we persist and reduce conversations.\nWhether the ParallelToolCalls: false workaround is still needed, since it exists because of the chat completions streaming accumulator.\nWhich default reasoning_effort makes sense for troubleshooting, given cost and latency.\nI'll link the new issue here once it's created."
+    },
+    {
+      "author": "yalongwastaken",
+      "repository": "yalongwastaken/git-koi",
+      "url": "https://github.com/yalongwastaken/git-koi/pull/72#pullrequestreview-6108201854",
+      "type": "review",
+      "date": "2026-11-30T07:19:01Z",
+      "thread": "coat: carry organic markings to the tip of the nose",
+      "text": "LGTM"
+    },
+    {
+      "author": "Jefferyjia",
+      "repository": "evidentlyai/evidently",
+      "url": "https://github.com/evidentlyai/evidently/pull/2006#issuecomment-7267250973",
+      "type": "comment",
+      "date": "2026-11-30T02:42:59Z",
+      "thread": "fix: doane bin edges backport deviates from numpy for constant data",
+      "text": "Thank you @atishay-kasliwal for the independent verification — great to have the doane path cross-checked against np.histogram_bin_edges(bins='doane') on numpy 2.3.5, including the constant-data cases ([0.1]*7, [1e6+0.3]*9 → 1 bin) that motivated the fix in #2005.\nTransparency note: this reply was drafted with AI assistance and reviewed before posting."
+    },
+    {
+      "author": "kokosabu",
+      "repository": "ansible/ansible-lint",
+      "url": "https://github.com/ansible/ansible-lint/issues/5232#issuecomment-7266932049",
+      "type": "comment",
+      "date": "2026-11-30T02:21:16Z",
+      "thread": "jinja[invalid]: task var holding a list reaches the filter as its template text",
+      "text": "@atishay-kasliwal\nThanks for picking this up! Feel free to use the repro as-is.\nI'm happy to test the PR against our case once it's up."
+    },
+    {
+      "author": "dheerajc8073",
+      "repository": "yaml/pyyaml",
+      "url": "https://github.com/yaml/pyyaml/pull/1021#issuecomment-7259301950",
+      "type": "comment",
+      "date": "2026-11-29T16:57:01Z",
+      "thread": "Fix YAMLObject serialization when __getstate__ returns None",
+      "text": "Thanks @atishay-kasliwal for testing across empty YAMLObjects and slotted subclasses! Glad to confirm all cases dump cleanly without TypeError."
+    },
+    {
+      "author": "Bbenchaya",
+      "repository": "intuit/stunt-double",
+      "url": "https://github.com/intuit/stunt-double/pull/99#pullrequestreview-6102400522",
+      "type": "review",
+      "date": "2026-11-29T10:05:52Z",
+      "thread": "feat: let mocks raise configured errors",
+      "text": "approved"
+    },
+    {
+      "author": "kingroyale537",
+      "repository": "deepset-ai/haystack",
+      "url": "https://github.com/deepset-ai/haystack/pull/13962#issuecomment-7252914073",
+      "type": "comment",
+      "date": "2026-11-29T08:08:40Z",
+      "thread": "fix: return False for string metadata in numeric ordering filters",
+      "text": "Thanks for verifying those cases @atishay-kasliwal!"
+    },
+    {
+      "author": "Aadrit555",
+      "repository": "sktime/skpro",
+      "url": "https://github.com/sktime/skpro/pull/1248#issuecomment-7245336183",
+      "type": "comment",
+      "date": "2026-11-28T20:30:30Z",
+      "thread": "[BUG] Fix TruncatedDistribution._ppf upper quantile and domain handling",
+      "text": "@atishay-kasliwal Thanks for fuzzing this and catching both issues.\nUpdated TruncatedDistribution._ppf in 665903de (after merging main):\nRestored a targeted 4 * eps guard strictly for non-continuous distributions on interior quantiles (0 < p < 1) and exclusive finite upper bounds (not _inclusive_upper), while keeping p=0.0, continuous distributions, and unbounded p=1.0 exact. Also set shifted_p = prob_at_upper directly at p=1.0 to avoid (b - a) + a rounding overshoot.\nClamped the resulting base quantiles res to [lower, upper] (using broadcasted bounds when array-valued) before masking invalid p outside [0, 1] or NaN to NaN, preventing norm.ppf(norm.cdf(upper)) from exceeding upper (or lower).\nAdded regression tests for both cases across all four interval_type values in skpro/distributions/tests/test_truncated.py.\nVerified locally after the final edit:\nPoisson round-trip fuzz across 300 random parameterizations per interval_type ([], (], [), ()): 0/6728 round-trip mismatches and 0/1200 endpoint/bounds errors.\nNormal bounds fuzz across 300 bounded and 300 unbounded cases: 0/300 out-of-bounds and 0/300 unbounded ppf(1.0) failures.\npytest on test_truncated.py, test_truncated_pareto.py, test_base_scalar.py, test_proba_basic.py: 28 passed, 5 skipped (matplotlib soft-dep and #918).\npytest on test_all_distrs.py for LeftTruncated and TruncatedDistribution: 348 passed."
+    },
+    {
+      "author": "jakedipity",
+      "repository": "mezmo/aura",
+      "url": "https://github.com/mezmo/aura/pull/912#pullrequestreview-6094586682",
+      "type": "review",
+      "date": "2026-11-28T00:25:04Z",
+      "thread": "fix(cli): select sse payloads by event name",
+      "text": "Thanks. LGTM!"
+    },
+    {
+      "author": "josunect",
+      "repository": "kiali/kiali",
+      "url": "https://github.com/kiali/kiali/pull/10570#pullrequestreview-6090226319",
+      "type": "review",
+      "date": "2026-11-27T15:16:27Z",
+      "thread": "Explain link-only and empty chatbot answers",
+      "text": "LG, thanks @atishay-kasliwal"
+    },
+    {
+      "author": "adrianriobo",
+      "repository": "redhat-developer/mapt",
+      "url": "https://github.com/redhat-developer/mapt/pull/983#pullrequestreview-6087322301",
+      "type": "review",
+      "date": "2026-11-27T11:17:00Z",
+      "thread": "fix(windows): quote the runner tokens in the userdata",
+      "text": "LGMT"
+    },
+    {
+      "author": "Burakceliks",
+      "repository": "yaml/pyyaml",
+      "url": "https://github.com/yaml/pyyaml/pull/1015#issuecomment-7211144243",
+      "type": "comment",
+      "date": "2026-11-27T06:01:13Z",
+      "thread": "Fix merge key deduplication to use key node identity (#1013)",
+      "text": "Thanks for catching that @atishay-kasliwal! Updated flatten_mapping in 7f848a8 to iterate reversed(value_node.value) so earlier mappings in <<: [*a, *b] keep precedence, and added a regression test in tests/test_merge.py."
+    },
+    {
+      "author": "Burakceliks",
+      "repository": "PyCQA/isort",
+      "url": "https://github.com/PyCQA/isort/pull/2810#issuecomment-7211144049",
+      "type": "comment",
+      "date": "2026-11-27T06:01:12Z",
+      "thread": "Cache compiled known-module regex patterns across Config instances (#2805)",
+      "text": "Good catch @atishay-kasliwal, thanks! Moved _compile_known_pattern above # TODO / @mypyc_attr(native_class=False) in afe8c56 so @mypyc_attr applies to _Config again."
+    },
+    {
+      "author": "jakedipity",
+      "repository": "mezmo/aura",
+      "url": "https://github.com/mezmo/aura/pull/911#pullrequestreview-6082784841",
+      "type": "review",
+      "date": "2026-11-27T02:47:49Z",
+      "thread": "fix(slack): reset reconnect backoff after a stable connection",
+      "text": "Thanks for the fix"
+    },
+    {
+      "author": "jakedipity",
+      "repository": "mezmo/aura",
+      "url": "https://github.com/mezmo/aura/pull/902#pullrequestreview-6082785090",
+      "type": "review",
+      "date": "2026-11-27T02:45:02Z",
+      "thread": "fix(orchestration): keep the first attempt's answer on a blank retry",
+      "text": "LGTM. There's a couple failing checks that need to be addressed"
+    },
+    {
+      "author": "Bbenchaya",
+      "repository": "intuit/stunt-double",
+      "url": "https://github.com/intuit/stunt-double/pull/99#issuecomment-7190455237",
+      "type": "comment",
+      "date": "2026-11-26T11:13:54Z",
+      "thread": "feat: let mocks raise configured errors",
+      "text": "@atishay-kasliwal #98 is now merged into main. Could you rebase this PR onto the latest main and resolve the import conflict in src/stuntdouble/wrapper.py, keeping both SignatureMismatchError and is_configured_error?\nPlease rerun CI after the rebase. We've added consumer regression cases to our sample agent and will rerun them against the updated commit before merging. Thanks!"
+    },
+    {
+      "author": "AviadHayumi",
+      "repository": "dsx-ai-factory/workload-map",
+      "url": "https://github.com/dsx-ai-factory/workload-map/issues/605#issuecomment-7185513825",
+      "type": "comment",
+      "date": "2026-11-26T07:29:29Z",
+      "thread": "test(e2e):  Add new E2E record for a CronJob resuming and scheduling a Job",
+      "text": "@atishay-kasliwal Thanks for working on this! Did you run make e2e-up without a workload filter? That installs all workload operators, so it may explain the resource issue.\nFor this CronJob flow, a single-node kind cluster with Karta should be enough. You won't need a GPU, the fake GPU operator, or cert-manager.\nYou'll need:\nDocker running with Linux containers.\nkind, kubectl, Helm 3, make, and Go. Tool versions are in hack/e2e/global.env.\nAround 4 CPUs and 6-8 GB RAM allocated to Docker as a starting point, including room for building Karta. We haven't measured the minimum for this setup.\nYou can follow the steps in setup_cluster and install_karta. Omit the --config argument when creating the cluster to get a single node, and skip the other operator installation steps.\nThen run:\nmake record-e2e CLUSTER_NAME=karta-cronjob WORKLOADS=cronjob FLOW=resumed\nmake test-replay verify-recordings\nUse the same cluster name throughout, and keep KUBECONFIG exported to that cluster's kubeconfig.\nIf you still run into trouble, please share the error and Docker's CPU and memory allocation. Happy to help get it running!"
+    },
+    {
+      "author": "thegrims",
+      "repository": "ustaxes/UsTaxes",
+      "url": "https://github.com/ustaxes/UsTaxes/pull/2681#issuecomment-7179764807",
+      "type": "comment",
+      "date": "2026-11-26T01:25:50Z",
+      "thread": "Round amounts under a dollar on PDFs",
+      "text": "Some history on the !== '0' check, for the record.\nIt was added in #1642 to fix #1620, where SSNs were losing their leading zero. At that time, text fields got either strings or numbers, and isNaN(\"012345678\") is false, so SSNs went through displayRound:\nIt never skipped rounding for numbers. Array.from(0.8) is [] because numbers aren't iterable, so [0] was undefined and every number was still rounded. Only strings starting with 0 were caught.\nThe regression came from #2521, which rewrote this as formatValue. That PR added the typeof value === 'string' early return, which made the SSN guard dead code, and switched to Array.from(value.toString()), which made the check fire on numbers for the first time. So amounts under $1 have only printed raw since #2521, not since #1642.\nOne behaviour note: in the #1642 version, an exact 0 printed \"0\" (because of the value && short-circuit), but anything that rounded to zero printed blank. With this PR, both print \"0\". That seems more consistent to me.\nThe '012345678' and '0' string cases in the new test cover the original #1620 bug. Looks good to me."
+    },
+    {
+      "author": "anefzaoui",
+      "repository": "anefzaoui/misterdownloadmanager",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager/pull/1836#issuecomment-7179320351",
+      "type": "comment",
+      "date": "2026-11-26T00:59:46Z",
+      "thread": "a11y: tabs say their place on the strip, \"5 of 12\" (#1407)",
+      "text": "Thanks! I think @atishay-kasliwal's point is right: the UIA and AT-SPI adapters read the \"of N\" from the container (size_of_set_from_container), so with the size only on each tab a reader gets \"5\" with no \"of 12\". The download list puts the size on the list's own node for that reason (list.rs).\nCould each tab strip get a node of its own (a tab list holding the tabs, with the size on it), as the list does? It also conflicts with main now. Once it's updated I'll check it with an AT-SPI dump on Linux."
+    },
+    {
+      "author": "muskan-creates352",
+      "repository": "sktime/sktime",
+      "url": "https://github.com/sktime/sktime/pull/11871#issuecomment-7170841143",
+      "type": "comment",
+      "date": "2026-11-25T18:23:25Z",
+      "thread": "[BUG] Fix MeanDetectionOffset and FalseAlarmRate with PeriodIndex (#11870)",
+      "text": "Thanks @atishay-kasliwal for the helpful suggestions!\nI have addressed both points in the latest commit:\nDropped the deprecated \"B\" frequency from the two parametrized tests in test_false_alarm_rate.py and test_mean_detection_offset.py.\nUpdated the docstrings of both FalseAlarmRate and MeanDetectionOffset (and the time_unit parameter descriptions) to clarify that with a PeriodIndex, values and offsets are measured in period steps and time_unit is ignored."
+    },
+    {
+      "author": "feiiiiii5",
+      "repository": "huggingface/datasets",
+      "url": "https://github.com/huggingface/datasets/pull/9137#issuecomment-7157472619",
+      "type": "comment",
+      "date": "2026-11-25T08:47:23Z",
+      "thread": "fix: reject zero-probability sources in all_exhausted_without_replacement",
+      "text": "Thanks @atishay-kasliwal for both points — I've addressed them in 75d30ed1.\nRan ruff format on the two changed files; the new test signature is now on one line, and ruff format --check / ruff check are clean.\nExtended the guard in combine.py to stopping_strategy != \"first_exhausted\", so the iterable path fails fast for all_exhausted as well as all_exhausted_without_replacement. This matches the existing map-style guard for all_exhausted. The new parametrized test covers both strategies at either zero-probability index.\nVerification with PYTHONPATH=src: pytest tests/test_iterable_dataset.py tests/test_arrow_dataset.py -q -k \"interleave or zero_probability\" → 39 passed (4 new cases). first_exhausted with a zero-probability source is unchanged."
+    },
+    {
+      "author": "cestercian",
+      "repository": "psf/black",
+      "url": "https://github.com/psf/black/pull/5738#issuecomment-7155549882",
+      "type": "comment",
+      "date": "2026-11-25T07:09:25Z",
+      "thread": "Fix --line-ranges crash with a fmt: off block before else/except",
+      "text": "Good catch @atishay-kasliwal. Kept a no-blank-line case from #5736 in line_ranges_fmt_off_else_no_blank.py (it crashes again if the new clause is reverted) and put the condition on one line, black --check is clean now."
+    },
+    {
+      "author": "cestercian",
+      "repository": "psf/black",
+      "url": "https://github.com/psf/black/pull/5738#issuecomment-7152158644",
+      "type": "comment",
+      "date": "2026-11-25T03:41:52Z",
+      "thread": "Fix --line-ranges crash with a fmt: off block before else/except",
+      "text": "Thanks @atishay-kasliwal and @chrikrah for catching this. Blank lines before else/except are kept now with --line-ranges, and I added a regression case for it."
+    },
+    {
+      "author": "feiiiiii5",
+      "repository": "huggingface/datasets",
+      "url": "https://github.com/huggingface/datasets/pull/9137#issuecomment-7151085903",
+      "type": "comment",
+      "date": "2026-11-25T02:42:57Z",
+      "thread": "fix: reject zero-probability sources in all_exhausted_without_replacement",
+      "text": "Thanks @atishay-kasliwal — good catch. I moved the zero-probability guard out of _interleave_map_style_datasets and into interleave_datasets itself, so both map-style and to_iterable_dataset() inputs fail fast with the same error before any iterator is built.\nVerification: two new parametrized cases in tests/test_iterable_dataset.py (zero probability at either index) fail on the previous head with DID NOT RAISE and pass now; the existing two map-style cases still pass after the move. pytest tests/test_iterable_dataset.py -q -k without_replacement_zero_probability → 2 passed, tests/test_arrow_dataset.py → 2 passed. ruff check clean on all three changed files. Pushed as f54f0604."
+    },
+    {
+      "author": "jordandeklerk",
+      "repository": "arviz-devs/arviz-stats",
+      "url": "https://github.com/arviz-devs/arviz-stats/pull/579#issuecomment-7146437714",
+      "type": "comment",
+      "date": "2026-11-24T22:36:43Z",
+      "thread": "Round the Pareto tail length up, as posterior and loo do",
+      "text": "Thanks @atishay-kasliwal for the initiative! Wanted to make you aware that posterior switched to floor in 1.7.0 (commit from stan-dev/posterior#402. See ps_tail_length. So main already matches current posterior.\nThis would only match loo's n_pareto. However, note that loo is probably moving towards a floor as well ( We want to follow posterior here (see #462), so gonna pass on this one. Thanks again tho!"
+    },
+    {
+      "author": "stolo",
+      "repository": "dsx-ai-factory/nvke",
+      "url": "https://github.com/dsx-ai-factory/nvke/pull/2337#issuecomment-7144765395",
+      "type": "comment",
+      "date": "2026-11-24T21:18:54Z",
+      "thread": "fix(efi): propagate required storage cleanup failures",
+      "text": "Thanks @atishay-kasliwal, the fix and tests look good to me.\nCould you rebase this branch onto current main (or merge main into it) and push? The branch is 73 commits behind, and the Merge gate run on the current head fails for reasons unrelated to this change:\ngovulncheck reports GO-2026-6940 in gobwas/ws@v1.4.0, which main fixed in #2439.\napi-compat flags ControlPlaneComponentConfig and the NodePool observed/ready/updated counts as removed. They are fields main added in #2395 and #2400, which this branch predates.\nA rebase picks up both. After you push, the fork's Merge gate run will need a maintainer to approve it again, and the approval on this PR will need to be renewed because the head changes. Please keep the Signed-off-by trailers on both commits.\nFor context, the same cleanup is being proposed to NICo upstream in That does not block this PR."
+    },
+    {
+      "author": "axel7083",
+      "repository": "redhat-developer/mapt",
+      "url": "https://github.com/redhat-developer/mapt/pull/971#pullrequestreview-6043883123",
+      "type": "review",
+      "date": "2026-11-24T17:08:46Z",
+      "thread": "feat(github): start the runner from a just-in-time config",
+      "text": "Re-tested eb7b346 on AWS (runner 2.338.2):\nWindows Server 2022: the runner comes online, comes back after two reboots before its first job (no more UnauthorizedAccessException), runs a job, and GitHub removes it afterwards. start-jit.cmd is only accessible to SYSTEM and Administrators.\nFedora 41 (mapt aws fedora create): the runner starts from the JIT config with no config.sh, runs a job, and GitHub removes it. No token or runner outputs in the user data or Pulumi state.\nmacOS is still untested on a real host. LGTM, thanks @atishay-kasliwal!"
+    },
+    {
+      "author": "josunect",
+      "repository": "kiali/kiali",
+      "url": "https://github.com/kiali/kiali/pull/10570#pullrequestreview-6041360033",
+      "type": "review",
+      "date": "2026-11-24T14:52:31Z",
+      "thread": "Explain link-only and empty chatbot answers",
+      "text": "Thanks for the PR, @atishay-kasliwal !\nI've added one comment to review"
+    },
+    {
+      "author": "adrianriobo",
+      "repository": "redhat-developer/mapt",
+      "url": "https://github.com/redhat-developer/mapt/pull/966#pullrequestreview-6038357323",
+      "type": "review",
+      "date": "2026-11-24T11:26:02Z",
+      "thread": "feat(gitlab): pass an egress proxy to the runner's jobs",
+      "text": "LGTM"
+    },
+    {
+      "author": "jelly",
+      "repository": "cockpit-project/cockpit",
+      "url": "https://github.com/cockpit-project/cockpit/pull/23896#issuecomment-7112331968",
+      "type": "comment",
+      "date": "2026-11-23T19:56:39Z",
+      "thread": "systemd: Stop journal queries when leaving the logs list",
+      "text": "Thanks!"
+    },
+    {
+      "author": "Seagey",
+      "repository": "Seagey/couch-tv",
+      "url": "https://github.com/Seagey/couch-tv/pull/323#issuecomment-7108521010",
+      "type": "comment",
+      "date": "2026-11-23T17:20:46Z",
+      "thread": "Night look: Keep watching as poster tiles (#192)",
+      "text": "Thanks so much for this, it's a lovely piece of work. I read the whole diff and it only touches what it says: the two settings cleaners, the docs row, the poster styles, the switch, the 16 strings and the mock. Nothing slipped in. The wiring tests and node --check pass and the privacy scan is clean.\nIt's merged into main now (8b9337b). main had moved on since you branched (the Spotify Now Playing change touched the same lines in app.js), so I sorted that overlap myself and kept both sides.\nTwo notes. I couldn't run your Chrome test here because Playwright isn't set up on my machine, so the poster layout itself has only been checked by your own run and by reading the code. And test_loop_look.js already fails on main on a missing currentNpBtns global from the Spotify change, so that one isn't from your PR. I'll look at it separately. Cheers for the careful write up and the tests."
+    },
+    {
+      "author": "Bbenchaya",
+      "repository": "intuit/stunt-double",
+      "url": "https://github.com/intuit/stunt-double/pull/94#issuecomment-7100063323",
+      "type": "comment",
+      "date": "2026-11-23T11:46:11Z",
+      "thread": "feat: let mocks return ToolMessage or Command directly",
+      "text": "@atishay-kasliwal I found one correctness issue to address before merging: [P2] preserve structured content blocks in the (content, artifact) path.\nIn src/stuntdouble/wrapper.py:341-345, _build_tool_response unpacks the tuple and then always passes its content through _format_mock_result, which JSON-serializes lists.\nI reproduced this through a real StateGraph / ToolNode with a tool declared using response_format=\"content_and_artifact\" and this return value:\nThe real tool preserves the list in ToolMessage.content, including the image block.\nThe mock returns a JSON string as content; the image becomes text. The artifact is preserved correctly.\nReturning an explicit ToolMessage with the same blocks works, so the gap is specific to the tuple branch.\nCould you preserve valid content-block lists in that branch while keeping the existing formatting for ordinary mock values, and add a graph regression test comparing mocked and real content?\nThe combined version with current main passes all 613 existing unit/e2e tests, Ruff checks, and mypy; this case is currently uncovered. Thanks!"
+    },
+    {
+      "author": "Bbenchaya",
+      "repository": "intuit/stunt-double",
+      "url": "https://github.com/intuit/stunt-double/pull/93#pullrequestreview-6019189902",
+      "type": "review",
+      "date": "2026-11-23T09:28:06Z",
+      "thread": "fix: treat oversized list indices as missing placeholder segments",
+      "text": "approved"
+    },
+    {
+      "author": "muskan-creates352",
+      "repository": "sktime/sktime",
+      "url": "https://github.com/sktime/sktime/pull/11871#issuecomment-7091598209",
+      "type": "comment",
+      "date": "2026-11-23T04:27:37Z",
+      "thread": "[BUG] Fix MeanDetectionOffset and FalseAlarmRate with PeriodIndex (#11870)",
+      "text": "Thanks for the review, @atishay-kasliwal!\nI've addressed both points:\nUpdated the tests to use @pytest.mark.parametrize(\"freq\", [\"D\", \"2D\", \"3h\", \"15min\", \"W\", \"B\", \"2M\", \"Q\"]).\nFormatted both test files with ruff (ensuring 2 blank lines before top-level test functions).\nAll 35 detection tests pass locally and ruff checks are clean."
+    },
+    {
+      "author": "FrostyX",
+      "repository": "FrostyX/tracer",
+      "url": "https://github.com/FrostyX/tracer/pull/233#issuecomment-7085710963",
+      "type": "comment",
+      "date": "2026-11-22T21:00:20Z",
+      "thread": "Don't crash on processes without a readable command line",
+      "text": "Thank you for the PR @atishay-kasliwal,\nsorry it took me some time to finally take a look."
+    },
+    {
+      "author": "marcopeix",
+      "repository": "Nixtla/neuralforecast",
+      "url": "https://github.com/Nixtla/neuralforecast/pull/1777#pullrequestreview-6013403826",
+      "type": "review",
+      "date": "2026-11-22T17:01:22Z",
+      "thread": "perf: sample PMM, GMM and NBMM by drawing the component index first",
+      "text": "@atishay-kasliwal thanks, this is a clean speedup. I checked that the new sampler gives the same distribution as MixtureSameFamily.sample (element-wise two-sample KS tests, weighted and unweighted, reject at chance level), that the same seed gives the same samples, and that fit + predict with level=[80] works for all three losses on NHITS and on the multivariate TSMixer.\nSampling time on CPU (batch 64, horizon 96, 1000 samples, weighted), main → this PR:\nI pushed one small commit to your branch (148cca9) so the shape assertions in test_mixture_sample_matches_mixture_moments use the same B and h as the helper instead of hard-coded values. Please pull before pushing anything else."
+    },
+    {
+      "author": "ksquare0608",
+      "repository": "keycloak/keycloak",
+      "url": "https://github.com/keycloak/keycloak/issues/55391#issuecomment-7080627840",
+      "type": "comment",
+      "date": "2026-11-22T14:33:04Z",
+      "thread": "Invalidating the rotated client secret returns 500 instead of 403 when the caller lacks permission",
+      "text": "@atishay-kasliwal Thanks for confirming the cause! Yes, I'm planning to send a fix: moving requireConfigure before the try so the ForbiddenException passes through, and adding a test that expects 403. I'll open a PR in the next few days."
+    },
+    {
+      "author": "dfedoryshchev",
+      "repository": "NVIDIA/NeMo-Agent-Toolkit",
+      "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2626#issuecomment-7079816184",
+      "type": "comment",
+      "date": "2026-11-22T13:26:56Z",
+      "thread": "fix(auth): send the client secret value on OAuth2 token refresh",
+      "text": "Thanks @atishay-kasliwal, good catch: IntrospectionTokenVerifier now unwraps the secret before BearerTokenValidator gets it, as the fastmcp and a2a verifiers do, with a test, pushed as 15b248f. @willkill07 happy to split it into its own PR if you'd rather keep this one to the refresh path."
+    },
+    {
+      "author": "yalongwastaken",
+      "repository": "yalongwastaken/git-koi",
+      "url": "https://github.com/yalongwastaken/git-koi/pull/73#pullrequestreview-6000623358",
+      "type": "review",
+      "date": "2026-11-20T23:13:57Z",
+      "thread": "render: name the Asagi head limit and the ring widths",
+      "text": "LGTM"
+    },
+    {
+      "author": "j-bowhay",
+      "repository": "scipy/scipy",
+      "url": "https://github.com/scipy/scipy/pull/26772#pullrequestreview-5998016204",
+      "type": "review",
+      "date": "2026-11-20T19:09:53Z",
+      "thread": "BUG: optimize.lsq_linear: stop trf backtracking once the step vanishes",
+      "text": "Thanks"
+    },
+    {
+      "author": "k-wall",
+      "repository": "kroxylicious/kroxylicious",
+      "url": "https://github.com/kroxylicious/kroxylicious/pull/5368#pullrequestreview-5996996310",
+      "type": "review",
+      "date": "2026-11-20T17:44:18Z",
+      "thread": "docs(record-encryption): use a placeholder Vault token in the setup guide",
+      "text": "LGTM. Thank you @atishay-kasliwal\nTested with fix with\nand confirmed that this resolves the violation."
+    },
+    {
+      "author": "kfelternv",
+      "repository": "dsx-ai-factory/nvke",
+      "url": "https://github.com/dsx-ai-factory/nvke/issues/2333#issuecomment-7046274183",
+      "type": "comment",
+      "date": "2026-11-20T17:34:20Z",
+      "thread": "[Bug]: Node-local DNS may use the wrong upstream when stub domains are configured",
+      "text": "@atishay-kasliwal Yes would prefer your team takes this over the finish line, thanks!"
+    },
+    {
+      "author": "adrianriobo",
+      "repository": "redhat-developer/mapt",
+      "url": "https://github.com/redhat-developer/mapt/issues/972#issuecomment-7045485716",
+      "type": "comment",
+      "date": "2026-11-20T16:59:10Z",
+      "thread": "aws windows: runner token line merges with the runner snippet and is unquoted",
+      "text": "sure, sounds good to me 👍"
+    },
+    {
+      "author": "murari316",
+      "repository": "intuit/infigraph",
+      "url": "https://github.com/intuit/infigraph/pull/88#pullrequestreview-5987618236",
+      "type": "review",
+      "date": "2026-11-20T04:45:30Z",
+      "thread": "fix(analysis): cut long conditions at a char boundary",
+      "text": "Verified locally on top of current main (#83, #82): fmt, clippy --all-targets -D warnings clean; analysis tests 13/13 pass incl. the new char-boundary cases. Thanks for the fix and for listing the other byte-slice sites."
+    },
+    {
+      "author": "yalongwastaken",
+      "repository": "yalongwastaken/git-koi",
+      "url": "https://github.com/yalongwastaken/git-koi/pull/74#issuecomment-7023548815",
+      "type": "comment",
+      "date": "2026-11-19T22:07:17Z",
+      "thread": "render: paint the feeding rings and pellets separately",
+      "text": "Thank you for this. The split is careful work, and comparing 270 frames against the original renderer is more proof than I asked for. Two things changed after you started, both on my side:\n#70 landed ponds of any size, which rewrote much of src/render.rs, so this branch now conflicts throughout.\nI opened #110, which reorganizes the renderer by part (body, fins, head) with one color source, so the module layout should come out of that design rather than ahead of it.\nThe piece that stands on its own is the feeding split: rings and pellets as two painters sharing the clipping and dither helper. I've narrowed #49 to just that. Would you redo that part on today's main, here or in a fresh PR? It should be small, and it can merge once CI passes.\nWhen #110's design settles the module layout, I'd like to offer you the first shot at the split."
+    },
+    {
+      "author": "ayuskauskas",
+      "repository": "NVIDIA/nodewright",
+      "url": "https://github.com/NVIDIA/nodewright/pull/1067#pullrequestreview-5980657719",
+      "type": "review",
+      "date": "2026-11-19T18:09:39Z",
+      "thread": "fix(operator): replace stale or unreadable drain blockers",
+      "text": "No blocking issues; 1 non-blocking comment."
+    },
+    {
+      "author": "muskan-creates352",
+      "repository": "sktime/sktime",
+      "url": "https://github.com/sktime/sktime/pull/11871#issuecomment-7016970919",
+      "type": "comment",
+      "date": "2026-11-19T17:36:41Z",
+      "thread": "[BUG] Fix MeanDetectionOffset and FalseAlarmRate with PeriodIndex (#11870)",
+      "text": "Thanks a lot for the great catch and review, @atishay-kasliwal!\nI've updated both metrics to divide by index.freq.n to properly account for multiplied frequencies (like 2D and 3h). I also updated the unit tests in both test suites to cover D, 2D, 3h, and M.\nAll tests are passing locally. Please take a look!"
+    },
+    {
+      "author": "adrianriobo",
+      "repository": "redhat-developer/mapt",
+      "url": "https://github.com/redhat-developer/mapt/pull/962#pullrequestreview-5971951038",
+      "type": "review",
+      "date": "2026-11-19T08:54:17Z",
+      "thread": "feat(azure): allow Lsv3, Lasv3 and M sizes for nested virt",
+      "text": "LGTM"
+    },
+    {
+      "author": "bashtage",
+      "repository": "statsmodels/statsmodels",
+      "url": "https://github.com/statsmodels/statsmodels/pull/10795#issuecomment-7003142038",
+      "type": "comment",
+      "date": "2026-11-19T07:52:14Z",
+      "thread": "TST: Check array layouts at the Cython entry points",
+      "text": "Great. Thanks for following up on this."
+    },
+    {
+      "author": "Ankit-matrix",
+      "repository": "unit8co/darts",
+      "url": "https://github.com/unit8co/darts/pull/3375#issuecomment-6997346045",
+      "type": "comment",
+      "date": "2026-11-19T01:58:51Z",
+      "thread": "Fix RINorm affine denormalization not inverting the normalization",
+      "text": "Pushed the fix: _clipped_affine_weight now uses a straight-through estimator, so the forward value is the clipped weight but the gradient passes through the raw weight. Added test_rin_affine_weight_gradient_flows_through_clip, which sets the weight to 5e-11 and asserts a non-zero gradient (it fails with the old clamp-only version, passes now). Thanks @atishay-kasliwal for catching this. @dennisbader this should be ready for another look."
+    },
+    {
+      "author": "adrianriobo",
+      "repository": "redhat-developer/mapt",
+      "url": "https://github.com/redhat-developer/mapt/pull/966#issuecomment-6990523178",
+      "type": "comment",
+      "date": "2026-11-18T20:22:01Z",
+      "thread": "feat(gitlab): pass an egress proxy to the runner's jobs",
+      "text": "Review\nThanks for the patch. The design is sound and the code is clean. I request changes for two functional gaps and one validation hole. They matter on a host that really needs a proxy.\nI checked out the branch and ran go test ./pkg/integrations/gitlab/. All 58 tests pass. The golden file is unchanged, as the description says.\nThe proxy does not reach the two steps that run before the job\nsnippet-linux.sh:5, snippet-darwin.sh:3, snippet-linux.sh:346\nThe env only reaches the job container. Two earlier steps still need egress:\ncurl -L -o /tmp/gitlab-runner \"{{ .CliURL }}\" downloads the runner binary from S3. Behind a strict proxy this line fails, so registration never runs.\nThe runner pulls --docker-image \"fedora:latest\" through --docker-host \"unix:///run/podman/podman.sock\". Podman runs as a separate service, so it does not see the [[runners]] environment. The first job fails at image pull.\nThe docs admit this. But then acceptance criterion \"a job container sees them\" cannot be reached on a host that needs the proxy. Suggested fix, small:\nAdd curl --proxy \"$PROXY\" (or export http_proxy early in the script) for the binary download.\nAdd a systemd drop-in with Environment= for gitlab-runner.service.\nAdd [engine] env = [\"HTTP_PROXY=...\", \"NO_PROXY=...\"] to containers.conf, or set the env on the podman service.\nIf you plan this as a follow-up, link the issue from the note in docs/gitlab-runner.md.\nThe credential locations listed in the docs are incomplete\ndocs/gitlab-runner.md:66\nThe note names the instance user data and /etc/gitlab-runner/config.toml. The value also lands in:\nthe Pulumi state backend (--backed-url), because user data is a resource input;\n/var/lib/cloud/instance/user-data.txt;\nthe EC2 instance metadata service, which any local principal can read. With --glrunner-unsecure, job code runs as the host login user, so job code can read it.\nAdd these to the note. Recommend a proxy that allows by source address, or a credential limited to this use.\nValidation hole: a proxy URL with no host passes\npkg/integrations/gitlab/proxy.go:49\nurl.Parse(\" gives Host == \":3128\" and Hostname() == \"\". The check accepts it, and the runner gets HTTP_PROXY= I confirmed this with a test.\nMinor\nproxy.go:64 — a trailing-dot FQDN (example.com.) is a legal name and is rejected. So are host names with an underscore (_svc.internal). Both fail with a test. Loosen hostPattern or document the limit.\nproxy.go:39 — a password that contains # or ? gives the misleading error \"must be a URL such as The real cause is an unescaped character. Ask for percent-encoding in the message.\nproxy.go:66 — a list of only separators (\",\") yields NO_PROXY= with an empty value. Skip the variables, or return an error.\nproxy.go:27 — duplicate entries stay in the list. Remove duplicates for a stable config.toml.\nproxy.go:24 — a proxy URL with a path ( is accepted as-is. Most clients ignore the path. Consider u.String(), or reject it.\nparams.go:458 — logging.Fatalf aborts every command that shares the flags. The check 4 lines above uses logging.Error and returns nil. Pick one behaviour.\nparams.go:450 — the proxy flags do nothing when --glrunner-token is absent, and the user gets no message. Log a warning when a proxy flag is set without a token.\ndocs/gitlab-runner.md:64 — add a full mapt aws fedora create example with --glrunner-http-proxy and --glrunner-no-proxy. State that the flags need --glrunner-token.\nIn scope for the issue: item 1 of the proposal also asks for --glrunner-env KEY=VALUE. The Env field already supports it, so the extra flag is cheap and covers CA bundles (SSL_CERT_FILE, REQUESTS_CA_BUNDLE). Consider it now or as a follow-up.\nConfirmed correct\ngitlab-runner reads --env as Environment []string (long:\"env\", common.RunnerConfig). It uses go-flags, so a repeated flag appends and does not split on commas. A NO_PROXY list with commas survives.\nQuoting is correct for both shells. shellQuote ('\\'') and powershellQuote ('') keep ' and $ intact. The {{- range }} trimming renders the --executor line correctly when RunnerEnv is empty; the golden file proves it.\nThe register command in the tests runs through real bash with a stub runner. This checks the Linux, Power and macOS paths well.\nThe _docker_dns_args array is always defined before the register line, so the new flag order is safe.\nEnv as a plain []string on GitLabRunnerArgs keeps the platform-specific quoting in one place (quotedEnv).\nTests to add\nProxyEnv(\" \"\") must return an error (finding 3).\nA NO_PROXY case with a trailing-dot name, to fix or document finding 4.\nOptional: one test for params.GitLabRunnerArgs that sets viper values and checks Env. Today nothing covers the flag-to-viper path.\nA real-host check of the four acceptance criteria from #953 is still worth one manual run, as the description notes."
+    },
+    {
+      "author": "AlfredClemedtson",
+      "repository": "neo4j/graph-data-science",
+      "url": "https://github.com/neo4j/graph-data-science/pull/379#issuecomment-6981202574",
+      "type": "comment",
+      "date": "2026-11-18T14:17:38Z",
+      "thread": "Add patience parameter to GraphSage training",
+      "text": "Thank you @atishay-kasliwal for the contribution! I have reviewed your code and I think this useful feature. It should be visible at the next release."
+    },
+    {
+      "author": "bashtage",
+      "repository": "statsmodels/statsmodels",
+      "url": "https://github.com/statsmodels/statsmodels/issues/10770#issuecomment-6974181751",
+      "type": "comment",
+      "date": "2026-11-18T09:15:00Z",
+      "thread": "BUG: `kdensityfft` fails on big-endian input arrays (`Big-endian buffer not supported on little-endian compiler`)",
+      "text": "@atishay-kasliwal Please do. Thanks. One PR would be good. It is likely there are no/few problems so hopefully will be mostly tests systematically exercising these."
+    },
+    {
+      "author": "stolo",
+      "repository": "dsx-ai-factory/nvke",
+      "url": "https://github.com/dsx-ai-factory/nvke/pull/2337#pullrequestreview-5950194508",
+      "type": "review",
+      "date": "2026-11-18T03:00:46Z",
+      "thread": "fix(efi): propagate required storage cleanup failures",
+      "text": "Looks good to me. I found nothing blocking, and I have two optional nits.\nVerified locally\nThe patch applies cleanly at the pinned upstream commit 288755ff, and the main call site lands on line 1109, matching the updated hunk header.\nmake -C os-image/efi test-patches passes, including the mkosi grub-pc-bin checks.\nMutation check: the new tests fail against the old unfixed cleanup code (FAIL: failed LVM deactivation was ignored) and pass with this patch.\nbash -n on both scripts and shellcheck -S error on the test script are clean.\nNot covered: real device cleanup or an actual EFI build. That still needs a Linux build host, as the description says.\nWhat I checked in the change\nEach required step (vgchange, both udevadm settle calls, wipefs) now runs as (set -o pipefail; cmd | tee) || return 1. The subshell keeps pipefail from leaking into the caller.\npartprobe stays best effort with || true.\nmain still does release_existing_disk_state || return 1 before the image write.\nBefore the fix, a failing tee already returned nonzero through || return 1, so pipefail adds no new failure mode when the log file is unwritable.\nNits (optional)\nThe udevadm mock tells the first settle from the last by counting lines with grep -c on the calls file. It works, but if a step is added or reordered the mock would return the wrong status without any error. A short comment noting the dependence on call order would be enough.\nThe opening echo \"Releasing existing storage state...\" | tee has no pipefail. I think that's correct since it's only a log line, but a one-line comment would stop someone \"fixing\" it later.\nCI is still waiting on /ok to test from a maintainer."
+    },
+    {
+      "author": "TerryHowe",
+      "repository": "dsx-ai-factory/nvke",
+      "url": "https://github.com/dsx-ai-factory/nvke/pull/2337#pullrequestreview-5948398630",
+      "type": "review",
+      "date": "2026-11-17T23:30:02Z",
+      "thread": "fix(efi): propagate required storage cleanup failures",
+      "text": "/lgtm"
+    },
+    {
+      "author": "CLAassistant",
+      "repository": "Nixtla/neuralforecast",
+      "url": "https://github.com/Nixtla/neuralforecast/pull/1773#issuecomment-6961982622",
+      "type": "comment",
+      "date": "2026-11-17T21:49:35Z",
+      "thread": "fix(common): make check_loss_functions fail when a model/loss run fails",
+      "text": "[]( Thank you for your submission! We really appreciate it. Like many open source projects, we ask that you sign our Contributor License Agreement before we can accept your contribution.You have signed the CLA already but the status is still pending? Let us recheck it."
+    },
+    {
+      "author": "AndrewPrakash1",
+      "repository": "sktime/sktime",
+      "url": "https://github.com/sktime/sktime/pull/11818#issuecomment-6938499098",
+      "type": "comment",
+      "date": "2026-11-17T04:37:33Z",
+      "thread": "[BUG] DateTimeFeatures millisecond_of_second uses microseconds * 1000 instead of milliseconds",
+      "text": "Thanks @atishay-kasliwal for testing this. Added the 0, 1, 999, 1000, 123456 and 999999 µs cases to the regression test in 490ecd8 (expected 0, 0, 0, 1, 123, 999 ms). test_date.py passes (16 tests) and pre-commit is clean."
+    },
+    {
+      "author": "thegrims",
+      "repository": "ustaxes/UsTaxes",
+      "url": "https://github.com/ustaxes/UsTaxes/pull/2650#issuecomment-6936779730",
+      "type": "comment",
+      "date": "2026-11-17T03:04:59Z",
+      "thread": "Use type-only imports for tooling compatibility",
+      "text": "LGTM"
+    },
+    {
+      "author": "thegrims",
+      "repository": "ustaxes/UsTaxes",
+      "url": "https://github.com/ustaxes/UsTaxes/pull/2650#issuecomment-6928571899",
+      "type": "comment",
+      "date": "2026-11-16T20:36:17Z",
+      "thread": "Use type-only imports for tooling compatibility",
+      "text": "Thanks, this looks good. Typecheck passes and the new tooling tests pass locally, so the import migration looks safe. A few minor notes on the tooling, none of them blocking:\nscripts/integrateInstructions.ts (updateImport): other import paths now cause duplicate imports. Only 'ustaxes/core/pdfFiller' is recognized. A form that imports pdfFiller by any other path (for example '../../pdfFiller', which formgen.ts generates) now gets a second set of pdfFiller imports added at the top, which fails with a duplicate-identifier error. All current form files use the alias, so this is an edge case. It might be worth matching any path ending in pdfFiller, or leaving files with no alias import unchanged.\nSame function: stray blank lines. When there are several pdfFiller imports, the extra ones are removed from getStart() to end, so their trailing newline (and any comment above them) stays behind. Removing up to and including the next newline would avoid this.\nSame function: typeNames copies pdfFiller's type exports by hand. If a type is added to src/core/pdfFiller/index.ts later and imported without type, the script puts it in the value import and the new consistent-type-imports rule fails. Even a comment pointing at that file would help.\n.eslintignore / .eslintrc.js: leftover config entry. .eslintrc.js is now ignored, but parserOptions.project still lists './.eslintrc.js'. Removing that entry, instead of ignoring the file, might be cleaner.\nsrc/tests/scripts/typeImports.test.ts: depends on a 2025 PDF. The formgen test reads public/forms/Y2025/irs/f1040.pdf, so it will break when that file moves in a later tax-year update. A small fixture PDF, or calling the generator directly, would decouple it."
+    },
+    {
+      "author": "danbudris",
+      "repository": "dsx-ai-factory/nvke",
+      "url": "https://github.com/dsx-ai-factory/nvke/pull/2288#issuecomment-6921858693",
+      "type": "comment",
+      "date": "2026-11-16T16:09:45Z",
+      "thread": "fix(controller): skip the node write when its conditions do not change",
+      "text": "Thanks @atishay-kasliwal, this looks right. Could you add Closes #2263 to the PR description so the issue closes when this merges?"
+    },
+    {
+      "author": "ariel-anieli",
+      "repository": "ansible/ansible-lint",
+      "url": "https://github.com/ansible/ansible-lint/issues/4857#issuecomment-6920514313",
+      "type": "comment",
+      "date": "2026-11-16T15:18:03Z",
+      "thread": "New INJECT_FACTS_AS_VARS deprecation in 2.20 is not reported by linter",
+      "text": "Thanks for having taken on the issue, @atishay-kasliwal; you did well. I am just seeing your post, I was on PTO."
+    },
+    {
+      "author": "shaked-bouktus",
+      "repository": "dsx-ai-factory/workload-map",
+      "url": "https://github.com/dsx-ai-factory/workload-map/pull/674#issuecomment-6894366745",
+      "type": "comment",
+      "date": "2026-11-15T12:32:38Z",
+      "thread": "feat(cli): complete the kli definitions filter flags",
+      "text": "@atishay-kasliwal Thank you for your contribution !"
+    },
+    {
+      "author": "anefzaoui",
+      "repository": "anefzaoui/misterdownloadmanager",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager/issues/939#issuecomment-6875326372",
+      "type": "comment",
+      "date": "2026-11-14T09:37:53Z",
+      "thread": "Computer Sleeps When Downloading",
+      "text": "thanks for the report, and thanks @atishay-kasliwal for tracking it down!\nthat's exactly it: MDM only kept the computer awake while a Scheduler queue with \"Wake the computer\" was running, so a download started any other way didn't hold anything and the system's idle sleep won. the fix is in #1039 (in review): any running download keeps the computer awake (a power request on Windows, logind's sleep inhibitor on Linux, caffeinate -i on macOS) and lets go once the last one stops, so your own sleep settings apply again. the screen still dims and locks as usual, only the sleep waits.\ni went with always on, no setting, the way browsers do it for their downloads. if anyone wants a switch to turn it off, say so and i'll add one. it'll be in the next version once it's merged."
+    },
+    {
+      "author": "jamesconwaydev",
+      "repository": "cockpit-project/cockpit",
+      "url": "https://github.com/cockpit-project/cockpit/pull/23896#issuecomment-6859843651",
+      "type": "comment",
+      "date": "2026-11-13T17:14:31Z",
+      "thread": "systemd: Stop journal queries when leaving the logs list",
+      "text": "Thanks, this reads well now. updateQuery is bound once in the constructor, so removeEventListener gets the same function componentDidMount added, and stop() covers both procs and followingProcs, so nothing from the old list survives the unmount. The round trip in testEntryRoundTrip is exactly the path from #23871, and counting journalctl against the one follow process is a check that would have failed before this. And you're right about the respawn: the new list's own componentDidMount query was always going to run. LGTM."
+    },
+    {
+      "author": "vigith",
+      "repository": "numaproj/numaflow",
+      "url": "https://github.com/numaproj/numaflow/pull/3756#issuecomment-6859655671",
+      "type": "comment",
+      "date": "2026-11-13T17:06:15Z",
+      "thread": "feat: log payload size when ISB message exceeds max payload",
+      "text": "changes LGTM, just share the resukts"
+    },
+    {
+      "author": "jmazzitelli",
+      "repository": "kiali/kiali",
+      "url": "https://github.com/kiali/kiali/pull/10523#issuecomment-6858368079",
+      "type": "comment",
+      "date": "2026-11-13T16:09:38Z",
+      "thread": "Confirm revoked access before tearing down a cluster cache",
+      "text": "Thanks Jay — these are all real, and the reproductions were worth running. I went through each one against the merged HEAD; my read is that none is a regression against master, and I'd like to land #10523 as-is and track all five as follow-ups in #10544 (commented there). Reasoning per item:\nDetail reads (P1): The behavior is confirmed, but I'd push back on the severity. Detail reads are still gated by the user's RBAC (GetClusterNamespace), so this isn't exposure of data the requesting user can't see — it's stale (frozen-cache) data served to users who still hold their own access to that namespace, on direct-URL detail pages, in the partial-revocation state only. Full revocation is unaffected (cluster degrades, detail reads fail like everything else). Master is strictly worse here — it serves stale data on every path.\nSweep at scale (P2): Agreed, and your numbers match the code (2 SSARs/ns, concurrency 8, 5s bound, errgroup cancels the whole sweep on first error). Worth noting the failure mode is conservative: \"unknown\" keeps the cache and retries, which is pre-PR behavior — no false degradations, no wrong data. It's a scale ceiling on detection, not a correctness bug.\nMark loss on recovery (P2): Confirmed by code walk — the probe deletes the cluster's namespace marks before the second-pass recheck, so an \"unknown\" recheck preserves nothing. Mitigation: the frozen informer keeps producing Forbidden watch errors, so the marks are re-established through the normal detection path within the debounce window. Transient stale-data window in a compound scenario.\nGeneration race (P2): Also real (membership comparison can't distinguish a re-denial mid-probe), but it needs access flapping revoked→restored→revoked inside a multi-second probe window, and it self-heals the same way as 3.\nOverride-aware discovery (P2): This is the one I'd call most worth fixing soonest, since #10523 introduces the override-aware cache/check scoping. But AccessibleNamespacesForCluster is new config surface in this PR — no existing installation can be configured into the broken combination, and the failure is loud (empty namespace list), not silent.\nI don't think any of these should hold the merge — every scenario is equal-or-better than master, and the hardening work (3, 4) is natural follow-up territory."
+    },
+    {
+      "author": "th0ger",
+      "repository": "numaproj/numaflow",
+      "url": "https://github.com/numaproj/numaflow/pull/3761#issuecomment-6856630676",
+      "type": "comment",
+      "date": "2026-11-13T14:57:43Z",
+      "thread": "feat: expose per-edge watermark as a pipeline daemon metric",
+      "text": "Great work! @atishay-kasliwal"
+    },
+    {
+      "author": "jmazzitelli",
+      "repository": "kiali/kiali",
+      "url": "https://github.com/kiali/kiali/pull/10523#issuecomment-6855705562",
+      "type": "comment",
+      "date": "2026-11-13T14:23:25Z",
+      "thread": "Confirm revoked access before tearing down a cluster cache",
+      "text": "Thanks @atishay-kasliwal - at this point I ask some kiali maintainers to see if they want to review this. I, myself, am ready to merge as my reviews are done. I will approve the PR."
+    },
+    {
+      "author": "adrianriobo",
+      "repository": "redhat-developer/mapt",
+      "url": "https://github.com/redhat-developer/mapt/pull/967#pullrequestreview-5888723885",
+      "type": "review",
+      "date": "2026-11-13T09:22:13Z",
+      "thread": "fix(runners): use the target's platform for the runner setup",
+      "text": "LGTM"
+    },
+    {
+      "author": "Sripadvallabh",
+      "repository": "CiscoTestAutomation/genieparser",
+      "url": "https://github.com/CiscoTestAutomation/genieparser/pull/1009#pullrequestreview-5885449853",
+      "type": "review",
+      "date": "2026-11-13T03:10:56Z",
+      "thread": "[IOS-XR] Accept hyphens and dots in next-hop VRF names in show route",
+      "text": "Reviewed the regex scope, schema compatibility, changelog, and IPv4/IPv6 coverage. The change accepts dotted and hyphenated next-hop VRF names without broadening past the closing parenthesis or whitespace."
+    },
+    {
+      "author": "danbudris",
+      "repository": "dsx-ai-factory/nvke",
+      "url": "https://github.com/dsx-ai-factory/nvke/pull/2288#issuecomment-6835109685",
+      "type": "comment",
+      "date": "2026-11-12T20:29:03Z",
+      "thread": "fix(controller): skip the node write when its conditions do not change",
+      "text": "Thanks. The govulncheck failures come from the base commit, not this change: they're Go toolchain advisories that #2284 fixed by moving to Go 1.27.4. Could you rebase onto main and push? We'll re-run CI on the new head."
+    },
+    {
+      "author": "njhensley",
+      "repository": "dsx-ai-factory/nvkr",
+      "url": "https://github.com/dsx-ai-factory/nvkr/pull/481#pullrequestreview-5880901891",
+      "type": "review",
+      "date": "2026-11-12T19:39:40Z",
+      "thread": "feat(release): compare two release inventories with release diff",
+      "text": "Review — PR #481 feat(release): compare two release inventories with release diff\nMethod: balanced; 3 persona passes (lifecycle invariants, comparison semantics/contract/docs, test coverage), adjudicated by a fresh senior agent. Persona passes ran at 820ab66f; findings were re-anchored and the deltas 92fc448e and d8c83f42 (TUI value display only) folded in against head d8c83f42.\nTier legend: 🔴 Blocker · 🟠 Major · 🟡 Minor · 🔵 Nitpick · ✅ Confirmed non-issue\nOverall assessment — Approve with comments\nrelease diff admits both pinned references, then inspects both metadata closures under one deadline and compares their projected outputs by exact name. Every invariant the PR describes holds in the source: both sides are admitted before any I/O, each closure is checked before comparing, one WithTimeout bounds both inspections, layout sides drop registry options, and no payload layer is fetched. Ordering is deterministic and referenceOnly is computed correctly. Nothing blocks a merge. The three Minor findings are coverage and evidence gaps. The shared deadline across both sides is untested, and a mutation that removes it passes the suite. No test covers a field present on only one side. The ADR-17 reconciliation records no scope or evidence for the new command.\nInline comments\n🟡 Minor — tests-1: No test shows the shared deadline or a cancellation reaching the after-side inspection\npkg/nvkr/lifecycle/release_compare_test.go:135\nCompareReleases wraps both InspectRelease calls in one WithTimeout (release_compare.go:52), and --timeout says it bounds both inspections together. Issue #387 also requires the deadline and cancellation to reach both inspectors. Neither timeout test gets that far. The canceled-context case is rejected at admission, and the 1ns case expires before the first inspection. In a copy, I replaced the shared WithTimeout with WithCancel and gave the after side context.Background(). go test ./pkg/nvkr/lifecycle/ ./pkg/nvkr/releaseview/ -run Compare still passed.\nConsequence: a refactor could let the total wait reach twice --timeout, or leave the after side uncancellable, and the suite would still pass.\nFix: add a registry case that serves the before side normally and blocks the after side's manifest GET until its request context ends. Assert CodeTimeout, an empty Comparison, and that the after-side request was canceled.\n🟡 Minor — tests-3: No case covers a field present on only one side\npkg/nvkr/releaseview/compare_test.go:36\nOutput has eight omitempty fields (reference, os, arch, chartVersion, helm, components, disk, imageIndex). A field that appears only on the after side is reported only by the second loop in changedFields (compare.go:149-153). Every table case changes a value present on both sides. Deleting that loop passes the Compare tests, and no test covers the (absent) rendering in FieldChanges.\nConsequence: if that loop regresses, an output that gains metadata (for example a disk descriptor or components) reports as unchanged and --exit-code returns 0 for different inventories.\nFix: add two table cases, one setting a previously empty omitempty field and one clearing it. Assert the changed field name and the (absent) text rendering.\n🟡 Minor — semantics-3: ADR-17 reconciliation records only the new leaf count\ndocs/adr/reconciliation/adr-17-cli-presentation-and-inspection.md:3\nThe counts are correct: 33 leaves and 29 browsers, and TestPublicCommandPresentationCoverage passes. The release browser has its own scope and evidence paragraph here, ending \"These are contract fixtures…\". release diff has none, so the reconciliation does not say what the command implements or what its tests cover.\nConsequence: this reconciliation is the document that owns implementation status. It cannot show what release diff claims or how it was tested: by local-layout and loopback-registry fixtures, not by external acceptance.\nFix: add a short paragraph covering the artifact-inventory scope, exact-name matching, referenceOnly, notCompared, the exit-code rule, the covering tests, and the contract-fixture limit.\n🔵 Nitpick — semantics-1: --exit-code returns 3 for a reference-only change; the docs never say so\ndocs/release-navigation.md:320\nEqual() counts referenceOnly changes as differences, which matches its doc comment. Two mirrors of the same bytes therefore exit 3. Say so in the paragraph and in the --exit-code usage, because a CI gate reading \"inventories differ\" would otherwise not expect it.\n🔵 Nitpick — semantics-5: Doc says registry and workspace flags only apply to a registry side; with two layouts they are rejected\ndocs/release-navigation.md:323\nWith both layouts, --workspace, --anonymous and --plain-http return CodeUsage (release_inspection.go:114). That is tested and stated in the Go doc, but not in the user docs. Suggested wording: \"With one layout side they apply only to the registry side; with two layouts they are rejected.\"\n🔵 Nitpick — semantics-2: Declared qualification and release metadata are dropped without appearing in notCompared\npkg/nvkr/releaseview/compare.go:76\nDescribe projects declaredQualification and the Definition, Environment and Plan digests, but Compare ignores them. Two releases that differ only in those fields compare as equal. The issue scopes this to artifact inventory, so this is not a defect. Listing them, for example declared-qualification and release-metadata, would make the stated scope complete.\n🔵 Nitpick — semantics-4: \"release inventories differ\" reads as the glossary term Inventory\ncmd/nvkr/release_diff.go:65\nCONTEXT.md defines Inventory as the qualified-lane record and lists \"List of successful outputs\" under Avoid. Most surfaces in this PR say \"artifact inventories\"; this error message drops the qualifier. Change it to \"release artifact inventories differ\".\n🔵 Nitpick — tests-2: Mixed local/registry coverage runs in one direction only\npkg/nvkr/lifecycle/release_compare_test.go:183\nOnly a local before side with a registry after side is tested. A registry before side with a local after side plus Inspection.Registry set would pin the after-side scrub, since clearing options only on the before side currently passes. Make the case table-driven over both directions.\n🔵 Nitpick — tests-4: The rejecting transport forbids payload layers only\npkg/nvkr/lifecycle/release_compare_test.go:150\nThe test meets the issue's criterion. The doc comment says more: it \"never retrieves … signatures or policy\". The fixture pushes no signatures or referrers, so such a lookup would go unnoticed. Counting /referrers/ and .sig/.att requests would make the test cover the comment's claim. The browse tests have the same gap.\n🔵 Nitpick — invariants-1: Cache-root and cache-capability checks run after joint admission\npkg/nvkr/lifecycle/release_compare.go:40\nThe admission loop runs only admitReleaseInspection. metadataCacheRoot (CodeUsage when no user cache dir exists) and metadataCacheSupport (CodeEngineCapability off Linux/macOS) run inside each InspectRelease. So with --before-layout and a registry after side, the before layout is read in full before the after side fails. It writes nothing and returns the right code. To fix, resolve the registry sides' cache root and support in the admission loop, or narrow the doc comment to \"admits both references and options\".\n✅ Confirmed non-issues\nShared deadline, at the source level: one WithTimeout at release_compare.go:52 is the parent of each side's own WithTimeout, so neither side can extend it. Cancellation maps to CodeTimeout.\nreferenceOnly accuracy: reference is the only repository-derived projected field. Helm defaultDigest is the chart blob digest, and disk and image-index children carry no repository data, so a mirrored chart or index is still reference-only.\ninspectionDetails taken from the before side only: describe() fills it with constants, so both sides are identical regardless of source.\nThe trailing ctx.Err() check (release_compare.go:66) fails closed by design. At most it returns a correctly coded timeout at the deadline edge.\nrelease_authenticity_registry_test.go: the index fixture body was moved into indexPublicationLayout(t, arches...) so the comparison test can build one- and two-architecture indexes. The existing caller passes (\"amd64\",\"arm64\") in the same order, so the fixture is behavior-identical.\nLeaf count: the change from 32 to 33 public leaves and from 28 to 29 browsers matches the code. The ADR-17 command list, the docs/README.md map entry and the operator skill link #compare-two-releases are consistent.\nInventory-diff framing: the help text, text header, TUI note, JSON scope/notCompared, and docs all say metadata only and name what is not compared.\nThe author's mutation checks are real. Dropping referenceOnly, dropping added outputs, reporting every change as unchanged, and admitting only the before side each fail the tests.\nCoverage and limitations\nAll 14 changed paths were inspected at source. I ran go build ./..., go vet and gofmt on the touched packages. go test ./pkg/nvkr/releaseview/ ./pkg/nvkr/lifecycle/ -run Compare passed at 820ab66f and 92fc448e. go test ./cmd/nvkr -run 'ReleaseDiff|PublicCommandPresentationCoverage' passed at 820ab66f and 92fc448e. At d8c83f42, it also passed with ReleaseComparison added to the filter. The lifecycle and releaseview packages are byte-identical between 92fc448e and d8c83f42. Mutation runs used scratch copies. I did not run the full cmd/nvkr package, extended or race tests, Linux-only paths, or a real registry. Hosted CI has not run on this fork PR.\nSummary\nRecommendation: approve once the three Minor items are addressed or explicitly deferred. The nitpicks are optional."
+    },
+    {
+      "author": "depohmel",
+      "repository": "dsx-ai-factory/nvkr",
+      "url": "https://github.com/dsx-ai-factory/nvkr/pull/481#pullrequestreview-5880814791",
+      "type": "review",
+      "date": "2026-11-12T19:33:00Z",
+      "thread": "feat(release): compare two release inventories with release diff",
+      "text": "Approved d8c83f4245fa74d8e476d8d8a814ec9dd58438dd. No blocking findings. Remaining nonblocking advice:"
+    },
+    {
+      "author": "depohmel",
+      "repository": "dsx-ai-factory/nvkr",
+      "url": "https://github.com/dsx-ai-factory/nvkr/pull/482#pullrequestreview-5880754083",
+      "type": "review",
+      "date": "2026-11-12T19:28:38Z",
+      "thread": "docs(adr-26): gate the combined-Definition cutover on output equivalence",
+      "text": "Approved a02847b5b9b4ab8686a57793772d114c9182630c. No blocking findings."
+    },
+    {
+      "author": "jakedipity",
+      "repository": "mezmo/aura",
+      "url": "https://github.com/mezmo/aura/pull/904#pullrequestreview-5877453439",
+      "type": "review",
+      "date": "2026-11-12T15:45:54Z",
+      "thread": "fix(orchestration): write result artifacts without the persistence lock",
+      "text": "LGTM"
+    },
+    {
+      "author": "shaked-bouktus",
+      "repository": "dsx-ai-factory/workload-map",
+      "url": "https://github.com/dsx-ai-factory/workload-map/pull/668#issuecomment-6824742977",
+      "type": "comment",
+      "date": "2026-11-12T13:20:08Z",
+      "thread": "feat(cli): add --sort-by to kli get",
+      "text": "@atishay-kasliwal Thank you for your contribution!\nWe merged another PR that conflicts with yours. Can you please resolve the conflicts?\nAlso, your commits appear as “Unverified” on GitHub because they are not cryptographically signed. Please set up GPG or SSH signing and enable it with git config commit.gpgsign true. Then re-sign your commits with git rebase --exec 'git commit --amend --no-edit -S' main and force-push your branch.\nSee [GitHub’s commit signature verification guide]("
+    },
+    {
+      "author": "jmazzitelli",
+      "repository": "kiali/kiali",
+      "url": "https://github.com/kiali/kiali/pull/10523#issuecomment-6819767319",
+      "type": "comment",
+      "date": "2026-11-12T09:23:09Z",
+      "thread": "Confirm revoked access before tearing down a cluster cache",
+      "text": "Good catch — that wasn't an intended trade-off, it fell out of using one check for both conditions. SkipUnavailableCluster now only skips the degraded case (a registered cluster whose access was revoked and will recover); ErrClusterNotCached propagates as an error, matching the distinction the mesh resolution already makes between a degraded cluster and a configuration error that won't resolve itself. So the istio config and TLS endpoints go back to erroring on an unknown clusterName, and workloads/apps/services now error there too — they previously returned a silent empty 200 through the namespace-resolution path, so this actually makes all the per-cluster endpoints follow one rule: unknown cluster errors, degraded remote returns its empty result, home is never skipped. Covered in TestSkipUnavailableCluster. (Note: this is a change to protect direct API-calls - something most users never do - and probably shouldn't do. The Kiali UI isn't broken because it never gives a cluster name that the server doesn't give it, so there is nothing to see in the Kiali UI itself to test this upcoming fix. This is just a hardening of the server API itself).\nI also noticed the CI failure - its a stupid linter error in test code - an unread assignment in TestAccessibleNamespacesForCluster. I'll fix that, too.\nBoth fixes coming in the next PR to this PR - stay tuned for that."
+    },
+    {
+      "author": "EthanHenrickson",
+      "repository": "EthanHenrickson/math-mcp",
+      "url": "https://github.com/EthanHenrickson/math-mcp/pull/9#pullrequestreview-5862806139",
+      "type": "review",
+      "date": "2026-11-11T17:29:04Z",
+      "thread": "Fix median sorting as strings and report division by zero as an error",
+      "text": "Good catch on that median bug! Thanks for the contribution!"
+    },
+    {
+      "author": "jshaughn",
+      "repository": "kiali/kiali",
+      "url": "https://github.com/kiali/kiali/issues/6113#issuecomment-6801937711",
+      "type": "comment",
+      "date": "2026-11-11T16:55:59Z",
+      "thread": "server.port also sets the pod listening port",
+      "text": "@atishay-kasliwal, for these older issues, first we should make sure the change is still needed/wanted/useful. So, first, please evaluate whether this request is useful (do you want it for your own use?) by presenting pros/cons, level of difficulty, etc. @jmazzitelli may also want to revisit with an opinion.\nAs an aside, Kiali maintainer time is limited. We appreciate your enthusiasm for taking on issues, but let's just focus on one at a time. Let's finish the current issue you are working on, then work this to completion and then we can look at the next one."
+    },
+    {
+      "author": "vancura",
+      "repository": "podman-desktop/podman-desktop",
+      "url": "https://github.com/podman-desktop/podman-desktop/pull/20128#pullrequestreview-5858426633",
+      "type": "review",
+      "date": "2026-11-11T12:05:20Z",
+      "thread": "feat(welcome): balance the extension grid and make the cards more compact",
+      "text": "Thanks, this looks right now. Half-width for two and four cards is the layout I wanted, and keeping the padding change (#19290) in this PR is fine with me, since both are about the same cards.\nThank you!"
+    },
+    {
+      "author": "vancura",
+      "repository": "podman-desktop/podman-desktop",
+      "url": "https://github.com/podman-desktop/podman-desktop/pull/20128#issuecomment-6791982543",
+      "type": "comment",
+      "date": "2026-11-11T09:18:00Z",
+      "thread": "feat(welcome): balance the extension grid and make the cards more compact",
+      "text": "Thanks! I'll recheck ASAP. Sorry about double-commenting. Yay for GitHub responsiveness!"
+    },
+    {
+      "author": "njhensley",
+      "repository": "dsx-ai-factory/nvkr",
+      "url": "https://github.com/dsx-ai-factory/nvkr/pull/470#pullrequestreview-5852778453",
+      "type": "review",
+      "date": "2026-11-11T02:12:34Z",
+      "thread": "feat(definition): add definition init for starter executable Definitions",
+      "text": "Re-review — PR #470 feat(definition): add definition init for starter executable Definitions\nMethod: quick re-review of the delta f03113b1..ffb73779 (1 commit, 10 files, +137/-42) against the prior COMMENT review, with every claim checked at the new head.\nTier legend: 🔴 Blocker · 🟠 Major · 🟡 Minor · 🔵 Nitpick · ✅ Confirmed non-issue\nOverall assessment — Approve\nAll nine prior items are addressed. Init now admits exactly what buildgraph.Resolve admits. A missing flag fails with NVKR-E-USAGE and prints nothing, the effects of the absolute catalog path are documented, and the TUI branches are tested. I confirmed the item 1 claim that matters: run plan accepts an executable output holding the oci-image pause component (exit 0), so init and a run now share one rule. One part of the stated reason is wrong, though. No committed Definition puts an OCI image in an executable output; the OVN images go to oci and disk-image outputs. The new test repeats that reason and turns oci-image admission into a contract. That is one new Minor and does not block the merge.\nPrior feedback\nNew findings\n🟡 Minor — 10: The test's reason for admitting oci-image is wrong, and the test makes that admission a contract\npkg/nvkr/lifecycle/definition_init_test.go:154\nThe comment says \"the OVN graphs bundle an OCI image\" into an executable output. No committed Definition does that. I resolved every executable output in inputs/definitions, docs/examples and testdata through buildgraph.Resolve. Apart from host-package, the only component types are raw (clusterctl, helm, kind, kubectl, oras) and tarball (nico-sim-runtime-assets, nvke-installer-sources). The OVN ovn-kube-ubuntu image is used only in oci and disk-image outputs, for example inputs/definitions/diagnostics/ovn.yaml.\nParity with a run is still correct, because run plan accepts pause as an executable. But that acceptance is a gap a run already has, not a supported behavior. PackageBinaryBundle has no input-kind check in factory/package_graph.go. executeBinaryPackage (factory/package.go:87) gives mode 0644 only to tarball, release-companion and file inputs. Everything else, including an OCI image export, is installed as /usr/local/bin/ with mode 0755.\nThe {\"oci-image\", …, \"pause\"} row turns that gap into a tested promise. Fixing the run later would then look like a regression in init.\nFix: drop the oci-image row (or assert only raw and tarball), and correct the comment to say that init uses the same admission as a run. If you want, open a follow-up to have buildgraph.Resolve refuse oci-image (and any other non-file type) in executable outputs, so a run and init refuse it together.\n🔵 Nitpick — 11: The PR description still states the old rule\nThe body says \"each component must be a host-package producer\". The code no longer enforces that, and it would end up in the squash commit message. Please update it to match the new behavior.\n✅ Confirmed non-issues\nThe missing-flag change keeps the help text: dropping Required changes only the error path. The flags still say \"(required)\" in their usage text, and InitDefinition checks all four before reading the catalog.\nfile producers: ir.OutputFile exists, and executeBinaryPackage gives it mode 0644. The \"pinned tools use file\" part of the reply is accurate.\nSigning and DCO: ffb73779 is SSH-signed and GitHub reports verified: true. It carries a human Signed-off-by that matches the author and has no Co-Authored-By trailer.\nCoverage and limitations\nDelta read: all 10 changed files, plus factory/package.go, factory/package_graph.go and buildgraph/resolve.go for item 1.\nRun at head: go build ./cmd/nvkr, go vet on both packages, gofmt -l (clean) and git diff --check all pass. These targeted tests pass: go test ./pkg/nvkr/lifecycle -run 'InitDefinition|RenderDefinition' and go test ./cmd/nvkr -run 'DefinitionInit|PublicCommandPresentationCoverage'.\nReproduced with the CLI: clusterctl and pause init, validate and plan. Each missing flag and a stray argument give a coded error with empty stdout.\nNot run: run local packaging of an oci-image executable (finding 10 comes from reading the code), the full gate, hosted CI and an interactive TTY. The fork workflows are still waiting for maintainer approval (action_required), so the Merge Gate has not run."
+    },
+    {
+      "author": "njhensley",
+      "repository": "dsx-ai-factory/nvkr",
+      "url": "https://github.com/dsx-ai-factory/nvkr/pull/469#pullrequestreview-5852646099",
+      "type": "review",
+      "date": "2026-11-11T01:57:44Z",
+      "thread": "feat(release): filter release browse by kind and platform",
+      "text": "Review — PR #469 feat(release): filter release browse by kind and platform\nMethod: quick re-review of the delta c87dbd90..461542b7 (one commit, 4 files, +85/−3) and the author's reply. One reviewer, adjudicated against head 461542b7.\nBaseline: our Approve review at c87dbd90, which was dismissed when the new commit was pushed.\nTier legend: 🔴 Blocker · 🟠 Major · 🟡 Minor · 🔵 Nitpick · ✅ Confirmed non-issue\nOverall assessment — Approve\n461542b7 fixes M1. A filtered Mermaid diagram now names outputs N of M and each active selection (output, kind and platform) in its drawn root node. An unfiltered diagram is byte-for-byte the same as at c87dbd90. The new label goes through the existing allowlist escaper, so quotes, brackets and pipes in an output name cannot break the diagram. The commit also partly addresses N4. Deferring N1–N3 and N5 is reasonable, since all of them fail closed or only affect coverage.\nPrior-feedback status\nNew findings since last review\nNone.\n✅ Confirmed non-issues\nEscaping: the root label is built in full and then passed through the existing mermaid() allowlist escaper (render.go:344). The | separators and any \", [, ] or | in an output name become #NNN; entities, which is the same treatment the existing Release … \\| metadata inspection label already gets. Kind and platform values are validated against fixed sets before rendering.\nCount source: N is len(selected.Outputs) after filtering and M is TotalOutputs from the unfiltered description. These are the same numbers the text view prints as Outputs: N of M.\nDescription JSON: describe() gives the same outputSelection result as before, because the predicate is the same expression moved into a method.\nCoverage and limitations\nRead at 461542b7: the full delta, selectView, Options.filtered/matches, mermaid() and describe().\nExecuted with Go 1.27.4:\ngo build ./...: ok.\ngo vet ./pkg/nvkr/releaseview/: ok.\ngofmt -l on the package: clean.\ngit diff --check c87dbd90 461542b7: clean.\ngo test ./pkg/nvkr/releaseview/ -count=1: ok.\ngo test -run Release ./cmd/nvkr/ -count=1: ok (158 s).\nOne throwaway render probe, not committed: it byte-compared the unfiltered diagram at c87dbd90 and 461542b7, and rendered a hostile output name.\nNot run: make ci-check, golangci-lint, the full cmd/nvkr package, and Linux-only paths.\nCommit hygiene: 461542b7 is signed (GitHub verification valid). Its only trailer is the human DCO line Signed-off-by: Atishay Kasliwal, with no Co-Authored-By.\nCI: only CodeRabbit and DCO have reported, and both passed. The GitHub Actions workflows (Merge Gate, PR Title Lint, PR Labels, PR Label Guard, Fern preview) are action_required and wait for a maintainer to approve the fork run.\nSummary\nRecommendation: approve. M1 is fixed, tested and documented, and the delta introduces no new issues. Before merge, approve the fork workflow run so that Merge Gate actually runs."
+    },
+    {
+      "author": "danbudris",
+      "repository": "dsx-ai-factory/nvke",
+      "url": "https://github.com/dsx-ai-factory/nvke/pull/2246#issuecomment-6769183830",
+      "type": "comment",
+      "date": "2026-11-10T13:55:50Z",
+      "thread": "fix(qualify): drop a failure cause that a later value mismatch outdates",
+      "text": "Thanks for picking up #2058, and for reproducing the issue's exact sequence as a unit test. That's exactly what we needed. I'm kicking off CI now; the controller reviewers will take it from here."
+    },
+    {
+      "author": "adrianriobo",
+      "repository": "redhat-developer/mapt",
+      "url": "https://github.com/redhat-developer/mapt/pull/960#pullrequestreview-5840298168",
+      "type": "review",
+      "date": "2026-11-10T10:27:15Z",
+      "thread": "fix(context): check the results folder before creating anything",
+      "text": "LGTM"
+    },
+    {
+      "author": "adrianriobo",
+      "repository": "redhat-developer/mapt",
+      "url": "https://github.com/redhat-developer/mapt/pull/959#pullrequestreview-5840278280",
+      "type": "review",
+      "date": "2026-11-10T10:25:49Z",
+      "thread": "fix(serverless): pass the context to one-time delayed tasks",
+      "text": "LGTM"
+    },
+    {
+      "author": "adrianriobo",
+      "repository": "redhat-developer/mapt",
+      "url": "https://github.com/redhat-developer/mapt/pull/958#pullrequestreview-5840267630",
+      "type": "review",
+      "date": "2026-11-10T10:25:06Z",
+      "thread": "fix(ibmcloud): stop password aging locking users out of SSH",
+      "text": "LGTM"
+    },
+    {
+      "author": "vancura",
+      "repository": "podman-desktop/podman-desktop",
+      "url": "https://github.com/podman-desktop/podman-desktop/issues/18496#issuecomment-6764355333",
+      "type": "comment",
+      "date": "2026-11-10T09:56:14Z",
+      "thread": "Enforce `MessageBox` button-count limit at lint time instead of runtime",
+      "text": "@atishay-kasliwal: Awesome! Thank you!"
+    },
+    {
+      "author": "njhensley",
+      "repository": "dsx-ai-factory/nvkr",
+      "url": "https://github.com/dsx-ai-factory/nvkr/pull/460#pullrequestreview-5835696131",
+      "type": "review",
+      "date": "2026-11-10T02:00:50Z",
+      "thread": "feat(run): list recorded local Runs in one attempts root",
+      "text": "Review — PR #460 feat(run): list recorded local Runs in one attempts root\nMethod: quick; 1 persona pass (correctness/API/tests, with failure-path and read-only focus), adjudicated by a separate parent adversarial pass against head 36ab262. Reduced independence: one reviewer, no independent senior agent. Target about 10 minutes; met.\nTier legend: 🔴 Blocker · 🟠 Major · 🟡 Minor · 🔵 Nitpick · ✅ Confirmed non-issue\nOverall assessment — Approve with comments\nrun list meets #392's acceptance criteria. It lists one level of an attempts root in name order. A missing root, an unreadable or corrupt record, a symlinked or non-directory entry, a marker-only directory and an attempt mismatch each produce a coded NVKR-E-VERIFY-FAILED; none is skipped. The inventory is printed before the coded failure, and nothing is called interrupted. Plain and JSON output agree, and the root is not written to. Two small items remain: the --ui=tui projection has no test, and a permission-denied entry or record is described as a symlink problem.\nInline comments\n🟡 Minor — M1: The --ui=tui listing is never exercised by a test\ncmd/nvkr/run_list.go:86\nrunListDisplay builds the result-browser view: one item per Run with lane, outputs, record, failure code and cleanup, plus one item per diagnostic. The new tests cover only --json and plain text, and TestPublicCommandPresentationCoverage checks only that the flags exist. No test calls runListDisplay, and none sends run list through the --ui=tui admission cases that run inspect has in TestReadOnlyModesRejectBeforeInputOrOutput.\nConsequence: the TUI view can drift from plain and JSON without a failing test. For example, it could drop the failure code or a diagnostic. Keeping the three forms consistent was also raised on #453.\nFix: add a table test that builds runListDisplay from the complete, failed and diagnostic fixtures and checks one item per Run and per diagnostic, with the failure-code and cleanup fields. Also add {\"run\", \"list\", \"--attempts-root\", \"missing\", \"--ui=tui\"} and the --ui=tui --json case to the existing read-only rejection table.\n🔵 Nitpick — N1: A permission-denied record or entry is reported as a symlink problem\npkg/nvkr/lifecycle/run_list.go:34\ninspectRunDirectory maps every non-ENOENT open error on lifecycle.json to record-unsafe. listRunEntry maps every directory open error to entry-unsafe. With a chmod 000 record and a chmod 000 attempt directory, run list printed \"c3\": record-unsafe ... Run record or marker is not a regular file without symlinks and \"d4\": entry-unsafe ... entry could not be opened as a directory without symlinks. Neither entry is a symlink. A regular file passed as --attempts-root similarly fails with attempts root directories must exist without symlinks. All of these still fail closed with the right code; only the wording is wrong.\nConsequence: an operator with root-owned or unreadable attempts goes looking for a symlink that does not exist.\nFix: reword the two descriptions to cover both causes, for example \"Run record or marker could not be opened as a regular file without symlinks (permissions or file type)\". A separate problem for EACCES would also work, but it is not needed.\n✅ Confirmed non-issues\nMissing root and bad entries are not skipped. A missing root exits 22 with [NVKR-E-VERIFY-FAILED] attempts root is unavailable in both plain and --json, with no partial output. An empty directory, a stray file, an unreadable record and an unreadable directory each become a diagnostic, and the command then exits with NVKR-E-VERIFY-FAILED (probed against the built binary).\nOrdering and JSON are deterministic. Entries are sorted by Name() after the bounded ReadDir loop. JSON goes through canonical.Marshal, and runs and diagnostics are always non-nil arrays ({\"authority\":\"description-only\",\"diagnostics\":[],\"runs\":[],...} for an empty root).\nThe listing is read-only. find over the probed root was unchanged after every run. TestRunListCLIListsRecordedAttempts compares the attempts tree before and after.\nThe entry bound refuses the whole root. readRunEntries reads at most limit+1 entries and refuses the root before any record is opened.\nThe listed attempt name matches its directory. securepath.OpenChild names the descriptor with the child name, so filepath.Base(root.Name()) in inspectRunDirectory is the entry name. The mismatch check therefore compares the record with its own directory.\nOnly attempt directories are expected in the root. ExecuteLocal creates only / (pkg/nvkr/lifecycle/execute.go:153-158), so a real root does not contain sibling lock or staging files that would fail every listing. An attempt that is still running has no record yet, so the listing fails until it finishes. #392 asks for exactly that behavior.\nThe InspectRun refactor does not change its behavior. It now returns inspectRunDirectory's view and error, with the same messages, and the existing inspection tests pass.\nThe tests fail without the change. The new tests reference ListRuns, cmdRunList and runListCLI, so they do not compile on the base. The leaf-count assertion of 30 also fails without the command.\nCoverage and limitations\nSource-inspected: all 8 changed paths at 36ab262, securepath.OpenChild, and the attempts-root writer in pkg/nvkr/lifecycle/execute.go.\nExecuted on macOS at the PR head: go test ./pkg/nvkr/lifecycle/ -run 'RunList|ListRuns|InspectRun|RunInspection' and go test ./cmd/nvkr/ -run 'RunList|Presentation|Leaf|Command' (both ok), go vet on both packages (clean), and gofmt -l (clean). A built binary was probed against an empty root, a missing root, a mixed root, a root that is a file, permission-denied entries and --ui=tui without a TTY (rejected with NVKR-E-USAGE before any input or output).\nNot run: the full make check, Linux, race, and the hosted Go checks.\nHosted CI has not run at this head. Only DCO and CodeRabbit report, and copy-pr-bot is waiting for vetting.\nThe branch is one commit behind main (#452) and merges cleanly. #453 also changes the leaf count, so whichever PR merges second needs 31, as the description notes.\nSummary\nRecommendation: Approve with comments. Adding M1's test is worth doing before merge. N1 is optional. The hosted Go checks still need to run after vetting."
+    },
+    {
+      "author": "njhensley",
+      "repository": "dsx-ai-factory/nvkr",
+      "url": "https://github.com/dsx-ai-factory/nvkr/pull/453#pullrequestreview-5835695745",
+      "type": "review",
+      "date": "2026-11-10T02:00:48Z",
+      "thread": "feat(catalog): explain one component with catalog show",
+      "text": "Re-review — PR #453 feat(catalog): explain one component with catalog show\nMethod: quick re-review (good-first-issue), one reviewer, limited to the delta 98949674..fd894e3c (commit fix(catalog): show every pin in each catalog show view). This is reduced independence: one reviewer, not a panel.\nTier legend: 🔴 Blocker · 🟠 Major · 🟡 Minor · 🔵 Nitpick · ✅ Confirmed non-issue\nCodeRabbit's OCI-archive and release-executable comments are not repeated here.\nOverall assessment — Approve\nAll three findings from the previous review are fixed and tested. The delta adds no correctness problems. Two small nitpicks remain, and neither blocks merge.\nPrior feedback\nInline comments\n🔵 Nitpick — N1: a release executable's source tag and commit are not shown\npkg/nvkr/catalog/describe.go:155\nFor a releaseExecutable component, the loaded component has the source repo, tag and commit. For aicr in inputs/catalogs/tools/aicr-arm64, those are v1.1.2 and 2bf662b8…. The acquisition description shows the archive and executable pin, but none of those three fields. A pinned-tool component shows tool source and tool tag. The bytes are still fully pinned by the archive and executable digests, and the tag appears in the URL, so nothing is mis-described.\nFix (optional): show Repo, Tag and Commit on DescribedAcquisition when Executable is set.\n🔵 Nitpick — N2: label wording in the shared field list\npkg/nvkr/catalog/describe.go:266\nThe executable(prefix, …) helper produces acquired executable executable path and acquired executable executable digest. Capitalizing only the first letter also changes TUI labels: Tool URL becomes Tool url, and amd64 digest becomes Digest amd64.\nFix (optional): use a prefix such as acquired for the release-executable case, or label the fields path and digest inside the helper.\n✅ Confirmed non-issues\nThe pinned-tool JSON shape is unchanged. DescribedToolPin embeds DescribedExecutable without a JSON tag, so the eight keys are still flat.\ndigests is now omitempty. That only affects release executables, which have no authored digests. The command is new in this PR, so no consumer depends on the old shape.\nfield.Label[:1] cannot panic. Every label is a non-empty literal or literal prefix.\nLabels stay sanitized. Patch names now appear in labels: text passes them through terminalText, and the TUI passes them through safeText (internal/runpresenter/command.go:71).\n*component.ToolExecutable is dereferenced as before. Validate requires it in pinned-tool mode.\nCoverage and limitations\nSource-inspected: the full delta (4 files), plus the Patch, FlakePin and Prebuilt types, patch validation, the release-executable loader check and the TUI label path.\nExecuted on an isolated copy of fd894e3c:\ngo test ./pkg/nvkr/catalog ./cmd/nvkr -run 'Describe|CatalogShow|Presentation' -count=1: pass.\ngo vet on both packages, gofmt -l and git diff --check: clean.\ncatalog show on the aicr release executable (text and JSON) and on the postgresql-chart OCI chart.\nNot run: golangci-lint (the local binary was built with go1.26 and the repo targets go1.27.3), full make check, and the interactive TUI.\nCI at fd894e3c: CodeRabbit ✅ and DCO ✅. NVIDIA runner workflows have not run, because copy-pr-bot is waiting for vetting.\nSummary\nRecommendation: safe to merge once the vetted CI runs pass. N1 and N2 are optional polish."
+    },
+    {
+      "author": "anefzaoui",
+      "repository": "anefzaoui/misterdownloadmanager",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager/pull/489#issuecomment-6755808377",
+      "type": "comment",
+      "date": "2026-11-10T00:59:39Z",
+      "thread": "Bring Download File Info to the front on macOS (#484)",
+      "text": "thanks! checked it on Linux too (Ubuntu, X11), the window came forward 6 out of 6 times, and stayed behind on main. merging once the checks pass"
+    },
+    {
+      "author": "anefzaoui",
+      "repository": "anefzaoui/misterdownloadmanager",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager/pull/483#issuecomment-6755808008",
+      "type": "comment",
+      "date": "2026-11-10T00:59:38Z",
+      "thread": "Fix video button staying visible after mouse focus",
+      "text": "thanks! verified here on Windows, the whole videoFocus case passes in Chrome. headless Firefox refuses the fullscreen and the Tab focus on the test page, so i added a small commit that skips that case there (the normal view fade does pass in Firefox). merging once the checks pass"
+    },
+    {
+      "author": "anefzaoui",
+      "repository": "anefzaoui/misterdownloadmanager",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager/pull/477#issuecomment-6755807637",
+      "type": "comment",
+      "date": "2026-11-10T00:59:37Z",
+      "thread": "Use system-installed yt-dlp on Linux and macOS",
+      "text": "thanks for this, it's a good one! i added a few commits on top so it can go in. only absolute PATH folders count now, and someone with an old distro yt-dlp can still press \"Use MDM's own copy\" in Helpers to get ours (the background check still leaves the system copy alone). checked on an ubuntu VM with a fake yt-dlp on PATH. merging once the checks pass"
+    },
+    {
+      "author": "anefzaoui",
+      "repository": "anefzaoui/misterdownloadmanager",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager/issues/452#issuecomment-6753270008",
+      "type": "comment",
+      "date": "2026-11-09T22:33:27Z",
+      "thread": "support system builtin yt-dlp and ffmpeg",
+      "text": "thanks @atishay-kasliwal, #477 is in review for this. and @wyndon gallery-dl is a good one too, please open an issue for it so i don't lose it"
+    },
+    {
+      "author": "anefzaoui",
+      "repository": "anefzaoui/misterdownloadmanager",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager/issues/484#issuecomment-6753268469",
+      "type": "comment",
+      "date": "2026-11-09T22:33:22Z",
+      "thread": "macOS: download window opens behind the browser after clicking a download link",
+      "text": "thanks! i'll review #489 for this one"
+    },
+    {
+      "author": "Seagey",
+      "repository": "Seagey/couch-tv",
+      "url": "https://github.com/Seagey/couch-tv/pull/62#issuecomment-6747501284",
+      "type": "comment",
+      "date": "2026-11-09T17:59:19Z",
+      "thread": "Add Tile shadows to Home settings, Look (#58)",
+      "text": "Thank you for this, and for measuring before building. Your numbers are the clearest picture I have of where the time goes.\nOur work crossed: a Lighter home setting for #58 went onto main about an hour ago (Home settings, Look, Lighter home, or home.lighter). It already takes the soft shadow and its focus change off every tile, and it also drops every blur, stops the photo's drift and holds the focused tile still. A separate Tile shadows switch next to it would be a second setting doing part of the same job, so I am going to close this one rather than merge it.\nYour measurement did change something, though. You showed the shadows are most of the cost, so Lighter home now takes the shadow off the Night dock's app faces as well, not only the tiles (3369fb6, with your name on it).\nIf you have time to run your same 16 key press measurement against main with ?mock=1&lighter=1, I would love to see the numbers next to yours."
+    },
+    {
+      "author": "Seagey",
+      "repository": "Seagey/couch-tv",
+      "url": "https://github.com/Seagey/couch-tv/pull/60#issuecomment-6747295876",
+      "type": "comment",
+      "date": "2026-11-09T17:49:53Z",
+      "thread": "LG: the build fetches the TV's own icon for apps with no bundled logo",
+      "text": "Thank you, merged. The self-signed test server is a nice touch.\nOne small change after merging: the TV's app id becomes a file name, so fetch_tv_icons now skips an id with unusual characters (anything other than letters, digits, ., _ and -) and lists it at the end with the others it could not fetch.\nI don't have an LG here either, so I have asked ChrisFWCB on #56 to try it on his OLED77GX. It will be in the next release."
+    },
+    {
+      "author": "jakedipity",
+      "repository": "mezmo/aura",
+      "url": "https://github.com/mezmo/aura/pull/888#pullrequestreview-5829854678",
+      "type": "review",
+      "date": "2026-11-09T17:26:06Z",
+      "thread": "fix(orchestration): keep a long result without a memory_dir",
+      "text": "LGTM. I'm looking into why Jenkins is failing; it doesn't seem to be a test failure but something in test setup builder."
+    },
+    {
+      "author": "jakedipity",
+      "repository": "mezmo/aura",
+      "url": "https://github.com/mezmo/aura/pull/890#pullrequestreview-5829352791",
+      "type": "review",
+      "date": "2026-11-09T16:50:15Z",
+      "thread": "fix(events): read an unknown MCP transport as unknown",
+      "text": "Thanks for picking this up! LGTM"
+    },
+    {
+      "author": "vancura",
+      "repository": "podman-desktop/podman-desktop",
+      "url": "https://github.com/podman-desktop/podman-desktop/issues/19289#issuecomment-6740959953",
+      "type": "comment",
+      "date": "2026-11-09T13:14:35Z",
+      "thread": "Extension selection grid on the welcome/onboarding screen does not scale well",
+      "text": "Thanks, @atishay-kasliwal!"
+    },
+    {
+      "author": "jakedipity",
+      "repository": "mezmo/aura",
+      "url": "https://github.com/mezmo/aura/pull/868#pullrequestreview-5812998611",
+      "type": "review",
+      "date": "2026-11-07T14:53:14Z",
+      "thread": "fix(orchestration): keep an earlier attempt's output on a hard error",
+      "text": "LGTM"
+    },
+    {
+      "author": "jakedipity",
+      "repository": "mezmo/aura",
+      "url": "https://github.com/mezmo/aura/pull/871#pullrequestreview-5812848586",
+      "type": "review",
+      "date": "2026-11-07T14:35:57Z",
+      "thread": "fix(orchestration): stop on an exhausted provider quota",
+      "text": "LGTM"
+    },
+    {
+      "author": "jakedipity",
+      "repository": "mezmo/aura",
+      "url": "https://github.com/mezmo/aura/pull/888#pullrequestreview-5810981945",
+      "type": "review",
+      "date": "2026-11-07T08:11:49Z",
+      "thread": "fix(orchestration): keep a long result without a memory_dir",
+      "text": "Thanks for picking up #886!\nThis doesn't block the PR, but two comments in build_continuation_prompt still describe the old behaviour. Its doc says a completed result is inlined fully when no artifact was created \"(result ≤ threshold)\", and the branch comment says \"Result fits in context — inline it fully.\" Without a memory_dir, a result over the threshold now takes that branch whole, so both read wrong in the default configuration. Dropping the threshold and \"fits in context\" wording fixes both; maybe_create_artifact owns the condition, so there's no need to restate it there."
+    },
+    {
+      "author": "jakedipity",
+      "repository": "mezmo/aura",
+      "url": "https://github.com/mezmo/aura/pull/868#pullrequestreview-5807397681",
+      "type": "review",
+      "date": "2026-11-06T21:41:50Z",
+      "thread": "fix(orchestration): keep an earlier attempt's output on a hard error",
+      "text": "LGTM. Had a couple small things but not blockers"
+    },
+    {
+      "author": "THEpranavsomalraju",
+      "repository": "open-telemetry/opentelemetry-python-genai",
+      "url": "https://github.com/open-telemetry/opentelemetry-python-genai/issues/1042#issuecomment-6690967278",
+      "type": "comment",
+      "date": "2026-11-06T17:21:36Z",
+      "thread": "openai: chat.completions.stream() doesn't end the span when the stream is exited early",
+      "text": "yeah I'm still on this, I'll have a PR up shortly. the plan is to extend the finalize_on_close approach from #390 to chat.completions.stream() for both sync and async\n@atishay-kasliwal @simin-yuan thanks for checking in. once it's up I'd really appreciate a review or any suggestions since you've both already dug into this"
+    },
+    {
+      "author": "tomasmatus",
+      "repository": "cockpit-project/cockpit",
+      "url": "https://github.com/cockpit-project/cockpit/pull/23897#issuecomment-6681942582",
+      "type": "comment",
+      "date": "2026-11-06T09:44:35Z",
+      "thread": "lib: Make the terminal scrollbar visible again",
+      "text": "Thank you for you contribution!"
+    },
+    {
+      "author": "IsmaelMartinez",
+      "repository": "The-PR-Agent/pr-agent",
+      "url": "https://github.com/The-PR-Agent/pr-agent/pull/4706#pullrequestreview-5793729975",
+      "type": "review",
+      "date": "2026-11-05T23:45:16Z",
+      "thread": "test(config): record the keys PR comments can override",
+      "text": "Thanks for picking this up so quickly. The ledger matches what comments can set today, and the test fails both on a new unlisted key and on a stale entry, which is what item 5 needed. Approving."
+    },
+    {
+      "author": "jakedipity",
+      "repository": "mezmo/aura",
+      "url": "https://github.com/mezmo/aura/pull/862#pullrequestreview-5789793960",
+      "type": "review",
+      "date": "2026-11-05T18:17:05Z",
+      "thread": "fix(events): read an unknown tool outcome as unknown",
+      "text": "LGTM"
+    },
+    {
+      "author": "adrianriobo",
+      "repository": "redhat-developer/mapt",
+      "url": "https://github.com/redhat-developer/mapt/pull/956#pullrequestreview-5787964055",
+      "type": "review",
+      "date": "2026-11-05T15:59:54Z",
+      "thread": "fix(spot): give InitNoState a non-nil context",
+      "text": "LGTM"
+    },
+    {
+      "author": "jamesconwaydev",
+      "repository": "cockpit-project/cockpit",
+      "url": "https://github.com/cockpit-project/cockpit/pull/23896#issuecomment-6662580690",
+      "type": "comment",
+      "date": "2026-11-05T15:55:13Z",
+      "thread": "systemd: Stop journal queries when leaving the logs list",
+      "text": "Thanks for running it down. I checked the one red check against the six newest open PRs (#23897 to #23908): CentOS-Stream-9-image-mode-x86_64 fails on every one of them, so it isn't this change. From my side this looks ready for a maintainer to kick off the full test matrix."
+    },
+    {
+      "author": "tomasmatus",
+      "repository": "cockpit-project/cockpit",
+      "url": "https://github.com/cockpit-project/cockpit/pull/23897#issuecomment-6661984713",
+      "type": "comment",
+      "date": "2026-11-05T15:30:23Z",
+      "thread": "lib: Make the terminal scrollbar visible again",
+      "text": "Thanks for the PR, looks good and I checked it out with dark and light terminal and it is visible in all options. I'll trigger CI."
+    },
+    {
+      "author": "IsmaelMartinez",
+      "repository": "The-PR-Agent/pr-agent",
+      "url": "https://github.com/The-PR-Agent/pr-agent/pull/4657#issuecomment-6644616873",
+      "type": "comment",
+      "date": "2026-11-04T23:11:58Z",
+      "thread": "fix(azure): restore committable inline /improve suggestions",
+      "text": "Thanks for jumping on #4655 so quickly; you got there first with the same fix. #4659 renders the diff once in the shared fallback helper and adds dedup tests for older diff-form threads, so we've merged that one and are closing this as a duplicate."
+    },
+    {
+      "author": "jakedipity",
+      "repository": "mezmo/aura",
+      "url": "https://github.com/mezmo/aura/pull/864#pullrequestreview-5775336566",
+      "type": "review",
+      "date": "2026-11-04T20:32:16Z",
+      "thread": "fix(orchestration): drop a call's raw output when it has no task context",
+      "text": "LGTM"
+    },
+    {
+      "author": "jakedipity",
+      "repository": "mezmo/aura",
+      "url": "https://github.com/mezmo/aura/pull/873#pullrequestreview-5773944747",
+      "type": "review",
+      "date": "2026-11-04T18:52:49Z",
+      "thread": "fix(ci): publish integration results after test failures",
+      "text": "Thanks for this. With junit in post { always }, a failing test's panic message and assertion now reach the GitHub check as expected. One thing to look at: a run that fails before any test runs now gets a green Tests check."
+    },
+    {
+      "author": "jakedipity",
+      "repository": "mezmo/aura",
+      "url": "https://github.com/mezmo/aura/pull/871#pullrequestreview-5773513732",
+      "type": "review",
+      "date": "2026-11-04T18:32:12Z",
+      "thread": "fix(orchestration): stop on an exhausted provider quota",
+      "text": "Thanks for this. I ran the new quota tests, and an Anthropic credit or OpenAI insufficient_quota error now stops the run with the plain message as expected. A few things to look at: the stop covering the whole run when only one account is empty, two matching problems, Anthropic's spend limit not being recognized, and some smaller items."
+    },
+    {
+      "author": "jakedipity",
+      "repository": "mezmo/aura",
+      "url": "https://github.com/mezmo/aura/pull/867#pullrequestreview-5762306871",
+      "type": "review",
+      "date": "2026-11-04T02:25:35Z",
+      "thread": "fix(scripts): poll through a posthog read-back that times out",
+      "text": "Thanks for tracking this down. I ran all four self-tests, and the read-back now polls through a 5xx as expected. I left a few small things inline: one transient error that now fails the run, a gap in the new self-test, and two comment tweaks."
+    },
+    {
+      "author": "jakedipity",
+      "repository": "mezmo/aura",
+      "url": "https://github.com/mezmo/aura/pull/863#pullrequestreview-5760669049",
+      "type": "review",
+      "date": "2026-11-03T22:58:23Z",
+      "thread": "fix(builder): apply client_tool_filter when preparing a single agent",
+      "text": "Thanks for this. I ran the new tests and the filter now applies on the chat-completions and CLI paths as expected.\nFYI, a filtered-out tool can still run on the client by another route. That predates this PR and is tracked in #869, so nothing to change here."
+    }
+  ]
+}

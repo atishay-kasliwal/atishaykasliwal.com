@@ -33,7 +33,7 @@ const analyticsSnippet = `(function (w, d) {
 
 // Each indexable document has its own emitted HTML file.
 export default defineConfig(async () => {
-  const { pages, photography, experience, profile, openSource } = await buildGenerated();
+  const { pages, photography, experience, profile, openSource, reviews } = await buildGenerated();
   return {
     // The /open-source/ Atlas is the one React island on the site (src/open-source/*.jsx).
     esbuild: { jsx: "automatic" },
@@ -46,6 +46,7 @@ export default defineConfig(async () => {
           ...experience.inputs,
           ...profile.inputs,
           ...openSource.inputs,
+          ...reviews.inputs,
           "admin/resume/index": path.resolve("src/admin/resume/index.html"),
         },
       },
@@ -208,6 +209,7 @@ export default defineConfig(async () => {
             path.resolve("src/profile/build.js"),
             path.resolve("src/profile/open-source-contributions.json"),
             path.resolve("src/open-source/catalog.js"),
+            path.resolve("src/reviews/reviews.json"),
           ];
           server.watcher.add(data);
           server.watcher.on("change", async file => {

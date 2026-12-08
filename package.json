@@ -24,6 +24,7 @@
     "github:activity": "node scripts/fetch-github-activity.mjs",
     "test:github-feedback": "node --test \"tests/github-feedback/*.test.mjs\"",
     "github:feedback:collect": "node scripts/collect-github-feedback.mjs",
+    "reviews:snapshot": "node scripts/snapshot-reviews.mjs",
     "github:feedback:import": "node scripts/import-github-feedback.mjs",
     "github:feedback:summaries": "node scripts/import-github-feedback-summaries.mjs",
     "test:thumbnails": "node --test \"tests/thumbnails/*.test.mjs\""

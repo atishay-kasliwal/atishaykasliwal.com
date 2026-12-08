@@ -95,11 +95,15 @@ h3 {
 .masthead {
   position: relative;
 }
-.masthead-oss {
+.masthead-links {
   position: absolute;
   top: 0;
   left: 50%;
   transform: translateX(-50%);
+  display: flex;
+  gap: 32px;
+}
+.masthead-oss {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -124,7 +128,7 @@ h3 {
   display: none;
 }
 @media (max-width: 960px) {
-  .masthead-oss {
+  .masthead-links {
     display: none;
   }
 }
@@ -3162,6 +3166,7 @@ html.scroll-story .portfolio {
     color: var(--ink);
   }
   .pocket-oss b { color: var(--accent); font-weight: inherit; }
+  .pocket-oss + .pocket-oss { margin-left: 22px; }
   .pocket-bio {
     max-width: 38ch;
     margin-top: 10px;
