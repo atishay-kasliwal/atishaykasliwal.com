@@ -91,7 +91,7 @@ setupInfoSheet();
 startIntro();
 setupHeroFit();
 
-// The hero's right side (wide screens): rotating maintainer quotes, and the 3D QR tree. The tree
+// The hero's right side (wide screens): rotating code review quotes, and the 3D QR tree. The tree
 // pulls in three.js, so it loads only where it is shown, after the page has loaded, and never with
 // reduced motion.
 const wide = matchMedia("(min-width: 1281px) and (min-height: 741px)");

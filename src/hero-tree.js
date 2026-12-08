@@ -7,7 +7,7 @@
 // colours a few at a time, over a few seconds. The label under it reads "Click and scan for …".
 // Tapping the tree drops the
 // leaves into the code to scan, and holds it until tapped again. It changes together with the
-// maintainer quotes (src/hero-quotes.js), so it pauses whenever they do.
+// code review quotes (src/hero-quotes.js), so it pauses whenever they do.
 // Loaded by src/main.js only on wide screens, after the page has loaded, without reduced motion.
 import { MagicTreeScene } from "./magic-tree/scene/index.ts";
 import { SPECIES } from "./magic-tree/scene/species.ts";

@@ -1,4 +1,4 @@
-// Rotates the homepage's maintainer quotes (index.html, .hero-quotes): one at a time, a new one
+// Rotates the homepage's code review quotes (index.html, .hero-quotes): one at a time, a new one
 // every 5 seconds, cross-fading. Pauses while hovered or focused, and with the pause button; with
 // reduced motion it never moves on its own. The dots pick a quote directly. Each automatic change
 // fires "hero-side:advance" on the page, which moves the QR tree on with it (src/hero-tree.js).
