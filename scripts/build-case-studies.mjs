@@ -100,11 +100,20 @@ function structuredData(study, image) {
   };
 }
 
-function render(study, { number, total, next }) {
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const fmtMonth = iso => {
+  const [y, m] = String(iso).split("-").map(Number);
+  return `${MONTHS[m - 1]} ${y}`;
+};
+
+// Project page: the words first (name, one line, links, the facts a reader skims), then the
+// product, the numbers, and the story as numbered chapters, read top to bottom with nothing
+// folded away. It ends on two more projects and a short note on who built it, because most
+// visitors land here from search rather than from the homepage.
+function render(study, { number, total, next, more }) {
   const url = pageUrl(study.slug);
   const og = exists(`projects/media/${study.slug}/og.jpg`) ? `${SITE}/projects/media/${study.slug}/og.jpg` : `${SITE}/og.jpg`;
   const [first] = study.media.items;
-  const primary = study.links[0];
   const hasVideo = Boolean(study.media.video);
 
   const thumbs = study.media.items
@@ -117,69 +126,82 @@ function render(study, { number, total, next }) {
     )
     .join("");
 
-  const nodes = (study.engineering?.nodes ?? [])
-    .map((row, r) => {
-      const cells = row.map(n => `<div class="node">${escape(n.name)}<small>${escape(n.detail)}</small></div>`);
-      return r === 0
-        ? cells.join('<span class="to" aria-hidden="true">→</span>')
-        : `<div class="under">${cells.join("")}</div>`;
-    })
+  const chapters = [];
+  const chapter = (label, inner) => chapters.push({ label, inner });
+
+  if (study.sections) {
+    study.sections.forEach(section => chapter("", `<h2>${escape(section.title)}</h2><p>${escape(section.body)}</p>`));
+  } else {
+    if (study.rules?.length) {
+      chapter(
+        "The rules",
+        `<h2>${escape(study.name)} rules, in brief</h2>
+            <dl class="rules">${study.rules.map(rule => `<div><dt>${escape(rule.label)}</dt><dd>${escape(rule.text)}</dd></div>`).join("")}</dl>`,
+      );
+    }
+    chapter("Problem", `<h2>${escape(study.problem.title)}</h2><p>${escape(study.problem.body)}</p>`);
+    chapter("What I built", `<h2>${escape(study.solution.title)}</h2><p>${escape(study.solution.body)}</p>`);
+    const rows = study.engineering?.nodes ?? [];
+    if (rows.length || study.engineering?.note) {
+      const flow = rows
+        .map(
+          row =>
+            `<div class="flow-row" style="--n:${row.length}">${row.map(n => `<div class="node">${escape(n.name)}<small>${escape(n.detail)}</small></div>`).join("")}</div>`,
+        )
+        .join("");
+      const described = rows.map(row => row.map(n => `${n.name} (${n.detail})`).join(", ")).join("; ");
+      chapter(
+        "How it works",
+        `${rows.length ? `<div class="flow" role="img" aria-label="${escape(described)}">${flow}</div>` : ""}
+            ${study.engineering?.note ? `<p>${escape(study.engineering.note)}</p>` : ""}`,
+      );
+    }
+    if (study.decisions?.length) {
+      chapter("Decisions", `<ul class="decisions">${study.decisions.map(d => `<li>${d}</li>`).join("")}</ul>`);
+    }
+  }
+  if (study.note) {
+    chapter(
+      study.note.label ?? "The detail",
+      `<p class="quote">${escape(study.note.strong)} <span>${escape(study.note.soft)}</span></p>
+            ${study.note.body ? `<p>${escape(study.note.body)}</p>` : ""}`,
+    );
+  }
+
+  const story = chapters
+    .map(
+      (c, i) => `<section class="chapter">
+          <p class="label num"><i>${pad(i + 1)}</i>${c.label ? ` ${escape(c.label)}` : ""}</p>
+          <div class="chapter-body">
+            ${c.inner}
+          </div>
+        </section>`,
+    )
+    .join("\n        ");
+
+  const facts = [
+    ...(study.started ? [{ label: "Started", html: `<b>${fmtMonth(study.started)}</b>` }] : []),
+    ...study.spec,
+  ]
+    .map(row => `<dt class="label">${escape(row.label)}</dt><dd>${row.html}</dd>`)
     .join("\n            ");
 
-  const strip = html => String(html).replace(/<[^>]+>/g, "");
-  // Product-first page: the recording, the numbers, two short lines and the architecture are on
-  // the page; the long-form story is folded into "Read the full story" (still in the HTML).
-  // First sentence of a paragraph: enough to finish the thought on the page.
-  const lead = text => String(text).split(/(?<=[.!?])\s+(?=[A-Z0-9“"])/)[0];
+  const actions = [
+    ...study.links.map(
+      (l, i) => `<a class="btn${i === 0 ? " primary" : ""}" href="${escape(l.href)}">${linkText(l, study)} <b aria-hidden="true">${TEXT_ARROW}</b></a>`,
+    ),
+    `<a class="btn" href="/Atishay-Kasliwal-Resume.pdf">Résumé <b aria-hidden="true">${TEXT_ARROW}</b></a>`,
+  ].join("");
 
-  const panel = (cls, label, inner) => `<section class="panel ${cls}">
-          <span class="eyebrow">${label}</span>
-          ${inner}
-        </section>`;
-
-  const panels = study.sections
-    ? study.sections.slice(0, 4).map((section, i) => panel("point", `${pad(i + 1)}`, `<h2>${escape(section.title)}</h2><p>${escape(lead(section.body))}</p>`)).join("\n        ")
-    : [
-        study.rules?.length
-          ? panel("rules", "How the game works", `<h2>${escape(study.name)} rules, in brief</h2>
-          <dl>${study.rules.map(rule => `<div><dt>${escape(rule.label)}</dt><dd>${escape(rule.text)}</dd></div>`).join("")}</dl>`)
-          : "",
-        panel("storyline", "The story", `<div class="beat"><span>Problem</span><h2>${escape(study.problem.title)}</h2><p>${escape(lead(study.problem.body))}</p></div>
-          <div class="beat"><span>Built</span><h2>${escape(study.solution.title)}</h2><p>${escape(lead(study.solution.body))}</p></div>`),
-        study.engineering?.nodes?.length
-          ? panel("arch", "How it works", `<div class="diagram" role="img" aria-label="${escape(
-              study.engineering.nodes.map(row => row.map(n => `${n.name} (${n.detail})`).join(", ")).join("; "),
-            )}">
-            ${nodes}
-          </div>
-          ${study.engineering.note ? `<p>${escape(lead(study.engineering.note))}</p>` : ""}`)
-          : "",
-        study.decisions?.length
-          ? panel("decisions", "Key decisions", `<ul class="chips">${study.decisions.map(d => `<li>${escape(strip(d.match(/<b>(.*?)<\/b>/)?.[1] ?? d))}</li>`).join("")}</ul>`)
-          : "",
-        study.note
-          ? panel("quote", escape(study.note.label ?? "Engineering note"), `<p class="note">${escape(study.note.strong)} <span class="soft">${escape(study.note.soft)}</span></p>`)
-          : "",
-      ].join("\n        ");
-
-  const fullStory = `<details class="story">
-          <summary>Read the full story</summary>
-          <div class="story-body">
-            <p class="lede">${escape(study.lede)}</p>
-            ${study.sections
-              ? study.sections.map(section => `<h2>${escape(section.title)}</h2><p>${escape(section.body)}</p>`).join("")
-              : `<h2>${escape(study.problem.title)}</h2><p>${escape(study.problem.body)}</p>
-            <h2>${escape(study.solution.title)}</h2><p>${escape(study.solution.body)}</p>
-            ${study.engineering?.note ? `<h2>Engineering</h2><p>${escape(study.engineering.note)}</p>` : ""}
-            ${study.decisions?.length ? `<h2>Key decisions</h2><ul class="checks">${study.decisions.map(d => `<li><span>${d}</span></li>`).join("")}</ul>` : ""}`}
-            ${study.note ? `<h2>${escape(study.note.label ?? "Engineering note")}</h2><p class="note">${escape(study.note.strong)} <span class="soft">${escape(study.note.soft)}</span></p><p>${escape(study.note.body)}</p>` : ""}
-          </div>
-        </details>`;
-
-
-  const actions = study.links
-    .map((l, i) => `<a class="btn${i === 0 ? " primary" : ""}" href="${escape(l.href)}">${linkText(l, study)} <b aria-hidden="true">${TEXT_ARROW}</b></a>`)
-    .join("");
+  const cards = more
+    .map(
+      p => `<a class="card" href="/projects/${p.slug}/">
+            <img src="${escape(p.poster)}" alt="" width="1080" height="664" loading="lazy" decoding="async" />
+            <h3>${escape(p.name)}</h3>
+            <p>${escape(p.headline)}</p>
+          </a>`,
+    )
+    .join("\n          ");
 
   const nextLink = next
     ? `<a href="/projects/${next.slug}/">Next: ${escape(next.name)} <b aria-hidden="true">→</b></a>`
@@ -217,50 +239,66 @@ function render(study, { number, total, next }) {
     <script type="application/ld+json">
 ${JSON.stringify(structuredData(study, og), null, 2)}
     </script>
-    <script type="module" src="/src/case-study.js"></script>
+    <script type="module" src="/src/project-page.js"></script>
   </head>
   <body>
     <div class="wrap">
       <nav class="topbar" aria-label="Project navigation">
         <a href="/"><span aria-hidden="true">←</span> All work</a>
-        <span><span class="m-hide">${escape(study.kicker ?? "Project")} </span>${pad(number)} / ${pad(total)}</span>
+        <span class="m-hide">${escape(study.kicker ?? "Project")} ${pad(number)} / ${pad(total)}</span>
         ${nextLink}
       </nav>
 
-      <main class="content">
-        <section class="stage" aria-label="${escape(study.name)}">
-          <div class="screen" id="screen"${hasVideo ? ' tabindex="0" role="button" aria-label="Pause or play the screen recording"' : ""}${first.video ? "" : ' data-no-video'}>
+      <main>
+        <header class="intro">
+          <div class="intro-words">
+            ${study.category ? `<p class="label dot">${escape(study.category)}</p>` : ""}
+            <h1>${escape(study.name)}</h1>
+            <p class="headline">${escape(study.headline)} <span>${escape(study.headlineSoft)}</span></p>
+            <div class="actions">${actions}</div>
+          </div>
+          <dl class="facts">
+            ${facts}
+          </dl>
+        </header>
+
+        <section class="stage" aria-label="${escape(study.name)} screens">
+          <div class="screen" id="screen"${hasVideo ? ' tabindex="0" role="button" aria-label="Pause or play the screen recording"' : ""}${first.video ? "" : " data-no-video"}>
             <img id="screen-img" src="${escape(first.src)}" alt="${escape(first.alt)}" width="1080" height="664" fetchpriority="high" />
             ${hasVideo ? `<video id="screen-video" data-src="${escape(study.media.video)}" muted loop playsinline preload="none" aria-hidden="true"></video>` : ""}
-          </div>
-          <div class="stage-text">
-            <h1><span class="eyebrow">${escape(study.kicker ?? "Project")}</span><span class="name">${escape(study.name)}</span><span class="line">${escape(study.headline)}</span></h1>
-            <div class="actions">${actions}</div>
           </div>
         </section>
         ${study.media.items.length > 1 ? `<div class="thumbs" role="group" aria-label="Screens" style="--count:${study.media.items.length}">${thumbs}</div>` : ""}
 
-        <section class="glance">
-          ${study.stats.length
-            ? `<ul class="stats">${study.stats.map(s => `<li><b>${escape(s.value)}</b><span>${escape(s.label)}</span></li>`).join("")}</ul>`
-            : ""}
-          <p class="stackline">${study.spec.map(row => row.html).join('<span class="sep" aria-hidden="true">/</span>')}</p>
+        ${study.stats.length ? `<ul class="stats">${study.stats.map(s => `<li><b>${escape(s.value)}</b><span>${escape(s.label)}</span></li>`).join("")}</ul>` : ""}
+
+        <section class="lede">
+          <p class="label">In short</p>
+          <p>${escape(study.lede)}</p>
         </section>
 
-        <div class="panels${study.sections ? " points" : ""}">
-        ${panels}
-        </div>
+        ${story}
 
-        ${fullStory}
+        <section class="more" aria-labelledby="more-title">
+          <div class="more-head">
+            <h2 class="label" id="more-title">More work</h2>
+            <a class="label" href="/">All ${total} projects <b aria-hidden="true">→</b></a>
+          </div>
+          <div class="cards">
+          ${cards}
+          </div>
+        </section>
 
+        <section class="me" aria-label="About Atishay Kasliwal">
+          <img src="/atishay-kasliwal-256.webp" alt="Atishay Kasliwal" width="64" height="64" loading="lazy" decoding="async" />
+          <p>I'm Atishay, a software and AI engineer in New York. <span>Five years of engineering across distributed systems, full stack, blockchain and AI/ML. Open to relocation.</span></p>
+          <nav aria-label="About me">
+            <a class="btn primary" href="/Atishay-Kasliwal-Resume.pdf">Résumé <b aria-hidden="true">${TEXT_ARROW}</b></a>
+            <a class="btn" href="/profile/">Full profile <b aria-hidden="true">→</b></a>
+            <!--email_off--><a class="btn" href="mailto:katishay@gmail.com">Email</a><!--/email_off-->
+          </nav>
+        </section>
       </main>
-
-      <nav class="thumb-bar" aria-label="${escape(study.name)} links">
-${study.links
-  .map((l, i) => `        <a class="thumb-button${i === 0 ? " primary" : ""}" href="${escape(l.href)}">${linkText(l, study)} ${TEXT_ARROW}</a>`)
-  .join("\n")}
-        <a class="thumb-button go-next" href="${next ? `/projects/${next.slug}/` : "/"}" aria-label="${next ? `Next project: ${escape(next.name)}` : "All work"}">→</a>
-      </nav>
 
       <footer class="site-footer">
         <span>© ${new Date().getFullYear()} Atishay Kasliwal</span>
@@ -368,7 +406,13 @@ export async function buildCaseStudies() {
   if (pageNames.size !== caseStudies.length + additionalProjectPages.length) {
     throw new Error("Project page names must be unique.");
   }
-  const studies = [...caseStudies, ...additionalStudies].sort((a, b) => order.indexOf(a.name) - order.indexOf(b.name));
+  // The homepage card supplies the category line and the poster the "More work" cards show.
+  const studies = [...caseStudies, ...additionalStudies]
+    .sort((a, b) => order.indexOf(a.name) - order.indexOf(b.name))
+    .map(study => {
+      const project = projects.find(item => item.name === study.name);
+      return { ...study, category: project?.category?.replace(" / ", " · "), poster: project?.poster ?? study.media.items[0].src };
+    });
   const outDir = path.join(ROOT, "projects");
   fs.rmSync(outDir, { recursive: true, force: true });
   fs.mkdirSync(path.join(ROOT, "scripts/og"), { recursive: true });
@@ -379,7 +423,10 @@ export async function buildCaseStudies() {
     const group = caseStudies.some(original => original.name === study.name) ? originalPages : supplementalPages;
     const position = group.findIndex(item => item.name === study.name);
     const next = group.length > 1 ? group[(position + 1) % group.length] : null;
-    const html = render(study, { number: order.indexOf(study.name) + 1, total: order.length, next });
+    // The two projects after this one in homepage order, wrapping around.
+    const at = studies.indexOf(study);
+    const more = [1, 2].map(step => studies[(at + step) % studies.length]);
+    const html = render(study, { number: order.indexOf(study.name) + 1, total: order.length, next, more });
     const file = path.join(outDir, study.slug, "index.html");
     fs.mkdirSync(path.dirname(file), { recursive: true });
     fs.writeFileSync(file, html);
