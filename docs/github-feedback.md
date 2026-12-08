@@ -8,12 +8,12 @@ Imports collaboration feedback into the existing `photography` D1 database and e
 
 Sentiment is the automated suggestion from `src/github-feedback-core/classify.js`, the same rules and reasons as the November 2026 dataset (it agrees with 1,345 of its 1,351 labels): descriptions are Neutral, an approval is Positive and a change request Negative, then critical wording, then thanks or approval words; quoted lines are ignored. Corrections made in Admin are kept on re-import.
 
-The CSV and a `collection_notes.json` with the period go to `.wrangler/github-feedback/` (git-ignored). Overlapping periods are safe, since entries match by URL. Then import as below:
+The CSV and a `collection_notes.json` with the period go to `.wrangler/github-feedback/` (git-ignored). The file name has both ends of the period, with the UTC time when it is not midnight (`collected-2026-11-19-2026-12-08-2159.csv`), so each run keeps its own file; the script prints the path. Overlapping periods are safe, since entries match by URL. Then import as below:
 
 ```sh
 npm run github:feedback:collect -- --since 2026-11-19
-npm run github:feedback:import -- .wrangler/github-feedback/collected-2026-11-19-<today>.csv --dry-run
-npm run github:feedback:import -- .wrangler/github-feedback/collected-2026-11-19-<today>.csv --remote
+npm run github:feedback:import -- .wrangler/github-feedback/collected-2026-11-19-<now>.csv --dry-run
+npm run github:feedback:import -- .wrangler/github-feedback/collected-2026-11-19-<now>.csv --remote
 ```
 
 ## Import

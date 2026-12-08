@@ -8,8 +8,9 @@
 //   npm run github:feedback:collect -- --since 2026-11-19
 //   npm run github:feedback:collect -- --since 2026-11-19 --until 2026-12-08 --out file.csv
 //
-// Writes .wrangler/github-feedback/collected-<since>-<until>.csv and collection_notes.json beside
-// it (the period), both git-ignored: the text can come from private repositories. Then:
+// Writes .wrangler/github-feedback/collected-<since>-<until>.csv (dates, with the UTC time unless
+// it is midnight) and collection_notes.json beside it (the period), both git-ignored: the text can
+// come from private repositories. Then:
 //
 //   npm run github:feedback:import -- <file.csv> --dry-run    check it
 //   npm run github:feedback:import -- <file.csv> --remote     load it into production D1
@@ -185,8 +186,9 @@ await mapLimit(threads, 6, async item => {
 });
 
 rows.sort((a, b) => a["Date (UTC)"].localeCompare(b["Date (UTC)"]) || a.URL.localeCompare(b.URL));
-const day = value => value.slice(0, 10);
-const out = path.resolve(args.out ?? path.join(WORK_DIR, `collected-${day(args.since)}-${day(args.until)}.csv`));
+// The date, plus the UTC hour and minute unless it is midnight, so two runs on one day keep separate files.
+const stamp = value => (value.endsWith("T00:00:00Z") ? value.slice(0, 10) : value.slice(0, 16).replace("T", "-").replace(":", ""));
+const out = path.resolve(args.out ?? path.join(WORK_DIR, `collected-${stamp(args.since)}-${stamp(args.until)}.csv`));
 mkdirSync(path.dirname(out), { recursive: true });
 writeFileSync(out, stringifyCsv(CSV_COLUMNS, rows));
 writeFileSync(path.join(path.dirname(out), "collection_notes.json"), `${JSON.stringify({ start: args.since, end: args.until, account: login, collectedAt: new Date().toISOString(), threads: threads.length }, null, 2)}\n`);
