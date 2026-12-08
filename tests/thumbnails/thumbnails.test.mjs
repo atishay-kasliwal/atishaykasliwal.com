@@ -7,6 +7,7 @@ import { onRequestGet as listRoute } from "../../functions/api/admin/thumbnails/
 import { onRequestPost as replaceRoute, onRequestDelete as resetRoute } from "../../functions/api/admin/thumbnails/[section]/[slug].js";
 import { onRequest as apiMiddleware } from "../../functions/api/admin/_middleware.js";
 import { onRequest as homepage } from "../../functions/index.js";
+import { onRequest as chosenRoute } from "../../functions/api/card-thumbnails.json.js";
 import { forgetChosen, loadChosen, rewriteHomepage } from "../../functions/_lib/card-thumbnails.js";
 import catalog from "../../functions/_generated/card-catalog.js";
 import { accessFixture, memoryD1, memoryR2, SITE } from "../resume/helpers.mjs";
@@ -252,4 +253,19 @@ test("the browser's card data takes the inlined choices, and ignores anything of
   } finally {
     delete globalThis.document;
   }
+});
+
+test("other pages read the same choices from /api/card-thumbnails.json, and nothing when D1 fails", async () => {
+  const saved = await upload("/api/admin/thumbnails/project/medscan");
+  forgetChosen();
+  const response = await chosenRoute({ request: new Request(`${SITE}/api/card-thumbnails.json`), env });
+  assert.equal(response.headers.get("Content-Type"), "application/json; charset=utf-8");
+  assert.equal(response.headers.get("Cache-Control"), "public, max-age=30");
+  assert.deepEqual(await response.json(), { "project:medscan": { src: saved.body.thumbnail.src, small: saved.body.thumbnail.small } });
+
+  forgetChosen();
+  const broken = await chosenRoute({ request: new Request(`${SITE}/api/card-thumbnails.json`), env: { ...env, DB: { prepare() { throw new Error("D1 down"); } } } });
+  assert.deepEqual(await broken.json(), {});
+  const post = await chosenRoute({ request: new Request(`${SITE}/api/card-thumbnails.json`, { method: "POST" }), env });
+  assert.equal(post.status, 405);
 });

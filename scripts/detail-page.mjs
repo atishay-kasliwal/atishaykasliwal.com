@@ -43,7 +43,7 @@ export function detailBody({
 
   const cards = more.cards
     .map(
-      card => `<a class="card" href="${escape(card.href)}">
+      card => `<a class="card" href="${escape(card.href)}"${card.id ? ` data-card="${escape(card.id)}"` : ""}>
             <img src="${escape(card.img)}"${card.srcset ? ` srcset="${escape(card.srcset)}" sizes="(max-width: 700px) calc(100vw - 32px), 616px"` : ""} alt="" width="1080" height="664" loading="lazy" decoding="async" />
             <h3>${escape(card.name)}</h3>
             <p>${escape(card.line)}</p>

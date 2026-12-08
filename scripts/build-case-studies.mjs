@@ -241,7 +241,7 @@ ${JSON.stringify(structuredData(study, og), null, 2)}
         title: "More work",
         allLabel: `All ${total} projects`,
         allHref: "/",
-        cards: more.map(p => ({ href: `/projects/${p.slug}/`, img: p.poster, name: p.name, line: p.headline })),
+        cards: more.map(p => ({ href: `/projects/${p.slug}/`, img: p.poster, name: p.name, line: p.headline, id: p.cardId })),
       },
     })}
   </body>
@@ -345,12 +345,13 @@ export async function buildCaseStudies() {
   if (pageNames.size !== caseStudies.length + additionalProjectPages.length) {
     throw new Error("Project page names must be unique.");
   }
-  // The homepage card supplies the category line and the poster the "More work" cards show.
+  // The homepage card supplies the category line, the poster the "More work" cards show, and the
+  // card id that an Admin-chosen thumbnail is stored under (src/card-thumbnails.js).
   const studies = [...caseStudies, ...additionalStudies]
     .sort((a, b) => order.indexOf(a.name) - order.indexOf(b.name))
     .map(study => {
       const project = projects.find(item => item.name === study.name);
-      return { ...study, category: project?.category?.replace(" / ", " · "), poster: project?.poster ?? study.media.items[0].src };
+      return { ...study, category: project?.category?.replace(" / ", " · "), poster: project?.poster ?? study.media.items[0].src, cardId: project?.id };
     });
   const outDir = path.join(ROOT, "projects");
   fs.rmSync(outDir, { recursive: true, force: true });
