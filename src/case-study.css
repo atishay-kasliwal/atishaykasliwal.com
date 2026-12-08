@@ -1,6 +1,5 @@
-/* Case study and experience pages (projects/<slug>/, experience/<slug>/). Product first, few words:
-   the recording or photo fills the top with the name over it, then the numbers, two short lines,
-   the architecture and decision chips. The long-form story is folded under "Read the full story".
+/* Shared base for the profile and open source pages (project and experience pages use
+   project-page.css). Originally the project page layout: product first, name over it, panels.
    Same tokens as the homepage: #000, Geist, #efefec / #b6b5ae / #848480 text, #2a2a27 hairlines,
    purple only on dots and arrows. */
 :root {

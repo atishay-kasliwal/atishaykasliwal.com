@@ -547,6 +547,15 @@ h1 {
   .topbar .m-hide {
     display: none;
   }
+  /* A long "Next:" title shortens rather than wrapping into the back link. */
+  .topbar > a {
+    white-space: nowrap;
+  }
+  .topbar > a:last-child {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
   .intro {
     gap: 24px;
     padding: 20px 0 24px;
