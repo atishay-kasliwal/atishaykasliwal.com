@@ -1,4 +1,5 @@
 import { profileLinks } from "../src/profile-links.js";
+import { detailBody, resumeButton } from "./detail-page.mjs";
 // Renders every project page to projects/<slug>/index.html as prerendered HTML. Also writes
 // public/sitemap.xml and the share-card sources in scripts/og/.
 // Runs from vite.config.js on every dev start and build; the generated files are not committed.
@@ -106,10 +107,7 @@ const fmtMonth = iso => {
   return `${MONTHS[m - 1]} ${y}`;
 };
 
-// Project page: the words first (name, one line, links, the facts a reader skims), then the
-// product, the numbers, and the story as numbered chapters, read top to bottom with nothing
-// folded away. It ends on two more projects and a short note on who built it, because most
-// visitors land here from search rather than from the homepage.
+// Project page; the body is shared with the experience pages (scripts/detail-page.mjs).
 function render(study, { number, total, next, more }) {
   const url = pageUrl(study.slug);
   const og = exists(`projects/media/${study.slug}/og.jpg`) ? `${SITE}/projects/media/${study.slug}/og.jpg` : `${SITE}/og.jpg`;
@@ -168,40 +166,17 @@ function render(study, { number, total, next, more }) {
     );
   }
 
-  const story = chapters
-    .map(
-      (c, i) => `<section class="chapter">
-          <p class="label num"><i>${pad(i + 1)}</i>${c.label ? ` ${escape(c.label)}` : ""}</p>
-          <div class="chapter-body">
-            ${c.inner}
-          </div>
-        </section>`,
-    )
-    .join("\n        ");
-
   const facts = [
     ...(study.started ? [{ label: "Started", html: `<b>${fmtMonth(study.started)}</b>` }] : []),
     ...study.spec,
-  ]
-    .map(row => `<dt class="label">${escape(row.label)}</dt><dd>${row.html}</dd>`)
-    .join("\n            ");
+  ];
 
   const actions = [
     ...study.links.map(
       (l, i) => `<a class="btn${i === 0 ? " primary" : ""}" href="${escape(l.href)}">${linkText(l, study)} <b aria-hidden="true">${TEXT_ARROW}</b></a>`,
     ),
-    `<a class="btn" href="/Atishay-Kasliwal-Resume.pdf">Résumé <b aria-hidden="true">${TEXT_ARROW}</b></a>`,
+    resumeButton,
   ].join("");
-
-  const cards = more
-    .map(
-      p => `<a class="card" href="/projects/${p.slug}/">
-            <img src="${escape(p.poster)}" alt="" width="1080" height="664" loading="lazy" decoding="async" />
-            <h3>${escape(p.name)}</h3>
-            <p>${escape(p.headline)}</p>
-          </a>`,
-    )
-    .join("\n          ");
 
   const nextLink = next
     ? `<a href="/projects/${next.slug}/">Next: ${escape(next.name)} <b aria-hidden="true">→</b></a>`
@@ -242,69 +217,33 @@ ${JSON.stringify(structuredData(study, og), null, 2)}
     <script type="module" src="/src/project-page.js"></script>
   </head>
   <body>
-    <div class="wrap">
-      <nav class="topbar" aria-label="Project navigation">
-        <a href="/"><span aria-hidden="true">←</span> All work</a>
-        <span class="m-hide">${escape(study.kicker ?? "Project")} ${pad(number)} / ${pad(total)}</span>
-        ${nextLink}
-      </nav>
-
-      <main>
-        <header class="intro">
-          <div class="intro-words">
-            ${study.category ? `<p class="label dot">${escape(study.category)}</p>` : ""}
-            <h1>${escape(study.name)}</h1>
-            <p class="headline">${escape(study.headline)} <span>${escape(study.headlineSoft)}</span></p>
-            <div class="actions">${actions}</div>
-          </div>
-          <dl class="facts">
-            ${facts}
-          </dl>
-        </header>
-
-        <section class="stage" aria-label="${escape(study.name)} screens">
+    ${detailBody({
+      navLabel: "Project navigation",
+      topbarMiddle: `${study.kicker ?? "Project"} ${pad(number)} / ${pad(total)}`,
+      nextLink,
+      category: study.category,
+      name: study.name,
+      headline: study.headline,
+      headlineSoft: study.headlineSoft,
+      actions,
+      facts,
+      stage: `<section class="stage" aria-label="${escape(study.name)} screens">
           <div class="screen" id="screen"${hasVideo ? ' tabindex="0" role="button" aria-label="Pause or play the screen recording"' : ""}${first.video ? "" : " data-no-video"}>
             <img id="screen-img" src="${escape(first.src)}" alt="${escape(first.alt)}" width="1080" height="664" fetchpriority="high" />
             ${hasVideo ? `<video id="screen-video" data-src="${escape(study.media.video)}" muted loop playsinline preload="none" aria-hidden="true"></video>` : ""}
           </div>
-        </section>
-        ${study.media.items.length > 1 ? `<div class="thumbs" role="group" aria-label="Screens" style="--count:${study.media.items.length}">${thumbs}</div>` : ""}
-
-        ${study.stats.length ? `<ul class="stats">${study.stats.map(s => `<li><b>${escape(s.value)}</b><span>${escape(s.label)}</span></li>`).join("")}</ul>` : ""}
-
-        <section class="lede">
-          <p class="label">In short</p>
-          <p>${escape(study.lede)}</p>
-        </section>
-
-        ${story}
-
-        <section class="more" aria-labelledby="more-title">
-          <div class="more-head">
-            <h2 class="label" id="more-title">More work</h2>
-            <a class="label" href="/">All ${total} projects <b aria-hidden="true">→</b></a>
-          </div>
-          <div class="cards">
-          ${cards}
-          </div>
-        </section>
-
-        <section class="me" aria-label="About Atishay Kasliwal">
-          <img src="/atishay-kasliwal-256.webp" alt="Atishay Kasliwal" width="64" height="64" loading="lazy" decoding="async" />
-          <p>I'm Atishay, a software and AI engineer in New York. <span>Five years of engineering across distributed systems, full stack, blockchain and AI/ML. Open to relocation.</span></p>
-          <nav aria-label="About me">
-            <a class="btn primary" href="/Atishay-Kasliwal-Resume.pdf">Résumé <b aria-hidden="true">${TEXT_ARROW}</b></a>
-            <a class="btn" href="/profile/">Full profile <b aria-hidden="true">→</b></a>
-            <!--email_off--><a class="btn" href="mailto:katishay@gmail.com">Email</a><!--/email_off-->
-          </nav>
-        </section>
-      </main>
-
-      <footer class="site-footer">
-        <span>© ${new Date().getFullYear()} Atishay Kasliwal</span>
-        <a href="/">atishaykasliwal.com <b aria-hidden="true">${TEXT_ARROW}</b></a>
-      </footer>
-    </div>
+        </section>`,
+      thumbs: study.media.items.length > 1 ? `<div class="thumbs" role="group" aria-label="Screens" style="--count:${study.media.items.length}">${thumbs}</div>` : "",
+      stats: study.stats,
+      lede: study.lede,
+      chapters,
+      more: {
+        title: "More work",
+        allLabel: `All ${total} projects`,
+        allHref: "/",
+        cards: more.map(p => ({ href: `/projects/${p.slug}/`, img: p.poster, name: p.name, line: p.headline })),
+      },
+    })}
   </body>
 </html>
 `;

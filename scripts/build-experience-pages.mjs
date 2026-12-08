@@ -1,23 +1,19 @@
 import { profileLinks } from "../src/profile-links.js";
 // Renders every entry in src/experience-pages.js to experience/<slug>/index.html.
-// Same visual system as scripts/build-case-studies.mjs (same case-study.css, same
-// hero/tiles/thumbs markup), trimmed for a work/education entry: no stats-heavy
-// engineering tiles, no problem/solution framing, and `links` is often empty.
+// Same layout and stylesheet as the project pages (scripts/detail-page.mjs, project-page.css),
+// trimmed for a work/education entry: the story is its sections, and `links` is often empty.
 
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import sharp from "sharp";
+import { detailBody, escape, pad, resumeButton, TEXT_ARROW } from "./detail-page.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://atishaykasliwal.com";
 const PERSON = `${SITE}/#person`;
 
-const escape = (value = "") =>
-  String(value).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-const pad = n => String(n).padStart(2, "0");
 const pageUrl = slug => `${SITE}/experience/${slug}/`;
-const TEXT_ARROW = "↗︎";
 
 function structuredData(entry) {
   const url = pageUrl(entry.slug);
@@ -51,13 +47,13 @@ function structuredData(entry) {
   };
 }
 
-// The screen shows at most ~600px wide on desktop and the full content width on phones, so a
-// 720px variant serves most visits; the original stays in the srcset for high-density screens.
+// The photo spans the content width (up to 1232px); a 720px variant serves phones and the
+// "More experience" cards, and the original stays in the srcset for larger screens.
 const SCREEN_VARIANT_WIDTH = 720;
 // Larger originals are served as a 1920px variant instead (the slot is at most 1232px wide), which
 // keeps every srcset candidate under the 2000px "oversized image" threshold.
 const SCREEN_MAX_WIDTH = 1920;
-const SCREEN_SIZES = "(max-width: 700px) calc(100vw - 36px), min(1232px, calc(100vw - 48px))";
+const SCREEN_SIZES = "(max-width: 700px) calc(100vw - 32px), min(1232px, calc(100vw - 64px))";
 
 async function addScreenVariants(entry) {
   for (const item of entry.media.items) {
@@ -85,11 +81,14 @@ async function addScreenVariants(entry) {
   }
 }
 
-function render(entry, { number, total, next }) {
+// Same layout as the project pages (scripts/detail-page.mjs): the role, one line, links and
+// facts first, then the photos, the numbers and the story in numbered chapters, ending on the
+// next two entries and a short note on who I am.
+function render(entry, { number, total, next, more, places }) {
   const url = pageUrl(entry.slug);
   const [first] = entry.media.items;
-  const primary = entry.links[0];
   const og = `${SITE}/experience/media/${entry.slug}/og.jpg`;
+  const place = places.get(entry.slug);
 
   const thumbs = entry.media.items
     .map(
@@ -101,34 +100,20 @@ function render(entry, { number, total, next }) {
     )
     .join("");
 
-  const lead = text => String(text).split(/(?<=[.!?])\s+(?=[A-Z0-9“"])/)[0];
-  const panels = entry.sections.slice(0, 4)
-    .map((section, i) => `<section class="panel point">
-          <span class="eyebrow">${pad(i + 1)}</span>
-          <h2>${escape(section.title)}</h2><p>${escape(lead(section.body))}</p>
-        </section>`)
-    .join("\n        ");
-
-  const fullStory = `<details class="story">
-          <summary>Read the full story</summary>
-          <div class="story-body">
-            <p class="lede">${escape(entry.lede)}</p>
-            ${entry.sections.map(section => `<h2>${escape(section.title)}</h2><p>${escape(section.body)}</p>`).join("")}
-          </div>
-        </details>`;
-
-
-  const actions = entry.links
-    .map((l, i) => `<a class="btn${i === 0 ? " primary" : ""}" href="${escape(l.href)}" target="_blank" rel="noreferrer">${escape(l.label)} <b aria-hidden="true">${TEXT_ARROW}</b></a>`)
-    .join("");
+  // With no outside link (Shriffle), the résumé is the one button and takes the primary style.
+  const actions = entry.links.length
+    ? [
+        ...entry.links.map(
+          (l, i) =>
+            `<a class="btn${i === 0 ? " primary" : ""}" href="${escape(l.href)}" target="_blank" rel="noreferrer">${escape(l.label)} <b aria-hidden="true">${TEXT_ARROW}</b></a>`,
+        ),
+        resumeButton,
+      ].join("")
+    : resumeButton.replace('class="btn"', 'class="btn primary"');
 
   const nextLink = next
     ? `<a href="/experience/${next.slug}/">Next: ${escape(next.name)} <b aria-hidden="true">→</b></a>`
     : `<a href="/">All work <b aria-hidden="true">→</b></a>`;
-
-  const linksNav = entry.links
-    .map((l, i) => `        <a class="thumb-button${i === 0 ? " primary" : ""}" href="${escape(l.href)}" target="_blank" rel="noreferrer">${escape(l.label)} ${TEXT_ARROW}</a>`)
-    .join("\n");
 
   return `<!doctype html>
 <html lang="en">
@@ -161,54 +146,45 @@ function render(entry, { number, total, next }) {
     <script type="application/ld+json">
 ${JSON.stringify(structuredData(entry), null, 2)}
     </script>
-    <script type="module" src="/src/case-study.js"></script>
-    <link rel="stylesheet" href="/src/case-study.css" />
+    <script type="module" src="/src/project-page.js"></script>
   </head>
   <body>
-    <div class="wrap">
-      <nav class="topbar" aria-label="Experience navigation">
-        <a href="/"><span aria-hidden="true">←</span> All work</a>
-        <span><span class="m-hide">${escape(entry.kicker)} </span>${pad(number)} / ${pad(total)}</span>
-        ${nextLink}
-      </nav>
-
-      <main class="content">
-        <section class="stage" aria-label="${escape(entry.name)}">
+    ${detailBody({
+      navLabel: "Experience navigation",
+      topbarMiddle: `${entry.kicker} ${pad(number)} / ${pad(total)}`,
+      nextLink,
+      category: place ? `${entry.kicker} · ${place.place}` : entry.kicker,
+      name: entry.name,
+      headline: entry.headline,
+      headlineSoft: entry.headlineSoft,
+      actions,
+      facts: entry.spec,
+      stage: `<section class="stage" aria-label="${escape(entry.name)} photos">
           <div class="screen" id="screen" data-no-video>
             <img id="screen-img" src="${escape(first.src)}"${first.srcset ? ` srcset="${escape(first.srcset)}" sizes="${SCREEN_SIZES}"` : ""} alt="${escape(first.alt)}" width="1080" height="664" fetchpriority="high" />
           </div>
-          <div class="stage-text">
-            <h1><span class="eyebrow">${escape(entry.kicker)}</span><span class="name">${escape(entry.name)}</span><span class="line">${escape(entry.headline)}</span></h1>
-            <div class="actions">${actions}</div>
-          </div>
-        </section>
-        ${entry.media.items.length > 1 ? `<div class="thumbs" role="group" aria-label="Photos" style="--count:${entry.media.items.length}">${thumbs}</div>` : ""}
-
-        <section class="glance">
-          ${entry.stats.length
-            ? `<ul class="stats">${entry.stats.map(s => `<li><b>${escape(s.value)}</b><span>${escape(s.label)}</span></li>`).join("")}</ul>`
-            : ""}
-          <p class="stackline">${entry.spec.map(row => row.html).join('<span class="sep" aria-hidden="true">/</span>')}</p>
-        </section>
-
-        <div class="panels points">
-        ${panels}
-        </div>
-
-        ${fullStory}
-
-      </main>
-
-      <nav class="thumb-bar" aria-label="${escape(entry.name)} links">
-${linksNav}
-        <a class="thumb-button go-next" href="${next ? `/experience/${next.slug}/` : "/"}" aria-label="${next ? `Next: ${escape(next.name)}` : "All work"}">→</a>
-      </nav>
-
-      <footer class="site-footer">
-        <span>© ${new Date().getFullYear()} Atishay Kasliwal</span>
-        <a href="/">atishaykasliwal.com <b aria-hidden="true">${TEXT_ARROW}</b></a>
-      </footer>
-    </div>
+        </section>`,
+      thumbs: entry.media.items.length > 1 ? `<div class="thumbs" role="group" aria-label="Photos" style="--count:${entry.media.items.length}">${thumbs}</div>` : "",
+      stats: entry.stats,
+      lede: entry.lede,
+      chapters: entry.sections.map(section => ({ label: "", inner: `<h2>${escape(section.title)}</h2><p>${escape(section.body)}</p>` })),
+      more: {
+        title: "More experience",
+        allLabel: "All work",
+        allHref: "/",
+        cards: more.map(other => {
+          const where = places.get(other.slug);
+          const [cover] = other.media.items;
+          return {
+            href: `/experience/${other.slug}/`,
+            img: cover.src,
+            srcset: cover.srcset,
+            name: other.name,
+            line: where ? `${where.place} · ${where.start} – ${where.end}` : other.headlineSoft,
+          };
+        }),
+      },
+    })}
   </body>
 </html>
 `;
@@ -228,6 +204,9 @@ function sitemapEntries(entries) {
 export async function buildExperiencePages() {
   const stamp = Date.now();
   const { experiencePages } = await import(`${pathToFileURL(path.join(ROOT, "src/experience-pages.js")).href}?t=${stamp}`);
+  // Place and dates come from the homepage entries (src/experience.js).
+  const { experience } = await import(`${pathToFileURL(path.join(ROOT, "src/experience.js")).href}?t=${stamp}`);
+  const places = new Map(experience.map(e => [e.slug, e]));
   const slugs = new Set(experiencePages.map(e => e.slug));
   if (slugs.size !== experiencePages.length) {
     throw new Error("Experience page slugs must be unique.");
@@ -238,7 +217,8 @@ export async function buildExperiencePages() {
   for (const entry of experiencePages) await addScreenVariants(entry);
   experiencePages.forEach((entry, i) => {
     const next = experiencePages.length > 1 ? experiencePages[(i + 1) % experiencePages.length] : null;
-    const html = render(entry, { number: i + 1, total: experiencePages.length, next });
+    const more = [1, 2].map(step => experiencePages[(i + step) % experiencePages.length]);
+    const html = render(entry, { number: i + 1, total: experiencePages.length, next, more, places });
     const file = path.join(outDir, entry.slug, "index.html");
     fs.mkdirSync(path.dirname(file), { recursive: true });
     fs.writeFileSync(file, html);
