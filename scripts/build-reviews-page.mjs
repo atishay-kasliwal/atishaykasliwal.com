@@ -7,6 +7,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { siteFooter } from "./site-footer.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://atishaykasliwal.com";
@@ -144,6 +145,7 @@ ${JSON.stringify(graph, null, 2)}
       <ol class="rv-wall" aria-label="Code review comments">
         ${reviews.map(card).join("\n        ")}
       </ol>
+      ${siteFooter()}
     </main>
   </body>
 </html>

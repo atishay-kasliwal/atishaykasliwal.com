@@ -56,6 +56,7 @@ export async function buildPhotography() {
   <meta name="twitter:description" content="${escape(page.description)}" />
   <meta name="twitter:image" content="${social}" />
   <!-- photography:metadata -->
+  <link rel="stylesheet" href="/src/site-footer.css" />
   <link rel="stylesheet" href="/src/style.css" />
   <link rel="stylesheet" href="/src/photography-page.css" />
 </head>

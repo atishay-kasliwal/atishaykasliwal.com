@@ -8,6 +8,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { siteFooter } from "./site-footer.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://atishaykasliwal.com";
@@ -199,10 +200,7 @@ ${JSON.stringify(graph, null, 2)}
     </main>
 
     <div class="wrap">
-      <footer class="site-footer">
-        <span>© ${new Date().getFullYear()} Atishay Kasliwal</span>
-        <a href="/">atishaykasliwal.com <b aria-hidden="true">${TEXT_ARROW}</b></a>
-      </footer>
+      ${siteFooter()}
     </div>
     <script type="application/json" id="open-source-data">${inline}</script>
   </body>

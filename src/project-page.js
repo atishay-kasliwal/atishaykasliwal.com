@@ -1,6 +1,7 @@
 import "@fontsource-variable/geist";
 import "@fontsource-variable/geist-mono";
 import "./project-page.css";
+import "./site-footer.css";
 import "./stage.js";
 import { validThumbnail } from "./card-thumbnails.js";
 
