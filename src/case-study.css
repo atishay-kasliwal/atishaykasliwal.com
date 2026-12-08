@@ -75,8 +75,6 @@ video {
   color: #8f8f8b;
 }
 .arrow,
-.topbar b,
-.site-footer b,
 .btn b {
   color: var(--accent);
   font-weight: inherit;
@@ -87,17 +85,6 @@ video {
   max-width: 1296px;
   margin: 0 auto;
   padding: 0 var(--gutter);
-}
-.topbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-  padding: 18px 0;
-  font: 12px var(--mono);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
 }
 .content {
   display: grid;
@@ -563,13 +550,6 @@ h1 .line {
   .wrap {
     padding-bottom: 86px;
   }
-  .topbar {
-    padding: 14px 0;
-  }
-  .topbar .m-hide,
-  .topbar > a:last-child {
-    display: none;
-  }
   .content {
     gap: 36px;
   }
@@ -678,7 +658,6 @@ h1 .line {
 
 /* Phone pages use the same compact rhythm as the homepage. */
 @media (max-width: 700px) {
-  .topbar { min-height: 44px; padding-block: 8px; }
   .content { gap: 24px; padding-bottom: 32px; }
   .screen { aspect-ratio: 270 / 166; }
   .stage-text { position: relative; padding: 16px; gap: 12px; background: none; }

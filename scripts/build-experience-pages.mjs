@@ -112,7 +112,7 @@ function render(entry, { number, total, next, more, places }) {
     : resumeButton.replace('class="btn"', 'class="btn primary"');
 
   const nextLink = next
-    ? `<a href="/experience/${next.slug}/">Next: ${escape(next.name)} <b aria-hidden="true">→</b></a>`
+    ? `<a href="/experience/${next.slug}/" aria-label="Next: ${escape(next.name)}">Next<span class="site-nav-long">: ${escape(next.name)}</span> <b aria-hidden="true">→</b></a>`
     : `<a href="/">All work <b aria-hidden="true">→</b></a>`;
 
   return `<!doctype html>

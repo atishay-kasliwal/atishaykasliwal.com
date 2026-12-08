@@ -5,6 +5,7 @@
 // on who I am, because most visitors land on these pages from search, not from the homepage.
 
 import { siteFooter } from "./site-footer.mjs";
+import { siteNav } from "./site-nav.mjs";
 
 export const escape = (value = "") =>
   String(value).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
@@ -54,11 +55,7 @@ export function detailBody({
     .join("\n          ");
 
   return `<div class="wrap">
-      <nav class="topbar" aria-label="${escape(navLabel)}">
-        <a href="/"><span aria-hidden="true">←</span> All work</a>
-        <span class="m-hide">${escape(topbarMiddle)}</span>
-        ${nextLink}
-      </nav>
+      ${siteNav({ page: topbarMiddle, extra: nextLink, label: navLabel })}
 
       <main>
         <header class="intro">

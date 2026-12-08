@@ -22,23 +22,9 @@
 
 .rv-main { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 0 var(--gutter); }
 
-/* ---------- The one bar: home, title, pause and résumé ---------- */
-.rv-bar {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-  gap: 24px;
-  align-items: center;
-  padding: 16px 0 14px;
-  font: 12px var(--mono);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-.rv-bar a { transition: color 0.2s; }
-.rv-bar a:hover { color: var(--ink); }
-.rv-bar b { color: var(--accent); font-weight: inherit; }
-.rv-home { justify-self: start; white-space: nowrap; }
-.rv-title { display: grid; justify-items: center; gap: 4px; text-align: center; }
+/* ---------- The title, inside the shared top bar (src/site-nav.css) ---------- */
+.rv-head .site-nav { padding: 6px 0 4px; }
+.rv-title { display: grid; justify-items: center; gap: 4px; }
 .rv-title h1 {
   display: block;
   margin: 0;
@@ -48,7 +34,6 @@
   color: var(--ink);
 }
 .rv-title h1 span { display: inline; color: var(--accent); }
-.rv-actions { justify-self: end; display: flex; align-items: center; gap: 20px; white-space: nowrap; }
 .rv-pause { padding: 6px 10px; border: 1px solid var(--line); border-radius: 999px; background: none; font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit; cursor: pointer; transition: color 0.2s, border-color 0.2s; }
 .rv-pause:hover, .rv-pause[aria-pressed="true"] { color: var(--ink); border-color: #3a3a36; }
 .rv-pause[hidden] { display: none; }
@@ -119,11 +104,7 @@
 
 @media (max-width: 700px) {
   .rvp { --gutter: 16px; --gap: 10px; }
-  /* Home and the actions on one row, the title under them. */
-  .rv-bar { grid-template-columns: 1fr auto; gap: 12px 16px; padding: 12px 0 12px; }
-  .rv-title { grid-column: 1 / -1; grid-row: 2; justify-items: start; text-align: left; }
-  .rv-title h1 { font-size: 16px; }
-  .rv-resume { display: none; }
+  .rv-title { justify-items: start; }
   .rv figure { gap: 10px; padding: 12px 12px 10px; border-radius: 12px; }
   .rv blockquote p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 8; overflow: hidden; font-size: 12.5px; }
   .rv figcaption img { width: 18px; height: 18px; }

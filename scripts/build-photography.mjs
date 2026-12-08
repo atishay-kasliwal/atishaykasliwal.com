@@ -2,6 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { generatePhotographyImages } from "./generate-photography-images.mjs";
+import { siteNav } from "./site-nav.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const escape = value => String(value).replace(/[&<>"]/g, character => ({
@@ -59,6 +60,7 @@ export async function buildPhotography() {
   <link rel="stylesheet" href="/src/site-footer.css" />
   <link rel="stylesheet" href="/src/style.css" />
   <link rel="stylesheet" href="/src/photography-page.css" />
+  <link rel="stylesheet" href="/src/site-nav.css" />
 </head>
 <body>
   <div class="gallery-atmosphere" aria-hidden="true">
@@ -68,7 +70,7 @@ export async function buildPhotography() {
   </div>
   <main class="portfolio photography-portfolio">
     <header class="photography-header">
-      <a href="/" class="home-link">← Back</a>
+      ${siteNav({ page: "Photography" })}
     </header>
     <section class="photography-content" aria-labelledby="photography-title">
       <div class="photo-page-intro"><h1 id="photography-title">Photography<span aria-hidden="true">.</span></h1><p>A few moments worth keeping. Tap a photo to take a closer look.</p></div>

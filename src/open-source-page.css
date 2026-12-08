@@ -16,8 +16,8 @@
   line-height: 1.45;
 }
 .oss .wrap { max-width: none; padding: 0 var(--gutter); }
-.oss .topbar { height: var(--topbar); padding-block: 0; }
-.oss .topbar a:hover, .oss .site-footer a:hover { color: var(--ink); }
+/* The map fills the window under the shared top bar (src/site-nav.css). */
+.oss .site-nav { height: var(--topbar); min-height: 0; }
 .oss .site-footer { margin-top: 72px; }
 .oss h1, .oss h2, .oss h3 { margin: 0; font-weight: 400; }
 .oss button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
