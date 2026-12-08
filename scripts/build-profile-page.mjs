@@ -8,6 +8,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { siteFooter } from "./site-footer.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const TEXT_ARROW = "↗︎";
@@ -352,10 +353,7 @@ ${JSON.stringify(graph, null, 2)}
         <a class="thumb-button go-next" href="/" aria-label="Home">←</a>
       </nav>
 
-      <footer class="site-footer">
-        <span>© ${new Date().getFullYear()} Atishay Kasliwal</span>
-        <a href="/">atishaykasliwal.com <b aria-hidden="true">${TEXT_ARROW}</b></a>
-      </footer>
+      ${siteFooter()}
     </div>
   </body>
 </html>

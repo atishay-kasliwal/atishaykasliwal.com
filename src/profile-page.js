@@ -5,3 +5,4 @@ import "@fontsource-variable/geist";
 import "@fontsource-variable/geist-mono";
 import "./case-study.css";
 import "./profile-page.css";
+import "./site-footer.css";

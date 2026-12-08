@@ -1,0 +1,51 @@
+/* The site footer, the same on every page. Its markup is the homepage's (index.html), copied into
+   every generated page at build time by scripts/site-footer.mjs. The homepage and /photography/
+   load this before style.css, which adds their own spacing and hides it on phones behind the
+   Contact buttons. The other pages load it after their own stylesheet. */
+.site-footer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+  padding: 6px 0 max(8px, env(safe-area-inset-bottom));
+  border-top: 1px solid #2a2a27;
+  font: 12px var(--mono);
+  color: #787874;
+}
+.site-footer > :first-child { justify-self: start; }
+.site-footer > :last-child { justify-self: end; }
+.site-footer a { color: inherit; text-decoration: none; }
+
+/* Middle: email, social icons, Full profile, Résumé. */
+.site-footer .footer-socials { display: flex; align-items: center; flex-wrap: wrap; gap: 0; margin: 0; }
+.site-footer .footer-email { display: inline-flex; align-items: center; min-height: 28px; margin-right: 10px; color: #b6b5ae; }
+.site-footer .footer-socials a.social-logo { display: inline-flex; align-items: center; justify-content: center; width: 28px; min-width: 28px; height: 28px; min-height: 28px; padding: 0; border: 0; border-radius: 6px; color: #848480; }
+.site-footer .footer-socials .social-logo svg { display: block; width: 13px; height: 13px; flex: none; margin: 0; }
+.site-footer .footer-socials a.social-logo:hover { color: var(--ink); background: #ffffff06; }
+.site-footer .footer-socials .resume-link { display: inline-flex; align-items: center; gap: 6px; min-height: 28px; margin-left: 6px; padding-inline: 6px; color: #848480; }
+.site-footer .footer-socials .resume-link:hover,
+.site-footer .footer-email:hover { color: var(--ink); }
+
+/* Right: Open source and Reviews, then Sponsor furthest right. Each has a GitHub symbol in
+   GitHub's colour (Octicons, © GitHub, Inc., MIT License). */
+.site-footer .footer-end { display: flex; align-items: center; gap: 16px; margin: 0; }
+.footer-page,
+.sponsor-button { display: inline-flex; align-items: center; gap: 6px; min-height: 28px; color: #848480; white-space: nowrap; transition: color 0.15s; }
+.footer-page svg,
+.sponsor-button svg { width: 10px; height: 10px; flex: none; transition: transform 0.2s ease; }
+.footer-page.oss svg { fill: #3fb950; }
+.footer-page.reviews svg { fill: #4493f8; }
+.sponsor-button svg { fill: #db61a2; }
+.footer-page span,
+.sponsor-button .arrow { color: var(--accent); }
+.footer-page:hover,
+.sponsor-button:hover { color: var(--ink); }
+.footer-page:hover svg,
+.sponsor-button:hover svg { transform: scale(1.15); }
+.sponsor-button:focus-visible { outline: 1px solid var(--muted); outline-offset: 3px; border-radius: 2px; }
+
+/* Narrower screens: the three groups stack, each wrapping as it needs. */
+@media (max-width: 1180px) {
+  .site-footer { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 12px 0 max(16px, env(safe-area-inset-bottom)); }
+  .site-footer .footer-end { flex-wrap: wrap; gap: 4px 16px; }
+}

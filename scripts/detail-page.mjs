@@ -4,6 +4,8 @@
 // chapters read top to bottom with nothing folded away. It ends on two more pages and a short note
 // on who I am, because most visitors land on these pages from search, not from the homepage.
 
+import { siteFooter } from "./site-footer.mjs";
+
 export const escape = (value = "") =>
   String(value).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 export const pad = n => String(n).padStart(2, "0");
@@ -104,9 +106,6 @@ export function detailBody({
         </section>
       </main>
 
-      <footer class="site-footer">
-        <span>© ${new Date().getFullYear()} Atishay Kasliwal</span>
-        <a href="/">atishaykasliwal.com <b aria-hidden="true">${TEXT_ARROW}</b></a>
-      </footer>
+      ${siteFooter()}
     </div>`;
 }

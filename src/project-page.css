@@ -504,14 +504,6 @@ h1 {
   gap: 10px;
 }
 
-.site-footer {
-  display: flex;
-  justify-content: space-between;
-  padding: 16px 0 22px;
-  border-top: 1px solid var(--line);
-  font: 12px var(--mono);
-  color: var(--muted);
-}
 
 /* ---------- Tablets ---------- */
 @media (max-width: 1000px) {
@@ -683,11 +675,6 @@ h1 {
   .me nav .btn {
     flex: 1 1 auto;
     padding: 0 12px;
-  }
-  .site-footer {
-    flex-wrap: wrap;
-    gap: 10px;
-    padding: 14px 0 16px;
   }
 }
 
