@@ -2,6 +2,20 @@
 
 Imports collaboration feedback into the existing `photography` D1 database and exposes an admin API for filtering, sentiment corrections, and CSV export. This implementation supplies the backend; it does not add a dashboard page.
 
+## Collect
+
+`npm run github:feedback:collect -- --since <date> [--until <date>]` builds the CSV from GitHub itself, so a refresh no longer needs an outside export. It finds every issue and pull request thread you took part in (`involves:` search, split automatically past the 1,000-result limit) and keeps each description, comment, review and inline review comment written in the period, by anyone. Your own entries are included and marked, and accounts GitHub types as `Bot` (Copilot, apps) are attributed to Organization. Discussions aren't collected; the REST search doesn't return them.
+
+Sentiment is the automated suggestion from `src/github-feedback-core/classify.js`, the same rules and reasons as the November 2026 dataset (it agrees with 1,345 of its 1,351 labels): descriptions are Neutral, an approval is Positive and a change request Negative, then critical wording, then thanks or approval words; quoted lines are ignored. Corrections made in Admin are kept on re-import.
+
+The CSV and a `collection_notes.json` with the period go to `.wrangler/github-feedback/` (git-ignored). Overlapping periods are safe, since entries match by URL. Then import as below:
+
+```sh
+npm run github:feedback:collect -- --since 2026-11-19
+npm run github:feedback:import -- .wrangler/github-feedback/collected-2026-11-19-<today>.csv --dry-run
+npm run github:feedback:import -- .wrangler/github-feedback/collected-2026-11-19-<today>.csv --remote
+```
+
 ## Import
 
 Use Node.js 22 or later and a GitHub token with access to the source repositories, supplied through `GITHUB_TOKEN` or `gh auth login`.
