@@ -179,7 +179,7 @@ function render(study, { number, total, next, more }) {
   ].join("");
 
   const nextLink = next
-    ? `<a href="/projects/${next.slug}/">Next: ${escape(next.name)} <b aria-hidden="true">→</b></a>`
+    ? `<a href="/projects/${next.slug}/" aria-label="Next: ${escape(next.name)}">Next<span class="site-nav-long">: ${escape(next.name)}</span> <b aria-hidden="true">→</b></a>`
     : `<a href="/">All work <b aria-hidden="true">→</b></a>`;
 
   return `<!doctype html>

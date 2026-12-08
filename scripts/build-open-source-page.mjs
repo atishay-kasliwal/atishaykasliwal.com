@@ -9,6 +9,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { siteFooter } from "./site-footer.mjs";
+import { siteNav } from "./site-nav.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://atishaykasliwal.com";
@@ -168,11 +169,7 @@ ${JSON.stringify(graph, null, 2)}
   <body class="oss">
     <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${symbols}<clipPath id="logo-clip" clipPathUnits="objectBoundingBox"><circle cx="0.5" cy="0.5" r="0.5"/></clipPath></defs></svg>
     <div class="wrap">
-      <nav class="topbar" aria-label="Site">
-        <a href="/"><span aria-hidden="true">←</span> Home</a>
-        <span>Open source</span>
-        <a href="/Atishay-Kasliwal-Resume.pdf">Résumé <b aria-hidden="true">${TEXT_ARROW}</b></a>
-      </nav>
+      ${siteNav({ page: "Open source" })}
     </div>
 
     <main>

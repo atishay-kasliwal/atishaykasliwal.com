@@ -8,6 +8,7 @@ import "@fontsource-variable/geist-mono";
 import "./case-study.css";
 import "./open-source-page.css";
 import "./site-footer.css";
+import "./site-nav.css";
 
 const root = document.getElementById("atlas-root");
 const source = document.getElementById("open-source-data");

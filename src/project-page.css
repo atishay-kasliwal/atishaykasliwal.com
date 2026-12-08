@@ -73,8 +73,6 @@ video {
   vertical-align: 1px;
 }
 .arrow,
-.topbar b,
-.site-footer b,
 .more-head b,
 .btn b {
   color: var(--accent);
@@ -86,17 +84,6 @@ video {
   max-width: 1296px;
   margin: 0 auto;
   padding: 0 var(--gutter);
-}
-.topbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-  padding: 18px 0;
-  font: 12px var(--mono);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
 }
 
 /* ---------- Intro: the words, and the facts a reader skims ---------- */
@@ -531,22 +518,6 @@ h1 {
 @media (max-width: 700px) {
   :root {
     --gutter: 16px;
-  }
-  .topbar {
-    min-height: 44px;
-    padding-block: 8px;
-  }
-  .topbar .m-hide {
-    display: none;
-  }
-  /* A long "Next:" title shortens rather than wrapping into the back link. */
-  .topbar > a {
-    white-space: nowrap;
-  }
-  .topbar > a:last-child {
-    min-width: 0;
-    overflow: hidden;
-    text-overflow: ellipsis;
   }
   .intro {
     gap: 24px;

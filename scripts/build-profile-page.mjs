@@ -9,6 +9,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { siteFooter } from "./site-footer.mjs";
+import { siteNav } from "./site-nav.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const TEXT_ARROW = "↗︎";
@@ -250,11 +251,7 @@ ${JSON.stringify(graph, null, 2)}
   </head>
   <body>
     <div class="wrap">
-      <nav class="topbar" aria-label="Site">
-        <a href="/"><span aria-hidden="true">←</span> Home</a>
-        <span>Profile</span>
-        <a href="/Atishay-Kasliwal-Resume.pdf">Résumé <b aria-hidden="true">${TEXT_ARROW}</b></a>
-      </nav>
+      ${siteNav({ page: "Profile" })}
 
       <main class="content profile">
         <header class="hero">

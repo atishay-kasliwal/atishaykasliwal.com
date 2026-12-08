@@ -7,6 +7,7 @@ import "@fontsource-variable/geist-mono";
 import "./case-study.css";
 import "./reviews-page.css";
 import "./site-footer.css";
+import "./site-nav.css";
 
 const SPEED = 20; // pixels per second
 const wall = document.querySelector(".rv-wall");
