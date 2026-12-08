@@ -95,42 +95,8 @@ h3 {
 .masthead {
   position: relative;
 }
-.masthead-links {
-  position: absolute;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  gap: 32px;
-}
-.masthead-oss {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-family: var(--mono);
-  font-size: 12px;
-  line-height: 1;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  color: var(--ink);
-  transition: color 0.2s;
-}
-.masthead-oss b {
-  color: var(--accent);
-  font-weight: inherit;
-  transition: transform 0.2s;
-}
-.masthead-oss:hover b {
-  transform: translateX(3px);
-}
 .pocket-oss {
   display: none;
-}
-@media (max-width: 960px) {
-  .masthead-links {
-    display: none;
-  }
 }
 .eyebrow {
   display: flex;
@@ -2810,6 +2776,16 @@ html.scroll-story .portfolio {
 .site-footer .social-logos .resume-link { min-height: 28px; margin-left: 6px; padding-inline: 6px; font: inherit; color: #848480; }
 .site-footer .social-logos .resume-link:hover,
 .site-footer .footer-email:hover { color: var(--ink); }
+/* Open source and Reviews sit just left of Sponsor, which stays furthest right. */
+.footer-end { display: flex; align-items: center; gap: 16px; margin: 0; }
+.footer-page { display: inline-flex; align-items: center; gap: 6px; min-height: 28px; color: #848480; white-space: nowrap; transition: color 0.15s; }
+.footer-page span { color: var(--accent); }
+.footer-page:hover { color: var(--ink); }
+/* Each with a GitHub symbol in GitHub's colour, like Sponsor's pink heart. */
+.footer-page svg { width: 10px; height: 10px; flex: none; transition: transform 0.2s ease; }
+.footer-page.oss svg { fill: #3fb950; }
+.footer-page.reviews svg { fill: #4493f8; }
+.footer-page:hover svg { transform: scale(1.15); }
 .site-footer .footer-email { display: inline-flex; align-items: center; min-height: 28px; margin-right: 10px; font: inherit; color: #b6b5ae; }
 
 /* Compact phone carousel controls. */
