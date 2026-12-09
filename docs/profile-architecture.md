@@ -88,7 +88,7 @@ Three pages present a slice of the profile for one kind of role: `/profile/softw
 
 - `src/profile/recruiting.js` holds the only hand-written part: each role's title, one-line summary, and the ids of the projects and roles it shows. A project appears on one role page only. An unknown id fails the build.
 - `buildProfile()` adds them to the JSON as `recruitingProfiles` (schema 1.2), with the skills and evidence those projects carry.
-- `scripts/build-recruiting-pages.mjs` renders the pages with the same project, role and skill components as `/profile/`, and adds them to the sitemap. `/profile/` and the homepage footer link to them.
+- `scripts/build-recruiting-pages.mjs` renders the pages with the same project, role and skill components as `/profile/`, and adds them to the sitemap. `/profile/` links to them; `validate:seo` requires those links, as the homepage does not.
 - `public/llms.txt` is a short generated index that points to these pages, `/profile/`, the JSON and `public/llms-full.txt`, the long hand-written text.
 
 To change what a role page shows, edit `recruiting.js` and bump `PROFILE_LAST_MODIFIED`. `npm run test:recruiting` checks the ids, the one-page-per-project rule and the built pages. After a deploy, `npm run check:recruiting:live` fetches the role pages and their evidence links and reports any that fail.

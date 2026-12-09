@@ -256,15 +256,21 @@ for (const [pathname, inlinks] of projectInlinks) {
 // Every project and experience page must be one ordinary HTML link from the homepage
 // (the prerendered carousel cards), not only reachable through the sitemap or JavaScript.
 const homepageRecord = indexable.find(record => record.url.href === `${site.origin}/`);
-const homepageLinks = new Set(
-  homepageRecord.elements
-    .filter(node => node.tagName === "a" && attribute(node, "href"))
-    .map(node => new URL(attribute(node, "href"), homepageRecord.url))
-    .filter(target => target.origin === site.origin)
-    .map(target => target.pathname),
-);
+const linksFrom = record =>
+  new Set(
+    record.elements
+      .filter(node => node.tagName === "a" && attribute(node, "href"))
+      .map(node => new URL(attribute(node, "href"), record.url))
+      .filter(target => target.origin === site.origin)
+      .map(target => target.pathname),
+  );
+const homepageLinks = linksFrom(homepageRecord);
+// Role pages (/profile/<role>/) are linked from /profile/ instead, one step further in.
+const rolePaths = new Set(recruitingRoles.map(role => `/profile/${role.id}/`));
+const profileLinks = linksFrom(indexable.find(record => record.url.pathname === "/profile/"));
 for (const record of indexable.filter(record => /[\\/](projects|experience|profile|open-source|reviews)[\\/]/.test(record.file))) {
-  assert.ok(homepageLinks.has(record.url.pathname), `Homepage has no HTML link to ${record.url.pathname}`);
+  if (rolePaths.has(record.url.pathname)) assert.ok(profileLinks.has(record.url.pathname), `/profile/ has no HTML link to ${record.url.pathname}`);
+  else assert.ok(homepageLinks.has(record.url.pathname), `Homepage has no HTML link to ${record.url.pathname}`);
 }
 const generatedProjectIds = new Set(projectRecords.map(record => record.graph.find(node => node["@id"]?.endsWith("#project"))?.["@id"]));
 assert.deepEqual(listedProjectIds, generatedProjectIds, "Homepage project entities must resolve to project pages.");
