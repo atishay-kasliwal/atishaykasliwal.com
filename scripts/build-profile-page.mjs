@@ -387,7 +387,7 @@ function llmsIndex(profile) {
   return [
     `# ${p.name}`,
     ``,
-    `> ${p.headline}, based in ${place(p.location)}.`,
+    `> ${p.headline}, based in ${place(p.location)}.${p.openToRelocation ? " Open to relocation." : ""}`,
     ``,
     `## By role`,
     ``,

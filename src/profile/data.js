@@ -14,7 +14,7 @@
 
 export const PROFILE_SCHEMA_VERSION = "1.2";
 // Bump when anything in this file, or the meaning of the generated profile, changes.
-export const PROFILE_LAST_MODIFIED = "2026-12-08";
+export const PROFILE_LAST_MODIFIED = "2026-12-09";
 
 export const identity = {
   id: "atishay-kasliwal",
@@ -35,6 +35,7 @@ export const identity = {
   ],
   location: { locality: "New York", region: "NY", country: "US" },
   openToWork: true,
+  openToRelocation: true,
   currentFocus: "Building Atriveo",
   // The phone number printed on the résumé is deliberately not repeated here.
   contact: { email: "katishay@gmail.com", website: "https://atishaykasliwal.com/" },

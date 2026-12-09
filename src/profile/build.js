@@ -448,6 +448,7 @@ export function buildProfile({ onWarning = message => console.warn(`[profile] ${
     summary: identity.summary,
     location: identity.location,
     openToWork: identity.openToWork,
+    openToRelocation: identity.openToRelocation,
     currentFocus: identity.currentFocus,
     contact: identity.contact,
     profiles: profileLinks.map(url => ({ network: PROFILE_LABELS[host(url)] ?? host(url), url })),
