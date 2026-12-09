@@ -203,7 +203,7 @@ for (const project of json.projects) {
 }
 
 // llms.txt: the generated open source block, and the hand-written experience and education lines.
-const llms = fs.readFileSync(path.join(dist, "llms.txt"), "utf8");
+const llms = fs.readFileSync(path.join(dist, "llms-full.txt"), "utf8");
 ok(llms.includes("https://atishaykasliwal.com/profile/") && llms.includes("https://atishaykasliwal.com/api/profile.json"), "D: llms.txt must point to /profile/ and /api/profile.json");
 ok(llms.includes(`${json.openSourceSummary.pullRequests.merged} merged across ${json.openSourceSummary.mergedRepositories.length} repositories`), "D: llms.txt open source block is stale; rebuild");
 for (const role of json.experience) {

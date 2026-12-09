@@ -1,3 +1,4 @@
+import { recruitingRoles } from "../src/profile/recruiting.js";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
@@ -150,7 +151,7 @@ const records = await Promise.all(htmlFiles.map(async file => {
 const indexable = records.filter(record => !record.isNotFound && !/noindex/i.test(record.robots));
 const titles = indexable.map(record => record.title.toLocaleLowerCase());
 assert.equal(new Set(titles).size, titles.length, "Page titles must be unique.");
-assert.equal(indexable.length, projects.length + experiencePages.length + 5, "Expected the homepage, Photography, /profile/, /open-source/, /reviews/, one page per project and one page per experience entry.");
+assert.equal(indexable.length, projects.length + experiencePages.length + 5 + recruitingRoles.length, "Expected the homepage, Photography, /profile/, /open-source/, /reviews/, one page per project and one page per experience entry.");
 assert.equal(caseStudies.length + additionalProjectPages.length, projects.length, "Every listed project needs a page record.");
 const projectPagesByName = new Map([...caseStudies, ...additionalProjectPages].map(page => [page.name, page]));
 assert.equal(projectPagesByName.size, projects.length, "Project page names must map one-to-one to carousel projects.");

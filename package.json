@@ -14,7 +14,7 @@
     "test:resume": "node --test \"tests/resume/*.test.mjs\"",
     "test:admin:browser": "node scripts/test-admin-browser.mjs",
     "profile:contributions": "node scripts/fetch-open-source-contributions.mjs",
-    "test": "npm run build && npm run validate:seo && npm run validate:profile && npm run test:photography && npm run test:github-feedback && npm run test:profile && npm run test:resume && npm run test:thumbnails",
+    "test": "npm run build && npm run validate:seo && npm run validate:profile && npm run test:photography && npm run test:github-feedback && npm run test:profile && npm run test:resume && npm run test:thumbnails && npm run test:recruiting",
     "seo:sitemap:live": "seo crawl --sitemap-url https://atishaykasliwal.com/sitemap.xml --health --format json --output artifacts/seo-sitemap.json",
     "seo:crawl:live": "seo crawl https://atishaykasliwal.com --max-pages 100 --max-depth 8 --format json --output artifacts/seo-crawl.json",
     "lhci": "npx --yes @lhci/cli@0.15.1 autorun",
@@ -27,7 +27,9 @@
     "reviews:snapshot": "node scripts/snapshot-reviews.mjs",
     "github:feedback:import": "node scripts/import-github-feedback.mjs",
     "github:feedback:summaries": "node scripts/import-github-feedback-summaries.mjs",
-    "test:thumbnails": "node --test \"tests/thumbnails/*.test.mjs\""
+    "test:thumbnails": "node --test \"tests/thumbnails/*.test.mjs\"",
+    "test:recruiting": "node --test \"tests/recruiting/*.test.mjs\"",
+    "check:recruiting:live": "node scripts/check-recruiting-links.mjs"
   },
   "devDependencies": {
     "fast-xml-parser": "^5.11.1",

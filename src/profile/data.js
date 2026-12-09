@@ -12,9 +12,9 @@
 // - The verification status is derived from the evidence by build.js, never written by hand.
 // - A taxonomy entry with no evidence is listed in UNSUPPORTED_STRENGTHS and is not published.
 
-export const PROFILE_SCHEMA_VERSION = "1.1";
+export const PROFILE_SCHEMA_VERSION = "1.2";
 // Bump when anything in this file, or the meaning of the generated profile, changes.
-export const PROFILE_LAST_MODIFIED = "2026-11-19";
+export const PROFILE_LAST_MODIFIED = "2026-12-08";
 
 export const identity = {
   id: "atishay-kasliwal",

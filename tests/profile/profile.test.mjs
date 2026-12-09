@@ -25,7 +25,7 @@ const json = JSON.parse(JSON.stringify(profile));
 test("the canonical profile is deterministic and matches its published schema", () => {
   assert.deepEqual(buildProfile(quiet), profile);
   assert.deepEqual(validateSchema(schema, json), []);
-  assert.equal(json.schemaVersion, "1.1");
+  assert.equal(json.schemaVersion, "1.2");
   assert.match(json.lastUpdated, /^\d{4}-\d{2}-\d{2}$/);
 });
 
@@ -205,7 +205,7 @@ test("validator: catches a JSON value that differs from the source", { skip: !bu
 });
 
 test("validator: catches conflicting dates in llms.txt", { skip: !built && "run npm run build first" }, () => {
-  const error = validatorFails(tamperedCopy(copy => replaceIn(path.join(copy, "llms.txt"), "(Aug 2021 to Aug 2024)", "(Aug 2021 to Aug 2025)")));
+  const error = validatorFails(tamperedCopy(copy => replaceIn(path.join(copy, "llms-full.txt"), "(Aug 2021 to Aug 2024)", "(Aug 2021 to Aug 2025)")));
   assert.match(error, /llms\.txt dates for accolite differ/);
 });
 

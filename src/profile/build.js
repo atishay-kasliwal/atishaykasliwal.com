@@ -31,6 +31,7 @@ import {
   specializations as specializationDefinitions,
   strengthCategories,
 } from "./data.js";
+import { buildRecruitingProfiles } from "./recruiting.js";
 
 export const SITE = "https://atishaykasliwal.com";
 export const PERSON_ID = `${SITE}/#person`;
@@ -478,6 +479,7 @@ export function buildProfile({ onWarning = message => console.warn(`[profile] ${
     skills: skillRecords,
     professionalStrengths: strengthRecords,
     projects: projectRecords,
+    recruitingProfiles: buildRecruitingProfiles(projectRecords, skillRecords),
     achievements,
     openSourceSummary,
     community,

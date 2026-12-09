@@ -1,0 +1,117 @@
+# Atishay Kasliwal
+
+> Software and AI engineer in New York with 5+ years in production: distributed systems, LLM products, and the web interfaces on top of them. Merged open source work in projects from NVIDIA, Red Hat, Intuit and Mezmo. M.S. in Data Science, Stony Brook University (2026). Building Atriveo. Open to software engineering and AI/ML engineering roles, and to relocation.
+
+Atishay spent three years at Accolite as a senior software developer, shipping microservices for fintech, telecom and commerce clients that handled $1M+ in transactions for 100,000+ monthly users. Then came AI work. A research engineering role at Stony Brook built LLM services and the infrastructure behind them, and an AI/ML engineering role at Wake Forest's Center for Artificial Intelligence Research built an AI radiology platform over 10K+ MRI studies. Most new work ships under Atriveo, a set of small live products for job seekers, health data and personal memory. Strongest in Python, Java and TypeScript. Open source pull requests have been merged into projects from NVIDIA (NVKR, workload-map), Red Hat and Red Hat-backed projects (mapt, Keycloak, Kiali, Cockpit), Intuit (Numaflow) and Mezmo (Aura), mostly in Go and Rust.
+
+Contact: katishay@gmail.com
+
+- [Full professional profile](https://atishaykasliwal.com/profile/): experience, education, skills linked to evidence, projects, open source and strengths on one page
+- [Profile as JSON](https://atishaykasliwal.com/api/profile.json): the same data, structured, with a [JSON Schema](https://atishaykasliwal.com/api/profile.schema.json)
+- [LinkedIn](https://www.linkedin.com/in/atishay-kasliwal)
+- [GitHub](https://github.com/atishay-kasliwal)
+- [Resume (PDF)](https://atishaykasliwal.com/Atishay-Kasliwal-Resume.pdf)
+- [Portfolio](https://atishaykasliwal.com/)
+
+## Skills
+
+- Languages: Python, Java, TypeScript, JavaScript, SQL, Go, Rust, C++. Go and Rust come from merged pull requests in Kiali, Red Hat mapt, NVIDIA NVKR, Numaflow and Mezmo Aura. C++ from InsureRaft, a Raft consensus log.
+- Backend and APIs: FastAPI, Spring Boot, Spring Cloud, Hono, REST, GraphQL, WebSockets, microservices, event-driven architecture, CQRS and event sourcing.
+- Frontend: React, Next.js, SvelteKit, TypeScript, Chrome extensions, Expo.
+- Databases and streaming: PostgreSQL, DynamoDB, Redis, Elasticsearch, TimescaleDB, Neo4j, SQLite, Kafka, Airflow, AWS SQS and SNS.
+- Cloud and infrastructure: AWS (Lambda, EC2, S3, DynamoDB, SQS, SNS), GCP, Cloudflare Workers and Durable Objects, Docker, Kubernetes, Terraform, Firebase.
+- CI/CD and observability: Jenkins, GitHub Actions, Git, Prometheus, Grafana, Zipkin, ELK.
+- AI and machine learning: LLM applications, retrieval-augmented generation, multi-agent systems, local models, PyTorch, scikit-learn, OpenAI GPT-4o, Whisper, Gemini, Pinecone, medical-imaging and radiomics pipelines, Bayesian modeling, Monte Carlo simulation.
+- Distributed systems: Raft consensus with leader election and snapshots, replication and failover, caching, P99 latency tuning, idempotent event processing.
+- Security: Spring Security, OAuth2, JWT, BCrypt, rate limiting, HIPAA-compliant data handling.
+- AI-assisted development: Claude Code, GitHub Copilot, Cursor, Codex CLI, with security and vulnerability review built into the SDLC.
+
+## Experience
+
+- [Senior Software Developer, Accolite (Aug 2021 to Aug 2024)](https://atishaykasliwal.com/experience/accolite/): 20+ production microservices across fintech, telecom and commerce, supporting $1M+ in transactions and 100,000+ monthly users at 99.9% uptime. Built a secure insurance data vault across 15+ providers, cut Fidelity latency about 35% and improved scalability about 30%, and took deploys from 6 hours to 90 seconds for 20 engineers with Jenkins, Docker and Kubernetes. Conducted 500+ technical interviews.
+- [Software Engineer, Research, Stony Brook University (Nov 2024 to May 2026)](https://atishaykasliwal.com/experience/stony-brook-research/): Research infrastructure and production AI services. The research platform grew from 200+ to about 1,000 daily users. FedTalk, which reads FOMC statements with Whisper and Pinecone retrieval, reached about 68% directional accuracy across 13 FOMC sessions in an earlier evaluation. A separate sentiment benchmark scored 80.8% on 1,159 five-minute intervals.
+- [AI/ML Engineer, Wake Forest CAIR (May 2025 to Aug 2025)](https://atishaykasliwal.com/experience/wake-forest-cair/): An AI radiology platform on GCP over 10K+ MRI studies for a 20-person physician-research team. A PyTorch tumor segmentation model reached 90%+ mask accuracy and cut manual outlining from about 3 hours to 2 minutes per scan. A separate stroke study reached 87% predictive accuracy on 450+ MRI studies, and the latest pipeline processed 2,250 cases in under 5 minutes each, down from about 20.
+- [Software Engineer Intern, Shriffle (Aug 2020 to May 2021)](https://atishaykasliwal.com/experience/shriffle/): Spring Boot billing services processing $50,000 a day, telecom backend integrations in Java and REST, a real-time React operations dashboard that cut support tickets 30%, and test coverage raised to 99%.
+
+## Scale and results
+
+- Fidelity, through Accolite: a high-volume financial-data backend on Kafka, Airflow and PostgreSQL, secured with Spring Security, OAuth2 and JWT. Work across Fidelity cut latency about 35% and improved scalability about 30%.
+- Accolite CI/CD: Jenkins, Docker and Kubernetes for 20 engineers, deploys from 6 hours to 90 seconds, 20+ releases a month. In-house, an ERP onboarding module for 3,000 employees.
+- Stony Brook: a research platform that grew to about 1,000 daily users, with Kafka and FastAPI on Google Cloud.
+- Wake Forest CAIR: tumor segmentation from about 3 hours to 2 minutes per scan across a 10K+ MRI study corpus.
+- Atriveo: 1,000+ active users and 2K+ daily queries at 99.9% uptime on Cloudflare Workers. The Chrome extension holds a 5.0-star rating and captures applications from 60 job sites (25 applicant tracking platforms and 35 company career sites). Ingestion processes 1K+ new job postings a day and filters out 75% of the noise.
+
+## Education
+
+- [M.S. in Data Science, Stony Brook University (2024 to 2026)](https://atishaykasliwal.com/experience/stony-brook-university/): Statistical learning, big data algorithms, data management, and applied mathematics for NLP.
+- [B.Tech in Computer Science, Symbiosis University (2018 to 2022)](https://atishaykasliwal.com/experience/symbiosis-university/)
+
+## Live products
+
+- [Atriveo Tracker](https://atishaykasliwal.com/projects/atriveo-tracker/): Job application tracking. A Chrome extension captures each application, and one dashboard covers referrals, assessments and trends. React, Hono, Postgres. Live at https://tracker.atriveo.com.
+- [Atriveo Cortex](https://atishaykasliwal.com/projects/atriveo-cortex/): An AI working-memory layer on ScreenPipe that turns screen and audio history into projects, commitments and ideas, using a local model. TypeScript, Hono.
+- [Atriveo Bio](https://atishaykasliwal.com/projects/atriveo-bio/): A wearable intelligence API that turns Apple Health data into an explainable readiness score, personal baselines and deep-work forecasts. TypeScript, Postgres, OpenAPI.
+- [Atriveo Job Search](https://atishaykasliwal.com/projects/atriveo-job-search/): A self-hosted pipeline that scrapes LinkedIn, Greenhouse and Lever every hour, scores roles against a profile, and tailors a one-page resume with a local LLM. Python, TypeScript.
+- [Chaal.tech](https://atishaykasliwal.com/projects/chaal-tech/): Multiplayer teen patti in the browser with no sign-up. One authoritative server per room on Cloudflare Durable Objects, eight rule sets, plus poker, blackjack and rummy. SvelteKit, WebSockets.
+
+## Systems and research
+
+- [InsureRaft](https://atishaykasliwal.com/projects/insureraft/): A replicated insurance event log on Raft in C++, with quorum writes, leader election, idempotent commands, snapshots and automatic failover.
+- [Insurance Platform](https://atishaykasliwal.com/projects/insurance-platform/): Event-driven microservices moving policy data from third-party insurers to a payment gateway, using CQRS and event sourcing on Kafka and Elasticsearch. Spring Boot.
+- [FedTalk](https://atishaykasliwal.com/projects/fedtalk/): Research on whether an LLM can predict short-horizon market reactions to FOMC statements, from transcripts, retrieved news and minute-level prices. GPT-4o, Whisper, Pinecone.
+- [Atriaa](https://atishaykasliwal.com/projects/atriaa/): A multi-agent hospital command center that keeps watching ER patients after triage and flags anyone whose readings worsen, leaving priority calls to the nurse. Next.js, FastAPI, TimescaleDB, Gemini.
+- [Kaggriculture](https://atishaykasliwal.com/projects/kaggriculture/): A research platform for a competitive farming-game economy: deterministic simulator, opponent modeling, planner search and replay analysis.
+- [Bayesian Marketing Mix](https://atishaykasliwal.com/projects/bayesian-marketing-mix/): An end-to-end marketing mix model over 156 weeks with adstock, saturation, holdout validation, uncertainty simulation and budget allocation.
+- [Atriveo Reel](https://atishaykasliwal.com/projects/atriveo-reel/): A self-hosted editor that turns two clips into a vertical comparison reel, with durable background rendering. Next.js, FFmpeg, Remotion.
+- [Medscan](https://atishaykasliwal.com/projects/medscan/): A proof of concept connecting health and billing data into plain answers about visits and costs, on synthetic data only. Python, PostgreSQL, Neo4j.
+
+<!-- profile:open-source:start -->
+## Open source contributions
+
+Pull requests to projects run by other teams, as GitHub reported them on Dec 7, 2026: 101 merged across 34 repositories, 52 open and awaiting review, 13 closed without merging, and 362 reviews of other contributors' pull requests. Every project and pull request, with links and the story behind the work, is at https://atishaykasliwal.com/open-source/ (as JSON, ranked by merged work: https://atishaykasliwal.com/api/open-source.json). The same list is in https://atishaykasliwal.com/api/profile.json.
+
+- [Aura](https://github.com/mezmo/aura/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (mezmo/aura): 15 merged, including "fix(events): read an unknown tool outcome as unknown", "fix(builder): apply client_tool_filter when preparing a single agent".
+- [mapt](https://github.com/redhat-developer/mapt/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (redhat-developer/mapt): 9 merged, including "fix(spot): give InitNoState a non-nil context", "fix(ibmcloud): stop password aging locking users out of SSH".
+- [NVKR](https://github.com/dsx-ai-factory/nvkr/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (dsx-ai-factory/nvkr): 7 merged, including "feat(catalog): explain one component with catalog show", "feat(run): list recorded local Runs in one attempts root".
+- [Numaflow](https://github.com/numaproj/numaflow/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (numaproj/numaflow): 7 merged, including "feat: log payload size when ISB message exceeds max payload", "docs: use content tabs for user-defined source SDK examples".
+- [egui](https://github.com/emilk/egui/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (emilk/egui): 6 merged, including "Fix the first frame's content_rect when the zoom factor is set before it", "egui_kittest: optimize texture reads".
+- [stunt-double](https://github.com/intuit/stunt-double/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (intuit/stunt-double): 5 merged, including "fix: treat oversized list indices as missing placeholder segments", "feat: let mocks return ToolMessage or Command directly".
+- [Cockpit](https://github.com/cockpit-project/cockpit/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (cockpit-project/cockpit): 4 merged, including "systemd: Stop journal queries when leaving the logs list", "lib: Make the terminal scrollbar visible again".
+- [workload-map](https://github.com/dsx-ai-factory/workload-map/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (dsx-ai-factory/workload-map): 4 merged, including "feat(cli): add --sort-by to kli get", "feat(cli): complete the kli definitions filter flags".
+- [Kiali](https://github.com/kiali/kiali/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (kiali/kiali): 4 merged, including "Bound kube cache reads with a timeout", "Confirm revoked access before tearing down a cluster cache".
+- [nodewright](https://github.com/NVIDIA/nodewright/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (NVIDIA/nodewright): 4 merged, including "fix(operator): keep the kustomize Role's webhook Secret name in sync with WEBHOOK_SECRET_NAME", "fix(operator): keep a version bump within the interruption budget".
+- [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (anefzaoui/misterdownloadmanager): 3 merged, including "Use system-installed yt-dlp on Linux and macOS", "Fix video button staying visible after mouse focus".
+- [git-koi](https://github.com/yalongwastaken/git-koi/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (yalongwastaken/git-koi): 3 merged, including "coat: carry organic markings to the tip of the nose", "render: name the Asagi head limit and the ring widths".
+- [airflow](https://github.com/apache/airflow/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (apache/airflow): 2 merged, including "Stop CLI printing argparse.FileType deprecation warnings on Python 3.14", "Explain why is_stdout has no stderr counterpart".
+- [Keycloak](https://github.com/keycloak/keycloak/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (keycloak/keycloak): 2 merged, including "Name the direct membership checkboxes in the Account Console Groups page", "Name the masthead options toggle shown on narrow screens".
+- [umap](https://github.com/lmcinnes/umap/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (lmcinnes/umap): 2 merged, including "Fix parametric UMAP cross entropy for log probabilities", "Return early for empty strings in levenshtein_myers_ascii".
+- [numaflow-rs](https://github.com/numaproj/numaflow-rs/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (numaproj/numaflow-rs): 2 merged, including "example: use active_partitions in simple-source", "test: add side input server tests".
+- [PackageKit](https://github.com/PackageKit/PackageKit/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (PackageKit/PackageKit): 2 merged, including "dnf5: Honour cancelling a transaction", "dnf5: Honour cancelling a transaction (stable-1.4.x)".
+- [scipy](https://github.com/scipy/scipy/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (scipy/scipy): 2 merged, including "BUG: optimize.lsq_linear: stop trf backtracking once the step vanishes", "BUG: stats.rice: add sf and isf to fix right-tail underflow".
+- [couch-tv](https://github.com/Seagey/couch-tv/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (Seagey/couch-tv): 2 merged, including "LG: the build fetches the TV's own icon for apps with no bundled logo", "Night look: Keep watching as poster tiles (#192)".
+- [UsTaxes](https://github.com/ustaxes/UsTaxes/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (ustaxes/UsTaxes): 2 merged, including "Use type-only imports for tooling compatibility", "Round amounts under a dollar on PDFs".
+- [nvke](https://github.com/dsx-ai-factory/nvke/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (dsx-ai-factory/nvke): 1 merged: "fix(efi): propagate required storage cleanup failures".
+- [developer-portfolios](https://github.com/emmabostian/developer-portfolios/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (emmabostian/developer-portfolios): 1 merged: "Add Atishay Kasliwal".
+- [math-mcp](https://github.com/EthanHenrickson/math-mcp/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (EthanHenrickson/math-mcp): 1 merged: "Fix median sorting as strings and report division by zero as an error".
+- [tracer](https://github.com/FrostyX/tracer/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (FrostyX/tracer): 1 merged: "Don't crash on processes without a readable command line".
+- [filesystem_spec](https://github.com/fsspec/filesystem_spec/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (fsspec/filesystem_spec): 1 merged: "SMB: implement cp_file instead of overriding copy".
+- [infigraph](https://github.com/intuit/infigraph/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (intuit/infigraph): 1 merged: "fix(analysis): cut long conditions at a char boundary".
+- [kroxylicious](https://github.com/kroxylicious/kroxylicious/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (kroxylicious/kroxylicious): 1 merged: "docs(record-encryption): use a placeholder Vault token in the setup guide".
+- [kubescape](https://github.com/kubescape/kubescape/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (kubescape/kubescape): 1 merged: "fix(color): read NO_COLOR, FORCE_COLOR and TERM the same way in every command".
+- [neuralforecast](https://github.com/Nixtla/neuralforecast/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (Nixtla/neuralforecast): 1 merged: "perf: sample PMM, GMM and NBMM by drawing the component index first".
+- [numaflow-python](https://github.com/numaproj/numaflow-python/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (numaproj/numaflow-python): 1 merged: "fix: update asyncio_reduce example to the current reducer API (Fixes #338)".
+- [skillguard](https://github.com/OSSAfrica/skillguard/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (OSSAfrica/skillguard): 1 merged: "fix(parser): accept triggers as a string".
+- [statsmodels](https://github.com/statsmodels/statsmodels/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (statsmodels/statsmodels): 1 merged: "TST: Check array layouts at the Cython entry points".
+- [PR-Agent](https://github.com/The-PR-Agent/pr-agent/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (The-PR-Agent/pr-agent): 1 merged: "test(config): record the keys PR comments can override".
+- [sure](https://github.com/we-promise/sure/pulls?q=is%3Apr%20is%3Amerged%20author%3Aatishay-kasliwal) (we-promise/sure): 1 merged: "Stop permitting a name param on signup".
+<!-- profile:open-source:end -->
+
+## Volunteering
+
+- All Things Open 2026, Raleigh: Conference volunteer for registration, vendor set-up and merchandise.
+- Apex Friendship High School, Apex NC: Speech and debate tournament volunteer and judge.
+
+## Optional
+
+- [Photography](https://atishaykasliwal.com/photography/): Personal photography.
+- [Beyond the Resume](https://atishaykasliwal.com/projects/developer-profile/): The GitHub profile, with work history and life outside it.

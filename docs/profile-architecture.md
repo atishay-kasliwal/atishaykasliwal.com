@@ -1,6 +1,6 @@
 # Canonical profile: architecture
 
-One source of truth for the public professional profile, rendered four ways: the `/profile/` page, the `/api/profile.json` API, the homepage `Person` structured data, and the open source section of `llms.txt`. Nothing is copied by hand between them, and `npm test` fails when they disagree.
+One source of truth for the public professional profile, rendered four ways: the `/profile/` page, the `/api/profile.json` API, the homepage `Person` structured data, and the open source section of `llms-full.txt`. Nothing is copied by hand between them, and `npm test` fails when they disagree.
 
 ## Where the facts live
 
@@ -22,7 +22,7 @@ The canonical profile is a composition, not a new copy of the content:
 
 - `profile/index.html` → `/profile/` (git-ignored, like `projects/` and `experience/`)
 - `public/api/profile.json` → `/api/profile.json`, minified, and `public/api/profile.schema.json` from `src/profile/profile.schema.json` (git-ignored)
-- the block between `<!-- profile:open-source:start -->` and `<!-- profile:open-source:end -->` in `public/llms.txt`; the rest of `llms.txt` stays hand-written
+- the block between `<!-- profile:open-source:start -->` and `<!-- profile:open-source:end -->` in `public/llms-full.txt`; the rest of `llms-full.txt` stays hand-written
 - a sitemap entry for `/profile/`
 
 The `canonical-person` plugin in `vite.config.js` replaces the homepage's `Person` node with `personJsonLd()` and sets the homepage `ProfilePage.dateModified` from `staticPageLastModified.homepage`. The Beyond the Resume page uses the same function. The `prerender-carousels` plugin now also prerenders the open source carousel, and writes each carousel's first caption and total count, so raw HTML no longer shows a stale `01 / 06` or an old merged count.
@@ -56,7 +56,7 @@ When new merged work arrives in a repository that `contributionSkills` in `data.
 
 ## Conflicts and manual review
 
-`src/profile/review.js` records every disagreement found between the site, the résumé PDF, `llms.txt`, structured data and READMEs, with the values from each source:
+`src/profile/review.js` records every disagreement found between the site, the résumé PDF, `llms-full.txt`, structured data and READMEs, with the values from each source:
 
 - **resolved**: evidence settles it, and the profile uses the settled value (for example the Stony Brook end date, May 2026, confirmed by Atishay on 2026-11-19, which the older PDF still shows as Present).
 - **needs_review**: evidence does not settle it. The profile publishes only what all sources agree on, or leaves it out, and `mustNotAppear` lists phrases the validator keeps out of the profile until someone decides.
@@ -67,7 +67,7 @@ The validator prints every open item as a manual-review warning on each run.
 
 | Command | Covers |
 | --- | --- |
-| `npm run validate:profile` (in `npm test`) | A: raw HTML of `/` and `/profile/`; C: the API against its schema and evidence; D: consistency of JSON, `/profile/`, Person JSON-LD, experience and project pages, `llms.txt`, homepage cards, review items and the résumé PDF (if `pdftotext` is installed); E: discovery from the homepage by links only |
+| `npm run validate:profile` (in `npm test`) | A: raw HTML of `/` and `/profile/`; C: the API against its schema and evidence; D: consistency of JSON, `/profile/`, Person JSON-LD, experience and project pages, `llms-full.txt`, homepage cards, review items and the résumé PDF (if `pdftotext` is installed); E: discovery from the homepage by links only |
 | `npm run test:profile` (in `npm test`) | Unit tests for the builder, schema, status rules and strengths, plus tampered builds that the validator must reject |
 | `npm run test:profile:browser` | B: `/` and `/profile/` in Chrome with JavaScript disabled at 1440 and 390 px, and the API's HTTP behaviour. Set `PROFILE_BASE_URL=https://atishaykasliwal.com` after a deploy to also check the production headers |
 | `node scripts/extraction-report.mjs [dist]` | What a link-following, non-JavaScript agent can extract from a build; used for before/after comparisons |
@@ -81,3 +81,14 @@ The validator prints every open item as a manual-review warning on each run.
 - **Anything in `data.js`:** bump `PROFILE_LAST_MODIFIED`.
 - **A breaking change to the JSON:** raise the major `schemaVersion` and update `profile.schema.json`. Additive changes keep `1.x` (1.1 added `profile.resume.version`).
 - **The résumé PDF:** publish it from `/admin/resume/` ([resume-admin.md](resume-admin.md)); no source change or rebuild is needed. Replacing `public/Atishay-Kasliwal-Resume.pdf` changes only the fallback served when nothing is published.
+
+## Role pages
+
+Three pages present a slice of the profile for one kind of role: `/profile/software-engineer/`, `/profile/ai-engineer/` and `/profile/data-scientist/`.
+
+- `src/profile/recruiting.js` holds the only hand-written part: each role's title, one-line summary, and the ids of the projects and roles it shows. A project appears on one role page only. An unknown id fails the build.
+- `buildProfile()` adds them to the JSON as `recruitingProfiles` (schema 1.2), with the skills and evidence those projects carry.
+- `scripts/build-recruiting-pages.mjs` renders the pages with the same project, role and skill components as `/profile/`, and adds them to the sitemap. `/profile/` and the homepage footer link to them.
+- `public/llms.txt` is a short generated index that points to these pages, `/profile/`, the JSON and `public/llms-full.txt`, the long hand-written text.
+
+To change what a role page shows, edit `recruiting.js` and bump `PROFILE_LAST_MODIFIED`. `npm run test:recruiting` checks the ids, the one-page-per-project rule and the built pages. After a deploy, `npm run check:recruiting:live` fetches the role pages and their evidence links and reports any that fail.

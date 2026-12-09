@@ -2,7 +2,8 @@
 //   profile/index.html        /profile/, the complete professional profile in plain HTML
 //   public/api/profile.json   /api/profile.json, the same data as JSON
 //   public/api/profile.schema.json
-//   public/llms.txt           only the block between the open-source markers is rewritten
+//   public/llms-full.txt      only the block between the open-source markers is rewritten
+//   public/llms.txt           a short index, written whole
 // Runs from vite.config.js on every dev start and build, like the case-study and experience
 // generators. profile/ and public/api/ are generated and not committed.
 import fs from "node:fs";
@@ -12,11 +13,11 @@ import { siteFooter } from "./site-footer.mjs";
 import { siteNav } from "./site-nav.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const TEXT_ARROW = "↗︎";
+export const TEXT_ARROW = "↗︎";
 const LLMS_START = "<!-- profile:open-source:start -->";
 const LLMS_END = "<!-- profile:open-source:end -->";
 
-const escape = (value = "") =>
+export const escape = (value = "") =>
   String(value).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const MONTH_NAMES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const formatMonth = value => {
@@ -24,11 +25,11 @@ const formatMonth = value => {
   const [year, month] = value.split("-");
   return month ? `${MONTH_NAMES[Number(month) - 1]} ${year}` : year;
 };
-const formatDay = iso => {
+export const formatDay = iso => {
   const [year, month, day] = iso.slice(0, 10).split("-");
   return `${MONTH_NAMES[Number(month) - 1]} ${Number(day)}, ${year}`;
 };
-const place = location => (location ? `${location.locality}, ${location.region}` : "");
+export const place = location => (location ? `${location.locality}, ${location.region}` : "");
 const external = (href, label, cls = "") =>
   `<a${cls ? ` class="${cls}"` : ""} href="${escape(href)}">${label} <b aria-hidden="true">${TEXT_ARROW}</b></a>`;
 const STATUS_LABEL = {
@@ -39,7 +40,7 @@ const STATUS_LABEL = {
 };
 // The leading space keeps "Python" and "Public evidence" apart in rendered text (innerText), which
 // browser agents and some screen readers use; flex layouts ignore it.
-const status = value => ` <span class="status status-${value.replace("_", "-")}">${STATUS_LABEL[value]}</span>`;
+export const status = value => ` <span class="status status-${value.replace("_", "-")}">${STATUS_LABEL[value]}</span>`;
 
 function metricsList(metrics) {
   if (!metrics.length) return "";
@@ -53,7 +54,7 @@ function skillNames(ids, skillsById) {
   return `<p class="uses"><span class="label">Skills</span> ${ids.map(id => escape(skillsById.get(id).name)).join(" · ")}</p>`;
 }
 
-function roleArticle(role, kind, skillsById) {
+export function roleArticle(role, kind, skillsById) {
   const title = kind === "education" ? role.credential : role.title;
   const org = kind === "education" ? role.institution : role.organization;
   const aka = org.alternateNames?.length ? ` <span class="soft">(also ${org.alternateNames.map(escape).join(", ")})</span>` : "";
@@ -71,12 +72,12 @@ function roleArticle(role, kind, skillsById) {
         </article>`;
 }
 
-function subjectLink(subject) {
+export function subjectLink(subject) {
   const href = subject.url.startsWith("https://atishaykasliwal.com/") ? new URL(subject.url).pathname : subject.url;
   return `<a href="${escape(href)}">${escape(subject.name)}</a>`;
 }
 
-function projectArticle(project, skillsById) {
+export function projectArticle(project, skillsById) {
   const links = [
     `<a href="/projects/${project.id}/">Case study: ${escape(project.name)} <b aria-hidden="true">→</b></a>`,
     project.links.repository ? external(project.links.repository, `Source code: ${escape(project.name)}`) : "",
@@ -276,6 +277,10 @@ ${JSON.stringify(graph, null, 2)}
           <ul>${sections.map(([id, label]) => `<li><a href="#${id}">${label}</a></li>`).join("")}</ul>
         </nav>
 
+        <nav class="toc" aria-label="Profile by role">
+          <ul>${profile.recruitingProfiles.map(role => `<li><a href="${new URL(role.url).pathname}">${escape(role.title)} <b aria-hidden="true">→</b></a></li>`).join("")}</ul>
+        </nav>
+
         <section class="block" id="specializations" aria-labelledby="specializations-title">
           <h2 id="specializations-title">What I focus on</h2>
           <div class="grid">
@@ -376,6 +381,29 @@ function llmsOpenSource(profile) {
   ].join("\n");
 }
 
+// The short llms.txt: who I am and where everything lives. llms-full.txt has the long version.
+function llmsIndex(profile) {
+  const p = profile.profile;
+  return [
+    `# ${p.name}`,
+    ``,
+    `> ${p.headline}, based in ${place(p.location)}.`,
+    ``,
+    `## By role`,
+    ``,
+    ...profile.recruitingProfiles.map(role => `- [${role.title}](${role.url}): ${role.summary}`),
+    ``,
+    `## Profile and data`,
+    ``,
+    `- [Full professional profile](${p.urls.profilePage}): experience, education, skills with where each was used, projects and open source work.`,
+    `- [Profile as JSON](${p.urls.api}): the same data, with evidence links and a verificationStatus on every skill, metric and strength.`,
+    `- [JSON Schema](${p.urls.schema})`,
+    `- [Full text profile](https://atishaykasliwal.com/llms-full.txt)`,
+    `- [Résumé (PDF)](https://atishaykasliwal.com/Atishay-Kasliwal-Resume.pdf)`,
+    ``,
+  ].join("\n");
+}
+
 export async function buildProfilePage() {
   const stamp = Date.now();
   const { buildProfile, personJsonLd, atriveoJsonLd } = await import(`${pathToFileURL(path.join(ROOT, "src/profile/build.js")).href}?t=${stamp}`);
@@ -393,13 +421,15 @@ export async function buildProfilePage() {
   fs.writeFileSync(path.join(apiDir, "profile.json"), `${JSON.stringify(profile)}\n`);
   fs.copyFileSync(path.join(ROOT, "src/profile/profile.schema.json"), path.join(apiDir, "profile.schema.json"));
 
-  const llmsPath = path.join(ROOT, "public/llms.txt");
+  const llmsPath = path.join(ROOT, "public/llms-full.txt");
   const llms = fs.readFileSync(llmsPath, "utf8");
   const start = llms.indexOf(LLMS_START);
   const end = llms.indexOf(LLMS_END);
   if (start === -1 || end === -1) throw new Error(`public/llms.txt must contain ${LLMS_START} and ${LLMS_END}`);
   const next = `${llms.slice(0, start)}${llmsOpenSource(profile)}${llms.slice(end + LLMS_END.length)}`;
   if (next !== llms) fs.writeFileSync(llmsPath, next);
+
+  fs.writeFileSync(path.join(ROOT, "public/llms.txt"), llmsIndex(profile));
 
   const sitemap = `  <url>\n    <loc>${profile.profile.urls.profilePage}</loc>\n    <lastmod>${profile.lastUpdated}</lastmod>\n  </url>`;
   return { inputs: { "profile/index": file }, sitemap, profile };

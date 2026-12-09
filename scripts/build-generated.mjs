@@ -14,6 +14,7 @@ import { buildCaseStudies } from "./build-case-studies.mjs";
 import { buildPhotography } from "./build-photography.mjs";
 import { buildExperiencePages } from "./build-experience-pages.mjs";
 import { buildProfilePage } from "./build-profile-page.mjs";
+import { buildRecruitingPages } from "./build-recruiting-pages.mjs";
 import { buildOpenSourcePage } from "./build-open-source-page.mjs";
 import { buildReviewsPage } from "./build-reviews-page.mjs";
 
@@ -33,10 +34,11 @@ export async function buildGenerated() {
   const photography = await buildPhotography();
   const experience = await buildExperiencePages();
   const profile = await buildProfilePage();
+  const recruiting = buildRecruitingPages(profile.profile);
   const openSource = await buildOpenSourcePage();
   const reviews = await buildReviewsPage();
-  mergeSitemapEntries(`${experience.sitemap}\n${profile.sitemap}\n${openSource.sitemap}\n${reviews.sitemap}`);
-  return { pages, photography, experience, profile, openSource, reviews };
+  mergeSitemapEntries(`${experience.sitemap}\n${profile.sitemap}\n${recruiting.sitemap}\n${openSource.sitemap}\n${reviews.sitemap}`);
+  return { pages, photography, experience, profile, recruiting, openSource, reviews };
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) await buildGenerated();
