@@ -241,18 +241,6 @@ h1 .line {
   font-size: 13.5px;
   color: var(--muted);
 }
-.stackline {
-  font: 12.5px/1.8 var(--mono);
-  color: var(--muted);
-}
-.stackline b {
-  color: var(--soft);
-  font-weight: 400;
-}
-.stackline .sep {
-  margin: 0 12px;
-  color: #3e3e3a;
-}
 
 /* ---------- Panels: a balanced grid, every row full ---------- */
 .panels {
@@ -580,9 +568,6 @@ h1 .line {
   }
   .stats span {
     font-size: 12px;
-  }
-  .stackline .sep {
-    margin: 0 8px;
   }
   .panels {
     grid-template-columns: 1fr;
