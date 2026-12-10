@@ -96,6 +96,13 @@
   font-size: 14.5px;
   color: var(--ink);
 }
+/* A second line under a fact, such as "Open to relocation" under the city. */
+.facts .note {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  color: var(--muted);
+}
 .facts.api {
   grid-template-columns: 1fr;
 }
@@ -112,6 +119,7 @@
 .toc a {
   display: inline-flex;
   align-items: center;
+  gap: 6px; /* flex drops the space before a trailing arrow */
   min-height: 36px;
   padding: 0 14px;
   border: 1px solid #34342f;

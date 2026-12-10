@@ -261,7 +261,7 @@ ${JSON.stringify(graph, null, 2)}
           <div class="summary">${p.summary.map(line => `<p>${escape(line)}</p>`).join("")}</div>
           <dl class="facts">
             <div><dt>Now</dt><dd>${escape(p.currentFocus)}</dd></div>
-            <div><dt>Based</dt><dd>${escape(place(p.location))}</dd></div>
+            <div><dt>Based</dt><dd>${escape(place(p.location))}${p.openToRelocation ? ` <span class="note">Open to relocation</span>` : ""}</dd></div>
             ${msDegree ? `<div><dt>Study</dt><dd>${escape(msDegree.credential)}, ${escape(msDegree.institution.name)} (${msDegree.endDate.slice(0, 4)})</dd></div>` : ""}
             <div><dt>Open source</dt><dd>${oss.pullRequests.merged} merged pull requests in ${oss.mergedRepositories.length} repositories</dd></div>
           </dl>
