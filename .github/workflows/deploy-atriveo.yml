@@ -1,0 +1,61 @@
+name: Deploy Atriveo website
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_sha:
+        description: Reviewed Atriveo main commit with successful website CI
+        required: true
+        default: 64d3ba489bf946f78165ac613533399645254cf4
+        type: string
+
+permissions:
+  contents: read
+  actions: read
+  deployments: read
+
+concurrency:
+  group: atriveo-website-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    environment: atriveo-website-production
+    env:
+      SOURCE_SHA: ${{ inputs.source_sha }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          path: release-tools
+      - run: node --test release-tools/tests/atriveo-deploy-guard.test.mjs
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: atishay-kasliwal/Atriveo
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+          path: atriveo
+      - name: Verify owner gate, main ancestry and exact-source CI
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node release-tools/scripts/atriveo-deploy-guard.mjs
+      - name: Select the approved immutable source
+        run: git -C atriveo checkout --detach "$SOURCE_SHA"
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: atriveo/website/.node-version
+          cache: npm
+          cache-dependency-path: atriveo/website/package-lock.json
+      - run: npm install --global npm@11.19.1 --ignore-scripts
+      - run: npm ci --prefix atriveo/website --ignore-scripts
+      - run: npm --prefix atriveo/website run validate
+      - name: Deploy only the separate Atriveo Pages project
+        working-directory: atriveo/website
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --no-install wrangler pages deploy dist --project-name atriveo-website --branch main --commit-hash "$SOURCE_SHA"
